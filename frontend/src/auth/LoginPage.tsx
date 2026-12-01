@@ -1,3 +1,4 @@
+import { t } from '../lib/i18n';
 import { FormEvent, useState } from 'react';
 import { saveSession } from './auth';
 // @ts-ignore -- CSS is loaded by the bundler; TypeScript does not resolve it.
@@ -22,7 +23,7 @@ export default function LoginPage({ onSuccess }: Props) {
   };
 
   return <main className="login-page"><form className="login-card" onSubmit={submit}>
-    <p className="eyebrow">QUESTION BANK</p><h1>Admin sign in</h1><p>Đăng nhập để quản lý ngân hàng câu hỏi.</p>
+    <p className="eyebrow">{t('bank')}</p><h1>{t('login')}</h1><p>Đăng nhập để quản lý ngân hàng câu hỏi.</p>
     <label>Tài khoản<input value={username} onChange={e => setUsername(e.target.value)} autoComplete="username" required /></label>
     <label>Mật khẩu<input type="password" value={password} onChange={e => setPassword(e.target.value)} autoComplete="current-password" required /></label>
     {error && <p className="login-error">{error}</p>}

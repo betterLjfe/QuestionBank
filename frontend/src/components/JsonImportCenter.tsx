@@ -1,3 +1,4 @@
+import { t } from '../lib/i18n';
 import { useEffect, useState, type DragEvent } from 'react';
 import { api } from '../lib/api';
 import { prepareQuestionImport } from '../lib/questionImport';
@@ -239,7 +240,7 @@ export default function JsonImportCenter({ certifications }: Props) {
         <section className="panel import-history">
           <div className="import-section-heading">
             <h3>Import history</h3>
-            <button className="secondary" disabled={busy} onClick={() => void loadHistory()}>Refresh</button>
+            <button className="secondary" disabled={busy} onClick={() => void loadHistory()}>{t('refresh')}</button>
           </div>
           {history.length === 0 ? <p className="import-empty">Chưa có batch import.</p> : (
             <div className="import-history-list">

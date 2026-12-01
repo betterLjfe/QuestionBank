@@ -12,6 +12,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.servlet.resource.NoResourceFoundException;
 
 import static dev.questionbank.support.Json.map;
+import static dev.questionbank.support.Messages.text;
 
 @RestControllerAdvice
 public class ApiExceptionHandler {
@@ -27,20 +28,20 @@ public class ApiExceptionHandler {
     ResponseEntity<?> unexpected(Exception error) {
         String correlationId = UUID.randomUUID().toString();
         LOGGER.error("Unhandled API exception [{}]", correlationId, error);
-        return ResponseEntity.internalServerError().body(map("code", "INTERNAL_ERROR", "message", "Lỗi máy chủ.",
+        return ResponseEntity.internalServerError().body(map("code", "INTERNAL_ERROR", "message", text("serverError"),
                 "issues", List.of(), "correlationId", correlationId));
     }
 
     @ExceptionHandler(NoResourceFoundException.class)
     ResponseEntity<?> notFound(NoResourceFoundException error) {
         return ResponseEntity.status(404).body(map("code", "NOT_FOUND",
-                "message", "Không tìm thấy đường dẫn API. Nếu vừa cập nhật ứng dụng, hãy khởi động lại backend.",
+                "message", text("notFound"),
                 "issues", List.of(), "correlationId", UUID.randomUUID().toString()));
     }
 
     @ExceptionHandler(HttpMessageNotReadableException.class)
     ResponseEntity<?> malformed(HttpMessageNotReadableException error) {
-        return ResponseEntity.badRequest().body(map("code", "MALFORMED_REQUEST", "message", "JSON không hợp lệ.",
+        return ResponseEntity.badRequest().body(map("code", "MALFORMED_REQUEST", "message", text("malformed"),
                 "issues", List.of(), "correlationId", UUID.randomUUID().toString()));
     }
 }

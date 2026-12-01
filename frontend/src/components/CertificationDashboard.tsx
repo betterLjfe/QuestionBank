@@ -1,3 +1,4 @@
+import { t } from '../lib/i18n';
 import { useEffect, useMemo, useState } from 'react';
 import type { CatalogItem, Certification } from '../types';
 import './certification-dashboard.css';
@@ -53,7 +54,7 @@ export default function CertificationDashboard({
   return (
     <section className="grid">
       <div className="panel">
-        <h2>Create certification</h2>
+        <h2>{t('createCert')}</h2>
         <form onSubmit={submit}>
           <select
             required
@@ -65,7 +66,7 @@ export default function CertificationDashboard({
               name: '',
             }))}
           >
-            <option value="">Choose provider</option>
+            <option value="">{t('provider')}</option>
             {providers.map(provider => <option key={provider}>{provider}</option>)}
           </select>
           <select
@@ -78,7 +79,7 @@ export default function CertificationDashboard({
               name: codes.find(item => item.code === event.target.value)?.name ?? '',
             }))}
           >
-            <option value="">Choose code</option>
+            <option value="">{t('code')}</option>
             {codes.map(item => <option key={item.code}>{item.code}</option>)}
           </select>
           <select
@@ -87,25 +88,25 @@ export default function CertificationDashboard({
             disabled={!certification.code}
             onChange={event => setCertification(current => ({ ...current, name: event.target.value }))}
           >
-            <option value="">Choose name</option>
+            <option value="">{t('name')}</option>
             {names.map(item => <option key={item.name}>{item.name}</option>)}
           </select>
           <input
             value={certification.version}
             onChange={event => setCertification(current => ({ ...current, version: event.target.value }))}
           />
-          <button disabled={!certification.name}>Create certification</button>
+          <button disabled={!certification.name}>{t('createCert')}</button>
         </form>
       </div>
       <div className="panel">
-        <h2>Certifications</h2>
+        <h2>{t('certs')}</h2>
         <div className="cert-list">
           {certifications.map(item => (
             <div className="cert-row" key={item.id}>
               <button className="cert" onClick={() => onOpenCertification(item)}>
                 <b>{item.name}</b>
                 <small>{item.provider} · {item.code} · v{item.version}</small>
-                <span>Open question bank →</span>
+                <span>{t('open')}</span>
               </button>
               <button
                 type="button"

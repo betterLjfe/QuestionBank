@@ -1,3 +1,4 @@
+import { t } from '../lib/i18n';
 import { useState } from 'react';
 import type { Media, Option, Question, Scenario } from '../types';
 import { attachImages, extractImages, markdownText } from '../lib/markdown';
@@ -111,7 +112,7 @@ export default function QuestionComposer({
     : questionTypes;
   const tags = (
     <fieldset className="question-types">
-      <legend>Question type</legend>
+      <legend>{t('questionType')}</legend>
       {shownTypes.map(([value, label]) => (
         <button
           type="button"
@@ -198,7 +199,7 @@ export default function QuestionComposer({
   if (type === 'series_scenario' && !question) {
     return (
       <section className="panel editor">
-        <h2>Add question</h2>
+        <h2>{t('addQuestion')}</h2>
         <form onSubmit={submitScenario}>
           {tags}
           <p className="hint">Create the shared case here; it will be selected for new child questions.</p>
@@ -211,7 +212,7 @@ export default function QuestionComposer({
             onUpload={onUpload}
             onChange={setSeriesImages}
           />
-          <button disabled={uploading}>Create Series Scenario</button>
+          <button disabled={uploading}>{t('createScenario')}</button>
         </form>
       </section>
     );
@@ -220,7 +221,7 @@ export default function QuestionComposer({
   return (
     <>
       <section className="panel editor">
-        <h2>{question ? 'Edit question' : 'Add question'}</h2>
+        <h2>{question ? 'Edit question' : t('addQuestion')}</h2>
         <form onSubmit={submitQuestion}>
           {tags}
           {scenarioId ? (
@@ -232,7 +233,7 @@ export default function QuestionComposer({
                 Make standalone
               </button>
             </div>
-          ) : <p className="hint">Standalone question</p>}
+          ) : <p className="hint">{t('standalone')}</p>}
           <textarea required placeholder="Question text" value={stem} onChange={event => setStem(event.target.value)} />
           <ImageAttachments
             label="Add question image"
@@ -269,8 +270,8 @@ export default function QuestionComposer({
                         [option.id]: event.target.value === 'true',
                       }))}
                     >
-                      <option value="true">True</option>
-                      <option value="false">False</option>
+                      <option value="true">{t('true')}</option>
+                      <option value="false">{t('false')}</option>
                     </select>
                   </label>
                 ) : (
@@ -324,7 +325,7 @@ export default function QuestionComposer({
           />
           <div className="editor-actions">
             {question && (
-              <button type="button" className="secondary" onClick={onCancelEdit}>Cancel</button>
+              <button type="button" className="secondary" onClick={onCancelEdit}>{t('cancel')}</button>
             )}
             <button disabled={uploading || (type !== 'true_false' && correct.length === 0)}>
               {question ? 'Save changes' : 'Save draft'}
@@ -334,7 +335,7 @@ export default function QuestionComposer({
       </section>
       {!question && (
         <section className="panel">
-          <h2>Live preview</h2>
+          <h2>{t('preview')}</h2>
           <MarkdownPreview value={attachImages(stem, stemImages)} />
         </section>
       )}

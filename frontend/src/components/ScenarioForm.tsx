@@ -1,3 +1,4 @@
+import { t } from '../lib/i18n';
 import { useState } from 'react';
 import type { Media } from '../types';
 import ImageAttachments from './ImageAttachments';
@@ -25,8 +26,8 @@ export default function ScenarioForm({ uploading, onUpload, onCreate }: Props) {
 
   return (
     <div className="panel">
-      <h2>New Series Scenario</h2>
-      <p className="hint">The shared case appears before every child question.</p>
+      <h2>{t('newScenario')}</h2>
+      <p className="hint">{t('scenarioHint')}</p>
       <form onSubmit={submit}>
         <input required placeholder="Scenario title" value={title} onChange={event => setTitle(event.target.value)} />
         <textarea required placeholder="Shared scenario text" value={stem} onChange={event => setStem(event.target.value)} />
@@ -37,7 +38,7 @@ export default function ScenarioForm({ uploading, onUpload, onCreate }: Props) {
           onUpload={onUpload}
           onChange={setImages}
         />
-        <button disabled={uploading}>Create Series Scenario</button>
+        <button disabled={uploading}>{t('createScenario')}</button>
       </form>
     </div>
   );

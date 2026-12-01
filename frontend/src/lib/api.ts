@@ -1,14 +1,15 @@
 import { getSession } from '../auth/auth';
+import { language, t } from './i18n';
 
 export const api = async (path: string, options: RequestInit = {}) => {
   const isForm = options.body instanceof FormData;
   const token = getSession();
   const response = await fetch('/api/v1' + path, {
     ...options,
-    headers: { ...(isForm ? {} : { 'Content-Type': 'application/json' }), ...(token ? { Authorization: `Bearer ${token}` } : {}), ...options.headers },
+    headers: { 'Accept-Language': language, ...(isForm ? {} : { 'Content-Type': 'application/json' }), ...(token ? { Authorization: `Bearer ${token}` } : {}), ...options.headers },
   });
   const data = await response.json();
-  if (!response.ok) throw new Error(data.message ?? 'Request failed');
+  if (!response.ok) throw new Error(data.message ?? t('requestFailed'));
   return { data, etag: response.headers.get('ETag') };
 };
 

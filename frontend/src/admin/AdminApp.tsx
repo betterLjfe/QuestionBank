@@ -1,3 +1,4 @@
+import { t } from '../lib/i18n';
 import { useEffect, useState } from 'react';
 import { api } from '../lib/api';
 import { loadQuestionPages } from '../lib/pagedQuestions';
@@ -241,7 +242,7 @@ export default function App() {
     <main>
       <header>
         <div>
-          <p className="eyebrow">QUESTION BANK</p>
+          <p className="eyebrow">{t('bank')}</p>
           <h1>{showImport ? 'JSON Import Center' : active ? active.name : 'Dashboard'}</h1>
           <p>
             {showImport
