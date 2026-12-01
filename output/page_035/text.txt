@@ -1,0 +1,247 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 35 of 61
+Browse by topic · All topics (26 topics)
+Question 341
+HOTSPOT
+ Save
+
+Topic 5
+
+You have Azure virtual machines that run Windows Server 2019 and are configured as shown in the following table.
+
+You create a private Azure DNS zone named adatum.com. You configure the adatum.com zone to allow auto registration from VNET1.
+Which A records will be added to the adatum.com zone for each virtual machine? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 342
+HOTSPOT
+ Save
+
+Topic 5
+
+You have an Azure virtual network named VNet1 that connects to your on-premises network by using a site-to-site VPN. VNet1 contains one subnet named
+Sunet1.
+Subnet1 is associated to a network security group (NSG) named NSG1. Subnet1 contains a basic internal load balancer named ILB1. ILB1 has three Azure virtual machines in the backend pool.
+You need to collect data about the IP addresses that connects to ILB1. You must be able to run interactive queries from the Azure portal against the collected data.
+What should you do? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 343
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have the Azure virtual networks shown in the following table.
+
+To which virtual networks can you establish a peering connection from VNet1?
+
+A
+VNet2 andVNet3 only
+B
+VNet2 only
+C
+VNet3 and VNet4 only
+D
+VNet2, VNet3, and VNet4
+REVEAL ANSWER
+ Discussion 
+Question 344
+MULTIPLE ANSWERS
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains a virtual network named VNet1. VNet1 contains four subnets named Gateway, Perimeter, NVA, and Production.
+The NVA subnet contains two network virtual appliances (NVAs) that will perform network traffic inspection between the Perimeter subnet and the Production subnet.
+You need to implement an Azure load balancer for the NVAs. The solution must meet the following requirements:
+✑ The NVAs must run in an active-active configuration that uses automatic failover.
+✑ The load balancer must load balance traffic to two services on the Production subnet. The services have different IP addresses.
+Which three actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+Deploy a basic load balancer
+B
+Deploy a standard load balancer
+C
+Add two load balancing rules that have HA Ports and Floating IP enabled
+D
+Add two load balancing rules that have HA Ports enabled and Floating IP disabled
+E
+Add a frontend IP configuration, a backend pool, and a health probe
+F
+Add a frontend IP configuration, two backend pools, and a health probe
+REVEAL ANSWER
+ Discussion 
+Question 345
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription named Subscription1 that contains two Azure virtual networks named VNet1 and VNet2. VNet1 contains a VPN gateway named
+VPNGW1 that uses static routing. There is a site-to-site VPN connection between your on-premises network and VNet1.
+On a computer named Client1 that runs Windows 10, you configure a point-to-site VPN connection to VNet1.
+You configure virtual network peering between VNet1 and VNet2. You verify that you can connect to VNet2 from the on-premises network. Client1 is unable to connect to VNet2.
+You need to ensure that you can connect Client1 to VNet2.
+What should you do?
+
+A
+Download and re-install the VPN client configuration package on Client1.
+B
+Select Allow gateway transit on VNet1.
+C
+Select Allow gateway transit on VNet2.
+D
+Enable BGP on VPNGW1
+REVEAL ANSWER
+ Discussion 
+Question 346
+HOTSPOT
+ Save
+
+Topic 5
+
+You have an Azure subscription. The subscription contains virtual machines that run Windows Server 2016 and are configured as shown in the following table.
+
+You create a public Azure DNS zone named adatum.com and a private Azure DNS zone named contoso.com.
+You create a virtual network link for contoso.com as shown in the following exhibit.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 347
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the resources in the following table.
+
+To which subnets can you apply NSG1?
+
+A
+the subnets on VNet1 only
+B
+the subnets on VNet2 and VNet3 only
+C
+the subnets on VNet2 only
+D
+the subnets on VNet3 only
+E
+the subnets on VNet1, VNet2, and VNet3
+REVEAL ANSWER
+ Discussion 
+Question 348
+DRAG & DROP
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains two virtual networks named VNet1 and VNet2. Virtual machines connect to the virtual networks.
+The virtual networks have the address spaces and the subnets configured as shown in the following table.
+
+You need to add the address space of 10.33.0.0/16 to VNet1. The solution must ensure that the hosts on VNet1 and VNet2 can communicate.
+Which three actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+Select and Place:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 349
+HOTSPOT
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the resource groups shown in the following table.
+
+RG1 contains the resources shown in the following table.
+
+VM1 is running and connects to NIC1 and Disk1. NIC1 connects to VNET1.
+RG2 contains a public IP address named IP2 that is in the East US location. IP2 is not assigned to a virtual machine.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 350
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure web app named webapp1.
+You have a virtual network named VNET1 and an Azure virtual machine named VM1 that hosts a MySQL database. VM1 connects to VNET1.
+You need to ensure that webapp1 can access the data hosted on VM1.
+What should you do?
+
+A
+Deploy an internal load balancer
+B
+Peer VNET1 to another virtual network
+C
+Connect webapp1 to VNET1
+D
+Deploy an Azure Application Gateway
+REVEAL ANSWER
+ Discussion 
+1
+…
+33
+34
+35
+36
+37
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

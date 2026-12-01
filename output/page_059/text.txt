@@ -1,0 +1,330 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 59 of 61
+Browse by topic · All topics (26 topics)
+Question 581
+SINGLE ANSWER
+ Save
+
+Storage
+
+You grant a partner access to a blob container by issuing a service shared access signature (SAS) with a one-year expiry.
+You need to be able to revoke this SAS immediately if the partner is compromised. The solution must not regenerate the storage account keys and must not affect any other SAS tokens.
+What should you associate the SAS with when you create it?
+
+A
+
+a stored access policy on the container
+
+B
+
+an account SAS scoped to the Blob service
+
+C
+
+a user delegation key for the storage account
+
+D
+
+a read-only lock on the storage account
+
+REVEAL ANSWER
+ Discussion 
+Question 582
+SINGLE ANSWER
+ Save
+
+Storage
+
+You store compliance archives as block blobs. The data is read at most once or twice a year, a retrieval latency of several hours is acceptable, and storage cost must be as low as possible.
+Which blob access tier should you use?
+
+A
+
+Hot
+
+B
+
+Cool
+
+C
+
+Cold
+
+D
+
+Archive
+
+REVEAL ANSWER
+ Discussion 
+Question 583
+SINGLE ANSWER
+ Save
+
+Storage
+
+You configure identity-based access over SMB for an Azure file share by using Microsoft Entra Kerberos.
+Members of a group named Analysts must be able to read, write, and delete files on the share, but they must not be allowed to change NTFS-level permissions.
+The solution must use the principle of least privilege.
+Which Azure RBAC role should you assign to Analysts on the file share?
+
+A
+
+Storage File Data SMB Share Reader
+
+B
+
+Storage File Data SMB Share Contributor
+
+C
+
+Storage File Data SMB Share Elevated Contributor
+
+D
+
+Storage Blob Data Contributor
+
+REVEAL ANSWER
+ Discussion 
+Question 584
+MULTIPLE ANSWERS
+ Save
+
+Storage
+
+You have a storage account named storage1. You need to restrict network access to storage1 so that it is reachable only from a subnet named Subnet1 in VNet1 and from your on-premises public IP range 203.0.113.0/24. All other access must be blocked.
+Which three actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+
+Add a private endpoint for storage1.
+
+B
+
+Set Public network access on storage1 to Enabled from selected virtual networks and IP addresses.
+
+C
+
+Enable Allow trusted Microsoft services to access this storage account.
+
+D
+
+Add a Microsoft.Storage service endpoint to Subnet1, then add Subnet1 to the storage1 firewall.
+
+E
+
+Add the 203.0.113.0/24 IP range to the storage1 firewall.
+
+REVEAL ANSWER
+ Discussion 
+Question 585
+SINGLE ANSWER
+ Save
+
+Storage
+
+An administrator accidentally deleted several blobs three days ago. You did not create snapshots or enable versioning beforehand.
+You need to enable a feature so that, going forward, deleted blobs can be restored for a configurable retention period.
+What should you enable on the storage account?
+
+A
+
+blob snapshots
+
+B
+
+blob versioning
+
+C
+
+blob soft delete
+
+D
+
+object replication
+
+REVEAL ANSWER
+ Discussion 
+Question 586
+SINGLE ANSWER
+ Save
+
+Storage
+
+You need a scriptable, command-line tool to copy a large number of blobs from an on-premises server to an Azure Storage account over the network.
+Which tool should you use?
+
+A
+
+AzCopy
+
+B
+
+Azure Storage Explorer
+
+C
+
+Azure Import/Export
+
+D
+
+Azure File Sync
+
+REVEAL ANSWER
+ Discussion 
+Question 587
+SINGLE ANSWER
+ Save
+
+Storage
+
+A storage account contains several blob containers. For one container named legal1, the security team requires that its blobs be encrypted at rest with a customer-managed key that is different from the key protecting the rest of the account.
+What should you create to meet this requirement with the least administrative effort?
+
+A
+
+a second storage account that uses its own customer-managed key
+
+B
+
+a stored access policy for legal1
+
+C
+
+a lifecycle management rule for legal1
+
+D
+
+an encryption scope that uses a customer-managed key, applied to legal1
+
+REVEAL ANSWER
+ Discussion 
+Question 588
+MULTIPLE ANSWERS
+ Save
+
+Storage
+
+You have two general-purpose v2 storage accounts named source1 and dest1 in different regions.
+You need to asynchronously replicate block blobs from a container in source1 to a container in dest1 by using object replication.
+Which two features must you enable? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+
+point-in-time restore on dest1
+
+B
+
+blob versioning on both source1 and dest1
+
+C
+
+the hierarchical namespace on both accounts
+
+D
+
+the change feed on source1
+
+E
+
+a stored access policy on the source container
+
+REVEAL ANSWER
+ Discussion 
+Question 589
+SINGLE ANSWER
+ Save
+
+Storage
+
+You plan to create a storage account that must support blob access tiers (Hot, Cool, and Archive) and lifecycle management policies at the lowest cost, using standard performance.
+Which account kind should you select?
+
+A
+
+General-purpose v1
+
+B
+
+General-purpose v2
+
+C
+
+BlockBlobStorage
+
+D
+
+FileStorage
+
+REVEAL ANSWER
+ Discussion 
+Question 590
+SINGLE ANSWER
+ Save
+
+Compute
+
+You want to define Azure infrastructure as code by using Microsoft's domain-specific language that has a simpler syntax than JSON and compiles down to Azure Resource Manager (ARM) templates.
+Which technology should you use?
+
+A
+
+an ARM template parameters file
+
+B
+
+an Azure Automation runbook
+
+C
+
+Bicep
+
+D
+
+an Azure CLI deployment script
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+57
+58
+59
+60
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

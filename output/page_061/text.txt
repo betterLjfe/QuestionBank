@@ -1,0 +1,306 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 9 of 609 · page 61 of 61
+Browse by topic · All topics (26 topics)
+Question Series Scenario
+
+You manage an Azure subscription that contains the following resources:
+• VNet1 (address space 10.1.0.0/16) in East US, with Subnet1 (10.1.1.0/24) that contains VM1.
+• VNet2 (address space 10.2.0.0/16) in East US, with Subnet2 (10.2.1.0/24) that contains VM2.
+• Virtual network peering between VNet1 and VNet2 with the default settings; the peering status is Connected on both sides.
+• NSG1 is associated with Subnet1 and NSG2 is associated with Subnet2.
+Unless a question states otherwise, both NSGs contain only Azure's default security rules. Evaluate each question in this set independently.
+
+Question 601
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+ SERIES SCENARIO
+
+You need to block RDP (TCP 3389) from Subnet1 to VM2 while still allowing all other traffic from Subnet1 to reach VM2.
+What should you do?
+
+A
+
+On NSG2, add an inbound rule that denies TCP 3389 from source 10.1.1.0/24 with a priority of 100.
+
+B
+
+On NSG2, add an outbound rule that denies TCP 3389 to destination 10.1.1.0/24.
+
+C
+
+On NSG1, add an inbound rule that denies TCP 3389 from source 10.2.1.0/24.
+
+D
+
+Remove the virtual network peering between VNet1 and VNet2.
+
+REVEAL ANSWER
+ Discussion 
+Question 602
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+ SERIES SCENARIO
+
+Traffic to VM2 is being dropped and you suspect an NSG rule conflict. Both a subnet NSG and a NIC-level NSG apply to VM2.
+You need to view the single, combined set of security rules that is actually applied to VM2's network interface, taking both NSGs into account.
+Which Azure Network Watcher capability should you use?
+
+A
+
+IP flow verify
+
+B
+
+Connection Monitor
+
+C
+
+NSG flow logs
+
+D
+
+Effective security rules for the network interface
+
+REVEAL ANSWER
+ Discussion 
+Question 603
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+
+You need to allow administrators to connect to Azure virtual machines by using RDP and SSH through the Azure portal over TLS, without assigning public IP addresses to the virtual machines.
+Which service should you deploy?
+
+A
+
+a public load balancer
+
+B
+
+Azure Bastion
+
+C
+
+a NAT gateway
+
+D
+
+a site-to-site VPN gateway
+
+REVEAL ANSWER
+ Discussion 
+Question 604
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+
+An application on a virtual machine must reach an Azure Storage account over a private IP address inside your virtual network. You also need to disable the storage account's public endpoint entirely.
+What should you configure?
+
+A
+
+a Microsoft.Storage service endpoint on the subnet
+
+B
+
+a private endpoint for the storage account
+
+C
+
+a NAT gateway on the subnet
+
+D
+
+virtual network peering to the storage account
+
+REVEAL ANSWER
+ Discussion 
+Question 605
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+
+You configure an Azure Load Balancer to distribute inbound traffic across a backend pool of virtual machines.
+You need the load balancer to stop sending new connections to any instance that becomes unhealthy.
+Which load balancer component detects instance health?
+
+A
+
+an inbound NAT rule
+
+B
+
+a frontend IP configuration
+
+C
+
+a health probe
+
+D
+
+an outbound rule
+
+REVEAL ANSWER
+ Discussion 
+Question 606
+MULTIPLE ANSWERS
+ Save
+
+Networking and Monitoring
+
+You need to configure Azure Monitor so that when the CPU on VM1 stays above 90 percent for five minutes, the system both emails an administrator and triggers an Azure Function.
+Which two resources should you create? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+
+a metric alert rule for VM1 that monitors Percentage CPU
+
+B
+
+a Log Analytics workspace
+
+C
+
+a diagnostic setting on VM1
+
+D
+
+an action group that contains an email action and an Azure Function action
+
+E
+
+an alert processing rule
+
+REVEAL ANSWER
+ Discussion 
+Question 607
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+
+You need to continuously measure the latency and packet loss between an Azure virtual machine named VM1 and an on-premises server, and receive an alert if reachability degrades over time.
+Which Azure Network Watcher capability should you use?
+
+A
+
+IP flow verify
+
+B
+
+Effective routes
+
+C
+
+a metric alert on the VM's CPU
+
+D
+
+Connection Monitor
+
+REVEAL ANSWER
+ Discussion 
+Question 608
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+
+You need to back up an Azure virtual machine by using Azure Backup.
+What should you create first?
+
+A
+
+a backup policy
+
+B
+
+an Azure Backup vault
+
+C
+
+a Recovery Services vault
+
+D
+
+a general-purpose v2 storage account
+
+REVEAL ANSWER
+ Discussion 
+Question 609
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+
+Line-of-business virtual machines in the East US region perform frequent disk writes.
+You need to be able to bring these VMs online in the West US region during a regional outage, with the smallest possible data loss and a defined recovery point.
+Which solution meets the requirement?
+
+A
+
+Configure Azure Backup with a daily backup policy and restore the VMs to West US during an outage.
+
+B
+
+Enable Azure Site Recovery replication for the VMs to West US and fail over during an outage.
+
+C
+
+Change the VMs' managed disks to geo-redundant storage and reattach them in West US.
+
+D
+
+Distribute the VMs across availability zones in East US.
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+59
+60
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 61 | ExamBase

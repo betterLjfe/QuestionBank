@@ -1,0 +1,273 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 26 of 61
+Browse by topic · All topics (26 topics)
+Question 251
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure Active Directory (Azure AD) tenant named adatum.com that contains the users shown in the following table.
+
+Adatum.com has the following configurations:
+✑ Users may join devices to Azure AD is set to User1.
+✑ Additional local administrators on Azure AD joined devices is set to None.
+You deploy Windows 10 to a computer named Computer1. User1 joins Computer1 to adatum.com.
+You need to identify the local Administrator group membership on Computer1.
+Which users are members of the local Administrators group?
+
+A
+User1 only
+B
+User2 only
+C
+User1 and User2 only
+D
+User1, User2, and User3 only
+E
+User1, User2, User3, and User4
+REVEAL ANSWER
+ Discussion 
+Question 252
+HOTSPOT
+ Save
+
+Topic 4
+
+You have Azure subscriptions named Subscription1 and Subscription2.
+Subscription1 has following resource groups:
+
+RG1 includes a web app named App1 in the West Europe location.
+Subscription2 contains the following resource groups:
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 253
+HOTSPOT
+ Save
+
+Topic 4
+
+You have an Azure subscription named Subscription1 that contains the following resource group:
+✑ Name: RG1
+✑ Region: West US
+✑ Tag: `tag1`: `value1`
+You assign an Azure policy named Policy1 to Subscription1 by using the following configurations:
+✑ Exclusions: None
+✑ Policy definition: Append a tag and its value to resources
+✑ Assignment name: Policy1
+✑ Parameters:
+✑ Tag name: tag2
+
+Tag value: value2 -
+
+After Policy1 is assigned, you create a storage account that has the following configuration:
+✑ Name: storage1
+✑ Location: West US
+✑ Resource group: RG1
+✑ Tags: `tag3`: `value3`
+You need to identify which tags are assigned to each resource.
+What should you identify? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 254
+HOTSPOT
+ Save
+
+Topic 4
+
+You have an Azure subscription named Subscription1.
+In Subscription1, you create an alert rule named Alert1.
+The Alert1 action group is configured as shown in the following exhibit.
+
+Alert1 alert criteria triggered every minute.
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 255
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription named Subscription1 that contains the resources shown in the following table.
+
+You create virtual machines in Subscription1 as shown in the following table.
+
+You plan to use Vault1 for the backup of as many virtual machines as possible.
+Which virtual machines can be backed up to Vault1?
+
+A
+VM1 only
+B
+VM3 and VMC only
+C
+VM1, VM2, VM3, VMA, VMB, and VMC
+D
+VM1, VM3, VMA, and VMC only
+E
+VM1 and VM3 only
+REVEAL ANSWER
+ Discussion 
+Question 256
+MULTIPLE ANSWERS
+ Save
+
+Topic 4
+
+You have an Azure Kubernetes Service (AKS) cluster named AKS1.
+You need to configure cluster autoscaler for AKS1.
+Which two tools should you use? Each correct answer presents a complete solution.
+NOTE: Each correct selection is worth one point.
+
+A
+the kubectl command
+B
+the az aks command
+C
+the Set-AzVm cmdlet
+D
+the Azure portal
+E
+the Set-AzAks cmdlet
+REVEAL ANSWER
+ Discussion 
+Question 257
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You create the following resources in an Azure subscription:
+✑ An Azure Container Registry instance named Registry1
+✑ An Azure Kubernetes Service (AKS) cluster named Cluster1
+You create a container image named App1 on your administrative workstation.
+You need to deploy App1 to Cluster1.
+What should you do first?
+
+A
+Run the docker push command.
+B
+Create an App Service plan.
+C
+Run the az acr build command.
+D
+Run the az aks create command.
+REVEAL ANSWER
+ Discussion 
+Question 258
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+You need to configure a proximity placement group for VMSS1.
+Which proximity placement groups should you use?
+
+A
+Proximity2 only
+B
+Proximity1, Proximity2, and Proximity3
+C
+Proximity1 only
+D
+Proximity1 and Proximity3 only
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You have an Azure subscription named Subscription1. Subscription1 contains a resource group named RG1. RG1 contains resources that were deployed by using templates.
+You need to view the date and time when the resources were created in RG1.
+
+Question 259
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: From the Subscriptions blade, you select the subscription, and then click Resource providers.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 260
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: From the RG1 blade, you click Automation script.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+1
+…
+24
+25
+26
+27
+28
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

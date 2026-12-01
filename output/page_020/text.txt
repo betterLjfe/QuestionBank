@@ -1,0 +1,287 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 20 of 61
+Browse by topic · All topics (26 topics)
+Question 191
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure Storage account named storage1.
+
+For storage1, you create an encryption scope named Scope1.
+
+Which storage types can you encrypt by using Scope?
+A
+file shares only
+B
+containers only
+C
+file shares and containers only
+D
+containers and tables only
+E
+file shares, containers, and tables only
+F
+file shares, containers, tables, and queues
+REVEAL ANSWER
+ Discussion 
+Question 192
+HOTSPOT
+ Save
+
+Topic 3
+
+HOTSPOT
+-
+
+You have an Azure subscription.
+
+You plan to create a role definition to meet the following requirements:
+
+• Users must be able to view the configuration data of a storage account.
+• Users must be able to perform all actions on a virtual network.
+• The solution must use the principle of least privilege.
+
+What should you include in the role definition for each requirement? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 193
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription named Subscription1.
+
+You have 5 TB of data that you need to transfer to Subscription1.
+
+You plan to use an Azure Import/Export job.
+
+What can you use as the destination of the imported data?
+A
+Azure Data Factory
+B
+the Azure File Sync Storage Sync Service
+C
+Azure File Storage
+D
+Azure SQL Database
+REVEAL ANSWER
+ Discussion 
+Question 194
+HOTSPOT
+ Save
+
+Topic 3
+
+
+You have an Azure subscription that contains a virtual machine named VM1.
+
+To VM1, you plan to add a 1-TB data disk that meets the following requirements:
+
+• Provides data resiliency in the event of a datacenter outage.
+• Provides the lowest latency and the highest performance.
+• Ensures that no data loss occurs if a host fails.
+
+You need to recommend which type of storage and host caching to configure for the new data disk.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 195
+MULTIPLE ANSWERS
+ Save
+
+Topic 3
+
+You have an Azure virtual machine named VM1 and an Azure key vault named Vault1.
+
+On VM1, you plan to configure Azure Disk Encryption to use a key encryption key (KEK).
+
+You need to prepare Vault1 for Azure Disk Encryption.
+
+Which two actions should you perform on Vault1? Each correct answer presents part of the solution.
+
+NOTE: Each correct selection is worth one point.
+A
+Select Azure Virtual machines for deployment.
+B
+Create a new key.
+C
+Create a new secret.
+D
+Configure a key rotation policy.
+E
+Select Azure Disk Encryption for volume encryption.
+REVEAL ANSWER
+ Discussion 
+Question 196
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains a virtual machine named VM1 and an Azure key vault named KV1.
+
+You need to configure encryption for VM1. The solution must meet the following requirements:
+
+• Store and use the encryption key in KV1.
+• Maintain encryption if VM1 is downloaded from Azure.
+• Encrypt both the operating system disk and the data disks.
+
+Which encryption method should you use?
+A
+customer-managed keys
+B
+Confidential disk encryption
+C
+Azure Disk Encryption
+D
+encryption at host
+REVEAL ANSWER
+ Discussion 
+Question 197
+HOTSPOT
+ Save
+
+Topic 3
+
+HOTSPOT
+-
+
+You have an Azure subscription that contains a storage account named storage1.
+
+You need to configure a shared access signature (SAS) to ensure that users can only download blobs securely by name.
+
+Which two settings should you configure? To answer, select the appropriate settings in the answer area.
+
+NOTE: Each correct answer is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 198
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains a storage account named storage1. The storage1 account contains a container named container1.
+
+You need to configure access to container1. The solution must meet the following requirements:
+• Only allow read access.
+• Allow both HTTP and HTTPS protocols.
+• Apply access permissions to all the content in the container.
+
+What should you use?
+A
+an access policy
+B
+a shared access signature (SAS)
+C
+Azure Content Delivery Network (CDN)
+D
+access keys
+REVEAL ANSWER
+ Discussion 
+Question 199
+MULTIPLE ANSWERS
+ Save
+
+Topic 3
+
+You need to create an Azure Storage account named storage1. The solution must meet the following requirements:
+
+• Support Azure Data Lake Storage.
+• Minimize costs for infrequently accessed data.
+• Automatically replicate data to a secondary Azure region.
+
+Which three options should you configure for storage1? Each correct answer presents part of the solution.
+
+NOTE: Each correct answer is worth one point.
+A
+zone-redundant storage (ZRS)
+B
+the Cool access tire
+C
+geo-redundant storage (GRS)
+D
+the Hot access tier
+E
+hierarchical namespace
+REVEAL ANSWER
+ Discussion 
+Question 200
+HOTSPOT
+ Save
+
+Topic 3
+
+HOTSPOT
+-
+
+You have an Azure Storage account named storage1 that contains two containers named container1 and container2. Blob versioning is enabled for both containers.
+
+You periodically take blob snapshots of critical blobs.
+
+You create the following lifecycle management policy.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+18
+19
+20
+21
+22
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 20 | ExamBase

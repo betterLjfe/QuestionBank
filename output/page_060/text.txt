@@ -1,0 +1,338 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 60 of 61
+Browse by topic · All topics (26 topics)
+Question 591
+SINGLE ANSWER
+ Save
+
+Compute
+
+You have a virtual machine named VM1 that is currently running.
+You attempt to resize VM1 to a larger size, but that size is not listed as available for VM1.
+You confirm the size exists and has capacity in the region.
+What should you do first to make the size available for VM1?
+
+A
+
+Create a proximity placement group and move VM1 into it.
+
+B
+
+Deallocate VM1.
+
+C
+
+Convert VM1 to use availability zones.
+
+D
+
+Move VM1 to a different resource group.
+
+REVEAL ANSWER
+ Discussion 
+Question 592
+SINGLE ANSWER
+ Save
+
+Compute
+
+You deploy three virtual machines that host a stateless web tier in a single Azure region.
+You need the deployment to remain available if an entire datacenter in the region fails, and you want the highest connectivity SLA that a single region can offer for this configuration.
+What should you do?
+
+A
+
+Place the three virtual machines in a single availability set.
+
+B
+
+Place the three virtual machines in a proximity placement group.
+
+C
+
+Place the three virtual machines in a virtual machine scale set pinned to one zone.
+
+D
+
+Distribute the three virtual machines across three availability zones.
+
+REVEAL ANSWER
+ Discussion 
+Question 593
+MULTIPLE ANSWERS
+ Save
+
+Compute
+
+You have a web app named webapp1 that runs in an App Service plan on the Free (F1) pricing tier.
+You need to add a staging deployment slot that you can later swap into production.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+
+Scale up the App Service plan to the Standard tier or higher.
+
+B
+
+Enable the Always On setting for webapp1.
+
+C
+
+Add a deployment slot to webapp1.
+
+D
+
+Deploy webapp1 to a second App Service plan.
+
+E
+
+Configure autoscale for the App Service plan.
+
+REVEAL ANSWER
+ Discussion 
+Question 594
+SINGLE ANSWER
+ Save
+
+Compute
+
+You have an Azure container registry named ContReg1 that uses the Standard service tier.
+Developers in three regions report slow image pulls, and you need to geo-replicate ContReg1 so that each region pulls from a local replica.
+What should you do first?
+
+A
+
+Upgrade ContReg1 to the Premium service tier.
+
+B
+
+Enable the admin user on ContReg1.
+
+C
+
+Create a webhook for ContReg1.
+
+D
+
+Enable content trust for ContReg1.
+
+REVEAL ANSWER
+ Discussion 
+Question 595
+SINGLE ANSWER
+ Save
+
+Compute
+
+You need to encrypt the managed OS and data disks of a virtual machine at rest by using a customer-managed key stored in Azure Key Vault.
+The encryption must be transparent to the guest operating system and require the least ongoing management.
+What should you use?
+
+A
+
+Azure Disk Encryption with a key encryption key (KEK)
+
+B
+
+a stored access policy on the key vault
+
+C
+
+a disk encryption set that references a key in Azure Key Vault
+
+D
+
+an encryption scope that uses a customer-managed key
+
+REVEAL ANSWER
+ Discussion 
+Question 596
+SINGLE ANSWER
+ Save
+
+Compute
+
+A resource group named RG1 contains a storage account named legacy1 that was created manually and is not defined in any template.
+You deploy an ARM template to RG1 by using Complete deployment mode. The template defines a virtual network and a network security group, but not legacy1.
+What happens to legacy1 when the deployment completes?
+
+A
+
+legacy1 is left unchanged.
+
+B
+
+legacy1 is deleted.
+
+C
+
+The deployment fails with a validation error.
+
+D
+
+legacy1 is moved to a new resource group.
+
+REVEAL ANSWER
+ Discussion 
+Question 597
+SINGLE ANSWER
+ Save
+
+Compute
+
+You need to run a single container for a short-lived batch job. The solution must start quickly, bill per second, and require no cluster or orchestrator to manage.
+Which Azure service should you use?
+
+A
+
+Azure Container Instances
+
+B
+
+Azure Kubernetes Service
+
+C
+
+Azure Container Apps
+
+D
+
+Azure App Service
+
+REVEAL ANSWER
+ Discussion 
+Question 598
+SINGLE ANSWER
+ Save
+
+Compute
+
+You are deploying a set of event-driven microservices as containers.
+The platform must scale each service out on HTTP and queue load and scale it back to zero replicas when idle, without you managing any Kubernetes cluster.
+Which Azure service should you use?
+
+A
+
+Azure Container Instances
+
+B
+
+Azure Kubernetes Service
+
+C
+
+Azure App Service
+
+D
+
+Azure Container Apps
+
+REVEAL ANSWER
+ Discussion 
+Question 599
+SINGLE ANSWER
+ Save
+
+Compute
+
+A web app runs in an App Service plan on the Standard tier.
+You need the plan to add instances automatically when the average CPU across instances exceeds 80 percent, and remove them when load falls.
+What should you configure?
+
+A
+
+Scale up the App Service plan to a larger instance size.
+
+B
+
+Add a deployment slot to the web app.
+
+C
+
+An autoscale rule that adds instances when average CPU exceeds 80 percent.
+
+D
+
+Manually increase the instance count of the App Service plan.
+
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+
+You manage an Azure subscription that contains the following resources:
+• VNet1 (address space 10.1.0.0/16) in East US, with Subnet1 (10.1.1.0/24) that contains VM1.
+• VNet2 (address space 10.2.0.0/16) in East US, with Subnet2 (10.2.1.0/24) that contains VM2.
+• Virtual network peering between VNet1 and VNet2 with the default settings; the peering status is Connected on both sides.
+• NSG1 is associated with Subnet1 and NSG2 is associated with Subnet2.
+Unless a question states otherwise, both NSGs contain only Azure's default security rules. Evaluate each question in this set independently.
+
+Question 600
+SINGLE ANSWER
+ Save
+
+Networking and Monitoring
+ SERIES SCENARIO
+
+VM1 attempts to open an RDP (TCP 3389) connection to VM2's private IP address.
+With the configuration as described, what is the result?
+
+A
+
+The connection succeeds, because the default AllowVNetInBound rule permits traffic within the virtual network and the VirtualNetwork service tag includes peered address spaces.
+
+B
+
+The connection fails, because peered virtual networks are not covered by the VirtualNetwork service tag.
+
+C
+
+The connection fails, because a default NSG rule explicitly denies port 3389.
+
+D
+
+The connection succeeds only after you add a user-defined route between the subnets.
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+58
+59
+60
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

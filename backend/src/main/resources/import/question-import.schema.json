@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://question-admin.local/schemas/question-import-v1.json",
+  "title": "Question Admin JSON Import",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "certificationId", "questions"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "certificationId": { "type": "string", "minLength": 1 },
+    "sourceName": { "type": "string", "maxLength": 240 },
+    "scenarios": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/scenario" }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10000,
+      "items": { "$ref": "#/$defs/question" }
+    }
+  },
+  "$defs": {
+    "scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "title", "kind", "content"],
+      "properties": {
+        "key": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "kind": { "enum": ["case_study", "series"] },
+        "content": { "type": "object" },
+        "mediaIds": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "content"],
+      "properties": {
+        "externalId": { "type": "string", "maxLength": 240 },
+        "type": {
+          "enum": [
+            "single_choice", "multiple_choice", "yes_no", "true_false", "matching",
+            "ordering", "drag_drop", "hotspot", "dropdown", "fill_blank"
+          ]
+        },
+        "difficulty": { "type": "string", "default": "medium" },
+        "language": { "type": "string", "default": "vi" },
+        "content": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["stem"],
+          "properties": {
+            "stem": {},
+            "explanation": {},
+            "interaction": { "type": "object" },
+            "answer": { "type": "object" }
+          }
+        },
+        "source": { "type": "object" },
+        "tags": { "type": "array" },
+        "mediaIds": { "type": "array", "items": { "type": "string" } },
+        "scenarioKey": { "type": "string" },
+        "scenarioId": { "type": "string" },
+        "position": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

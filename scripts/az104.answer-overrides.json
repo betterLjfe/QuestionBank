@@ -1,0 +1,1313 @@
+{
+  "13": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "14": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "15": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "16": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "18": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "19": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "20": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "21": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "22": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "23": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "25": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "27": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "29": {
+    "optionIds": [
+      "A",
+      "E"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "30": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "32": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "33": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "37": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "38": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "39": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "41": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "42": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "43": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "45": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "46": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "50": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "52": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "53": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "56": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "58": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "59": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "61": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "62": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "63": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "64": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "65": {
+    "optionIds": [
+      "B",
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "66": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "67": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "68": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "71": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "72": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "74": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "76": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "77": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "79": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "81": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "82": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "85": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "86": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "87": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "88": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "91": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "92": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "93": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "97": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "99": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "100": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "123": {
+    "optionIds": [
+      "B",
+      "C",
+      "E"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "141": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "143": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "144": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "145": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "171": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "172": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "174": {
+    "optionIds": [
+      "E"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "177": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "178": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "180": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "191": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "193": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "195": {
+    "optionIds": [
+      "B",
+      "E"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "196": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "198": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "199": {
+    "optionIds": [
+      "B",
+      "C",
+      "E"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "201": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "202": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "203": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "211": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "212": {
+    "optionIds": [
+      "E"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "214": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "216": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "217": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "218": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "219": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "231": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "232": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "233": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "234": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "235": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "236": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "237": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "240": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "261": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "262": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "264": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "265": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "266": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "267": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "270": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "281": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "282": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "284": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "286": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "287": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "289": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "290": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "291": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "292": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "294": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "296": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "300": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "321": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "322": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "324": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "325": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "326": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "328": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "329": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "330": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "351": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "352": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "353": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "354": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "355": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "357": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "358": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "359": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "360": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "381": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "382": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "386": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "387": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "388": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "389": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "390": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "411": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "413": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "414": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "417": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "418": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "420": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "441": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "444": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "445": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "446": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "448": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "449": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "450": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "472": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "475": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "476": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "480": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "491": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "494": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "496": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "499": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "500": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "541": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "542": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "543": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "544": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "570": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "571": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "572": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "573": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "574": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "575": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "576": {
+    "optionIds": [
+      "B",
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "577": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "578": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "579": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "580": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "581": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "582": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "583": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "584": {
+    "optionIds": [
+      "B",
+      "D",
+      "E"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "585": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "586": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "587": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "588": {
+    "optionIds": [
+      "B",
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "589": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "590": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "591": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "592": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "593": {
+    "optionIds": [
+      "A",
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "594": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "595": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "596": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "597": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "598": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "599": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "600": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "601": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "602": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "603": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "604": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "605": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "606": {
+    "optionIds": [
+      "A",
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "607": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "608": {
+    "optionIds": [
+      "C"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "609": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "reviewed_source_explanation"
+  },
+  "11": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "user_provided",
+    "rationale": "Answer supplied by the user in this conversation."
+  },
+  "36": {
+    "optionIds": [
+      "B"
+    ],
+    "provenance": "user_provided",
+    "rationale": "Answer supplied by the user in this conversation."
+  },
+  "54": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "assistant_inferred",
+    "rationale": "The shared scenario requires creating Logic Apps in resource group Dev. Logic App Contributor grants management of Logic Apps; assigning it at Dev satisfies that scope.",
+    "references": [
+      "https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/integration"
+    ],
+    "needsReview": false
+  },
+  "210": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "assistant_inferred",
+    "rationale": "Under the direct-conversion interpretation, storage1 is Standard StorageV2 with LRS. storage2 uses RA-GRS and requires a preliminary switch to LRS; storage3 is labelled premium BlobStorage in the exhibit and is not the standard GPv2 conversion path.",
+    "references": [
+      "https://learn.microsoft.com/en-us/azure/storage/common/redundancy-migration"
+    ],
+    "needsReview": true,
+    "reviewNote": "Assumes direct conversion in the original exam context. Modern conversion paths and the ambiguous premium BlobStorage label make the wording version-sensitive."
+  },
+  "215": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "assistant_inferred",
+    "rationale": "Using the existing-resource table: cont1 is in an account with hierarchical namespace, and share1 and share2 support directories. cont2 in storage2 has a flat namespace. Therefore cont1, share1 and share2 satisfy real directory organization.",
+    "references": [
+      "https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-namespace",
+      "https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction"
+    ],
+    "needsReview": true,
+    "reviewNote": "The planned changes also name a new cont2 in storage1, while the existing table names cont2 in storage2. Answer D assumes the options refer to the existing table."
+  },
+  "285": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "assistant_inferred",
+    "rationale": "In the legacy scenario, the Microsoft Monitoring Agent collects System events into the configured Log Analytics workspace; a log alert can count error events over one hour and trigger when the count exceeds two.",
+    "references": [
+      "https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-migration"
+    ],
+    "needsReview": true,
+    "reviewNote": "MMA is retired. This is the expected answer for the historical scenario, not a recommendation for a new deployment."
+  },
+  "442": {
+    "optionIds": [
+      "A"
+    ],
+    "provenance": "assistant_inferred",
+    "rationale": "The question asks for inbound access on the target virtual machines. Bastion connects to target VMs on SSH 22 or RDP 3389; only 22 is offered. Port 443 is the client-to-Bastion path.",
+    "references": [
+      "https://learn.microsoft.com/en-us/azure/bastion/bastion-nsg"
+    ],
+    "needsReview": false
+  },
+  "479": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "assistant_inferred",
+    "rationale": "The intended historical answer is to change OS type from Windows to Linux so the container can use private networking.",
+    "references": [
+      "https://learn.microsoft.com/en-us/azure/container-instances/container-instances-virtual-network-concepts"
+    ],
+    "needsReview": true,
+    "reviewNote": "Current documentation supports VNet deployment for both Linux and Windows. D is inferred for the older limitation assumed by this question; the question needs modernization."
+  },
+  "549": {
+    "optionIds": [
+      "D"
+    ],
+    "provenance": "assistant_inferred",
+    "rationale": "The scenario specifically requests the classic Service Administrator role. The historical portal flow changed that administrator through the subscription Properties, rather than assigning an Entra directory role.",
+    "references": [
+      "https://learn.microsoft.com/en-us/azure/role-based-access-control/classic-administrators",
+      "https://learn.microsoft.com/en-us/azure/billing-add-change-azure-subscription-administrator"
+    ],
+    "needsReview": true,
+    "reviewNote": "Classic Service Administrator is retired. Current administration uses Owner via IAM; D is an inferred historical exam answer, not current portal guidance."
+  }
+}

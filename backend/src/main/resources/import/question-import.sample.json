@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "certificationId": "SELECT_CERTIFICATION",
+  "sourceName": "sample-scenario-questions.json",
+  "scenarios": [
+    {
+      "key": "sample-case",
+      "title": "Sample scenario (test data)",
+      "kind": "series",
+      "content": {
+        "stem": {
+          "format": "markdown",
+          "text": "[TEST DATA] Một ứng dụng cần được triển khai an toàn."
+        }
+      },
+      "mediaIds": []
+    }
+  ],
+  "questions": [
+    {
+      "externalId": "SAMPLE-001",
+      "type": "single_choice",
+      "difficulty": "easy",
+      "language": "vi",
+      "scenarioKey": "sample-case",
+      "position": 0,
+      "content": {
+        "stem": { "format": "markdown", "text": "[TEST DATA] Bước đầu tiên nên làm gì?" },
+        "explanation": { "format": "markdown", "text": "Đánh giá yêu cầu trước khi triển khai." },
+        "interaction": {
+          "options": [
+            { "id": "a", "content": { "text": "Đánh giá yêu cầu" } },
+            { "id": "b", "content": { "text": "Bỏ qua kiểm thử" } }
+          ]
+        },
+        "answer": { "optionIds": ["a"] }
+      },
+      "source": { "name": "Question Admin sample dataset" },
+      "tags": ["TEST_DATA"],
+      "mediaIds": []
+    },
+    {
+      "externalId": "SAMPLE-002",
+      "type": "true_false",
+      "difficulty": "easy",
+      "language": "vi",
+      "scenarioKey": "sample-case",
+      "position": 1,
+      "content": {
+        "stem": { "format": "markdown", "text": "[TEST DATA] Kiểm thử cần được thực hiện trước khi phát hành." },
+        "explanation": { "format": "markdown", "text": "Đây là dữ liệu ví dụ, không dùng cho production." },
+        "interaction": {
+          "statements": [
+            { "id": "statement-1", "content": { "text": "Kiểm thử trước khi phát hành" } }
+          ]
+        },
+        "answer": { "values": { "statement-1": true } }
+      },
+      "source": { "name": "Question Admin sample dataset" },
+      "tags": ["TEST_DATA"],
+      "mediaIds": []
+    }
+  ]
+}

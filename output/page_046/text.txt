@@ -1,0 +1,282 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 46 of 61
+Browse by topic · All topics (26 topics)
+Question 451
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+All the resources connect to a virtual network named VNet1.
+
+You plan to deploy an Azure Bastion host named Bastion1 to VNet1.
+
+Which resources can be protected by using Bastion1?
+A
+VM1 only
+B
+contoso.com only
+C
+App1 and contoso.com only
+D
+VM1 and contoso.com only
+E
+VM1, App1, and contoso.com
+REVEAL ANSWER
+ Discussion 
+Question 452
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have five Azure virtual machines that run Windows Server 2016. The virtual machines are configured as web servers.
+
+You have an Azure load balancer named LB1 that provides load balancing services for the virtual machines.
+
+You need to ensure that visitors are serviced by the same web server for each request.
+
+What should you configure?
+A
+Session persistence to None
+B
+a health probe
+C
+Session persistence to Client IP and protocol
+D
+Idle Time-out (minutes) to 20
+REVEAL ANSWER
+ Discussion 
+Question 453
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have five Azure virtual machines that run Windows Server 2016. The virtual machines are configured as web servers.
+
+You have an Azure load balancer named LB1 that provides load balancing services for the virtual machines.
+
+You need to ensure that visitors are serviced by the same web server for each request.
+
+What should you configure?
+A
+a health probe
+B
+Floating IP (direct server return) to Enabled
+C
+Session persistence to Client IP and protocol
+D
+Protocol to UDP
+REVEAL ANSWER
+ Discussion 
+Question 454
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains 10 virtual machines and the resources shown in the following table.
+
+
+
+You need to ensure that Bastion1 can support 100 concurrent SSH users. The solution must minimize administrative effort.
+
+What should you do first?
+A
+Resize the subnet of Bastion1
+B
+Configure host scaling.
+C
+Create a network security group (NSG)
+D
+Upgrade Bastion1 to the Standard SKU
+REVEAL ANSWER
+ Discussion 
+Question 455
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have five Azure virtual machines that run Windows Server 2016. The virtual machines are configured as web servers.
+
+You have an Azure load balancer named LB1 that provides load balancing services for the virtual machines.
+
+You need to ensure that visitors are serviced by the same web server for each request.
+
+What should you configure?
+A
+Session persistence to Client IP and protocol
+B
+Protocol to UDP
+C
+Session persistence to None
+D
+Floating IP (direct server return) to Disabled
+REVEAL ANSWER
+ Discussion 
+Question 456
+DRAG & DROP
+ Save
+
+Topic 5
+
+DRAG DROP
+-
+
+You have a Windows 11 device named Device and an Azure subscription that contains the resources shown in the following table.
+
+
+
+Device1 has Azure PowerShell and Azure Command-Line Interface (CLI) installed.
+
+From Device1, you need to establish a Remote Desktop connection to VM1.
+
+Which three actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 457
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have five Azure virtual machines that run Windows Server 2016. The virtual machines are configured as web servers.
+
+You have an Azure load balancer named LB1 that provides load balancing services for the virtual machines.
+
+You need to ensure that visitors are serviced by the same web server for each request.
+
+What should you configure?
+A
+Floating IP (direct server return) to Enabled
+B
+Session persistence to Client IP
+C
+Protocol to UDP
+D
+Idle Time-out (minutes) to 20
+REVEAL ANSWER
+ Discussion 
+Question 458
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that has the public IP addresses shown in the following table.
+
+
+
+You plan to deploy an Azure Bastion Basic SKU host named Bastion1.
+
+Which IP addresses can you use?
+A
+IP1 only
+B
+IP1 and IP2 only
+C
+IP3, IP4, and IP5 only
+D
+IP1, IP2, IP4, and IP5 only
+E
+IP1, IP2, IP3, IP4, and IP5
+REVEAL ANSWER
+ Discussion 
+Question 459
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have five Azure virtual machines that run Windows Server 2016. The virtual machines are configured as web servers.
+
+You have an Azure load balancer named LB1 that provides load balancing services for the virtual machines.
+
+You need to ensure that visitors are serviced by the same web server for each request.
+
+What should you configure?
+A
+Floating IP (direct server return) to Disabled
+B
+Floating IP (direct server return) to Enabled
+C
+a health probe
+D
+Session persistence to Client IP
+REVEAL ANSWER
+ Discussion 
+Question 460
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have five Azure virtual machines that run Windows Server 2016. The virtual machines are configured as web servers.
+
+You have an Azure load balancer named LB1 that provides load balancing services for the virtual machines.
+
+You need to ensure that visitors are serviced by the same web server for each request.
+
+What should you configure?
+A
+Floating IP (direct server return) to Enabled
+B
+Idle Time-out (minutes) to 20
+C
+a health probe
+D
+Session persistence to Client IP
+REVEAL ANSWER
+ Discussion 
+1
+…
+44
+45
+46
+47
+48
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

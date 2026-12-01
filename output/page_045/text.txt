@@ -1,0 +1,281 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 45 of 61
+Browse by topic · All topics (26 topics)
+Question 441
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have five Azure virtual machines that run Windows Server 2016. The virtual machines are configured as web servers.
+
+You have an Azure load balancer named LB1 that provides load balancing services for the virtual machines.
+
+You need to ensure that visitors are serviced by the same web server for each request.
+
+What should you configure?
+A
+Floating IP (direct server return) to Disabled
+B
+Session persistence to Client IP
+C
+Protocol to UDP
+D
+Idle Time-out (minutes) to 20
+REVEAL ANSWER
+ Discussion 
+Question 442
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains 20 virtual machines, a network security group (NSG) named NSG1, and two virtual networks named VNET1 and VNET2 that are peered.
+
+You plan to deploy an Azure Bastion Basic SKU host named Bastion1 to VNET1.
+
+You need to configure NSG1 to allow inbound access to the virtual machines via Bastion1.
+
+Which port should you configure for the inbound security rule?
+A
+22
+B
+443
+C
+389
+D
+8080
+REVEAL ANSWER
+ Discussion 
+Question 443
+HOTSPOT
+ Save
+
+Topic 5
+
+HOTSPOT
+-
+
+Your network contains an on-premises Active Directory Domain Services (AD DS) domain named contoso.com. The domain contains the servers shown in the following table.
+
+
+
+You plan to migrate contoso.com to Azure.
+
+You create an Azure virtual network named VNET1 that has the following settings:
+
+• Address space: 10.0.0.0/16
+• Subnet:
+o Name: Subnet1
+o IPv4: 10.0.1.0/24
+
+You need to move DC1 to VNET1. The solution must ensure that the member servers in contoso.com can resolve AD DS DNS names.
+
+How should you configure DC1? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 444
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have five Azure virtual machines that run Windows Server 2016. The virtual machines are configured as web servers.
+
+You have an Azure load balancer named LB1 that provides load balancing services for the virtual machines.
+
+You need to ensure that visitors are serviced by the same web server for each request.
+
+What should you configure?
+A
+Session persistence to None
+B
+a health probe
+C
+Session persistence to Client IP
+D
+Idle Time-out (minutes) to 20
+REVEAL ANSWER
+ Discussion 
+Question 445
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the virtual networks shown in the following table.
+
+
+
+You need to deploy an Azure firewall named AF1 to RG1 in the West US Azure region.
+
+To which virtual networks can you deploy AF1?
+A
+VNET1, VNET2, VNET3, and VNET4
+B
+VNET1 and VNET2 only
+C
+VNET1 only
+D
+VNET1, VNET2, and VNET4 only
+E
+VNET1 and VNET4 only
+REVEAL ANSWER
+ Discussion 
+Question 446
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an on-premises network.
+
+You have an Azure subscription that contains three virtual networks named VNET1. VNET2. and VNET3. The virtual networks are peered and connected to the on-premises network. The subscription contains the virtual machines shown in the following table.
+
+
+
+You need to monitor connectivity between the virtual machines and the on-premises network by using Connection Monitor.
+
+What is the minimum number of connection monitors you should deploy?
+A
+1
+B
+2
+C
+3
+D
+4
+REVEAL ANSWER
+ Discussion 
+Question 447
+HOTSPOT
+ Save
+
+Topic 5
+
+
+You plan to deploy the following Azure Resource Manager (ARM) template.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 448
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains a storage account. The account stores website data.
+
+You need to ensure that inbound user traffic uses the Microsoft point-of-presence (POP) closest to the user's location.
+
+What should you configure?
+A
+private endpoints
+B
+Azure Firewall rules
+C
+Routing preference
+D
+load balancing
+REVEAL ANSWER
+ Discussion 
+Question 449
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have two Azure virtual machines named VM1 and VM2 that run Windows Server. The virtual machines are in a subnet named Subnet1. Subnet1 is in a virtual network named VNet1.
+
+You need to prevent VM1 from accessing VM2 on port 3389.
+
+What should you do?
+A
+Create a network security group (NSG) that has an outbound security rule to deny destination port 3389 and apply the NSG to the network interface of VM1.
+B
+Configure Azure Bastion in VNet1.
+C
+Create a network security group (NSG) that has an outbound security rule to deny source port 3389 and apply the NSG to Subnet1.
+D
+Create a network security group (NSG) that has an inbound security rule to deny source port 3389 and apply the NSG to Subnet1.
+REVEAL ANSWER
+ Discussion 
+Question 450
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+You need to manage outbound traffic from VNET1 by using Firewall1.
+
+What should you do first?
+A
+Configure the Hybrid Connection Manager.
+B
+Upgrade ASP1 to the Premium SKU.
+C
+Create a route table.
+D
+Create an Azure Network Watcher.
+REVEAL ANSWER
+ Discussion 
+1
+…
+43
+44
+45
+46
+47
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 45 | ExamBase

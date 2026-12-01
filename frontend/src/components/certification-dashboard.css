@@ -1,0 +1,2 @@
+.cert-row{display:flex;align-items:stretch;gap:8px}.cert-row>.cert{flex:1;text-align:left}.cert-row>.danger{align-self:center}
+@media(max-width:500px){.cert-row{align-items:stretch;flex-direction:column}.cert-row>.danger{align-self:flex-end}}

@@ -1,0 +1,267 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 33 of 61
+Browse by topic · All topics (26 topics)
+Question 321
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription that contains an Azure container registry named ContReg1.
+
+You enable the Admin user for ContReg1.
+
+Which username can you use to sign in to ContReg1?
+A
+root
+B
+admin
+C
+administrator
+D
+ContReg1
+REVEAL ANSWER
+ Discussion 
+Question 322
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription.
+
+You plan to create an Azure container registry named ContReg1.
+
+You need to ensure that you can push and pull signed images for ContReg1.
+
+What should you do for ContReg1?
+A
+Enable encryption by using a customer-managed key.
+B
+Create a connected registry.
+C
+Add a token.
+D
+Enable content trust.
+REVEAL ANSWER
+ Discussion 
+Question 323
+HOTSPOT
+ Save
+
+Topic 4
+
+HOTSPOT
+-
+
+You have an Azure subscription that has the Azure container registries shown in the following table.
+
+
+
+You plan to use ACR Tasks and configure private endpoint connections.
+
+Which container registries support ACR Tasks and private endpoints? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 324
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You plan to deploy several Azure virtual machines that will run Windows Server 2022 in a virtual machine scale set by using an Azure Resource Manager template.
+
+You need to ensure that NGINX is available on all the virtual machines after they are deployed.
+
+What should you use?
+A
+Azure Custom Script Extension
+B
+Deployment Center in Azure App Service
+C
+Microsoft Entra Application Proxy
+D
+the Publish-AzVMDscConfiguration cmdlet
+REVEAL ANSWER
+ Discussion 
+Question 325
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription that contains a container group named Group1. Group1 contains two Azure container instances as shown in the following table.
+
+
+
+You need to ensure that container2 can use CPU resources without negatively affecting container1.
+
+What should you do?
+A
+Increase the resource limit of container1 to three CPUs.
+B
+Increase the resource limit of container2 to six CPUs.
+C
+Remove the resource limit for both containers.
+D
+Decrease the resource limit of container2 to two CPUs.
+REVEAL ANSWER
+ Discussion 
+Question 326
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription.
+
+You plan to deploy a container.
+
+You need to recommend which Azure services can scale the container automatically.
+
+What should you recommend?
+A
+Azure Container Apps only
+B
+Azure Container Instances only
+C
+Azure Container Apps or Azure App Service only
+D
+Azure Container Instances or Azure App Service only
+E
+Azure Container Apps, Azure Container Instances, or Azure App Service
+REVEAL ANSWER
+ Discussion 
+Question 327
+HOTSPOT
+ Save
+
+Topic 4
+
+HOTSPOT
+-
+
+You have an Azure subscription that uses Azure Container Instances.
+
+You have a computer that has Azure Command-Line Interface (CLI) and Docker installed.
+
+You create a container image named image1.
+
+You need to provision a new Azure container registry and add image1 to the registry.
+
+Which command should you run for each requirement? To answer, select the options in the answer area.
+
+NOTE: Each correct answer is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+
+You have an Azure container registry named Registry1 that contains an image named image1.
+
+You receive an error message when you attempt to deploy a container instance by using image1.
+
+You need to be able to deploy a container instance by using image1.
+
+
+Question 328
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: You assign the AcrPull role to ACR-Tasks-Network for Registry1.
+
+Does this meet the goal?
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 329
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: You select Use dedicated data endpoint for Registry1.
+
+Does this meet the goal?
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 330
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: You create a private endpoint connection for Registry1.
+
+Does this meet the goal?
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+1
+…
+31
+32
+33
+34
+35
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 33 | ExamBase

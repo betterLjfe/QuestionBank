@@ -1,0 +1,40 @@
+.question-types {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px
+}
+
+.question-types legend {
+    font-weight: 600;
+    margin-bottom: 6px
+}
+
+.question-types button {
+    background: #f1f4f8;
+    color: #263647;
+    border-color: #cbd3df
+}
+
+.question-types button.selected {
+    background: #315bd6;
+    color: #fff;
+    border-color: #315bd6
+}
+
+.order-controls {
+    display: flex;
+    gap: 6px;
+    align-items: center
+}
+
+.order-controls button {
+    padding: 4px 9px
+}
+
+.order-controls button:disabled {
+    opacity: .45;
+    cursor: not-allowed
+}

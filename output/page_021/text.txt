@@ -1,0 +1,294 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 21 of 61
+Browse by topic · All topics (26 topics)
+Question 201
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains the storage accounts shown in the following table.
+
+
+
+Which storage account can be converted to zone-redundant storage (ZRS) replication?
+A
+storage1
+B
+storage2
+C
+storage3
+D
+storage4
+REVEAL ANSWER
+ Discussion 
+Question 202
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains the devices shown in the following table.
+
+
+
+On which devices can you install Azure Storage Explorer?
+A
+Device1 only
+B
+Device1 and Device2 only
+C
+Device1 and Device3 only
+D
+Device1, Device2, and Device3 only
+E
+Device1, Device3, and Device4 only
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+
+You have an Azure Storage account named storage1.
+
+You need to enable a user named User1 to list and regenerate storage account keys for storage1.
+
+
+Question 203
+SINGLE ANSWER
+ Save
+
+Topic 3
+ SERIES SCENARIO
+
+Solution: You assign the Storage Account Key Operator Service Role to User1.
+
+Does this meet the goal?
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 204
+HOTSPOT
+ Save
+
+Topic 3
+
+HOTSPOT
+-
+
+You have an Azure Storage account named storage1 that contains a container named container1. The container1 container stores thousands of image files.
+
+You plan to use an Azure Resource Manager (ARM) template to create a blob inventory rule named rule1.
+
+You need to ensure that only blobs whose names start with the word finance are stored daily as a CSV file in container1.
+
+How should you complete rule1? To answer, select the options in the answer area.
+
+NOTE: Each correct answer is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 205
+HOTSPOT
+ Save
+
+Topic 3
+
+
+You have an Azure subscription that contains a storage account named storage1. The storage1 account contains blobs in a container named container1.
+
+You plan to share access to storage1.
+
+You need to generate a shared access signature (SAS). The solution must meet the following requirements:
+
+• Ensure that the SAS can only be used to enumerate and download blobs stored in container1.
+• Use the principle of least privilege.
+
+Which three settings should you enable? To answer, select the appropriate settings in the answer area.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 206
+HOTSPOT
+ Save
+
+Topic 3
+
+HOTSPOT
+-
+
+You have an Azure subscription. The subscription contains a storage account named storage1 that has the lifecycle management rules shown in the following table.
+
+
+
+On June 1, you store two blobs in storage1 as shown in the following table.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 207
+HOTSPOT
+ Save
+
+Topic 3
+
+
+You have an Azure Storage account named contoso2024 that contains the resources shown in the following table.
+
+
+
+You have users that have permissions for contoso2024 as shown in the following table.
+
+
+
+The contoso2024 account is configured as shown in the following exhibit.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 208
+HOTSPOT
+ Save
+
+Topic 3
+
+HOTSPOT
+-
+
+You have an Azure subscription linked to a hybrid Microsoft Entra tenant. The tenant contains the users shown in the following table.
+
+
+
+You create the Azure Files shares shown in the following table.
+
+
+
+You configure identity-based access for contoso2024 as shown in the following exhibit.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 209
+HOTSPOT
+ Save
+
+Topic 3
+
+HOTSPOT
+-
+
+Your network contains an on-premises Active Directory Domain Services (AD DS) domain.
+
+The domain contains the identities shown in the following table.
+
+
+
+You have an Azure subscription that contains a storage account named storage1. The file shares in storage1 have an identity source of AD DS and Default share-level permissions set to Enable permissions for all authenticated users and groups.
+
+You create an Azure Files share named share1 that has the roles shown in the following table.
+
+
+
+You have a Microsoft Entra tenant that contains a cloud-only user named User3.
+
+You use Microsoft Entra Connect to sync OU1 from the AD DS domain to the Microsoft Entra tenant.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 210
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains the storage accounts shown in the following table.
+
+
+
+Which storage account can be converted to zone-redundant storage (ZRS) replication?
+A
+storage1 only
+B
+storage2 only
+C
+storage3 only
+D
+storage2 and storage3
+E
+storage1, storage2, and storage3
+REVEAL ANSWER
+ Discussion 
+1
+…
+19
+20
+21
+22
+23
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 21 | ExamBase

@@ -1,0 +1,347 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 22 of 61
+Browse by topic · All topics (26 topics)
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+
+You have an Azure Storage account named storage1.
+
+You need to enable a user named User1 to list and regenerate storage account keys for storage1.
+
+
+Question 211
+SINGLE ANSWER
+ Save
+
+Topic 3
+ SERIES SCENARIO
+
+Solution: You assign the Reader and Data Access role to User1.
+
+Does this meet the goal?
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 212
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains a Standard SKU Azure container registry named ContReg1.
+
+You need to ensure that ContReg1 supports geo-replication.
+
+What should you do first for ContReg1?
+A
+Enable Admin user.
+B
+Add a scope map.
+C
+Add an automation task.
+D
+Create a cache rule.
+E
+Upgrade the SKU.
+REVEAL ANSWER
+ Discussion 
+Case Study Scenario
+· ADatum Corporation
+Case study -
+
+This is a case study. Case studies are not timed separately. You can use as much exam time as you would like to complete each case. However, there may be additional case studies and sections on this exam. You must manage your time to ensure that you are able to complete all questions included on this exam in the time provided.
+
+To answer the questions included in a case study, you will need to reference information that is provided in the case study. Case studies might contain exhibits and other resources that provide more information about the scenario that is described in the case study. Each question is independent of the other questions in this case study.
+
+At the end of this case study, a review screen will appear. This screen allows you to review your answers and to make changes before you move to the next section of the exam. After you begin a new section, you cannot return to this section.
+
+
+To start the case study -
+To display the first question in this case study, click the Next button. Use the buttons in the left pane to explore the content of the case study before you answer the questions. Clicking these buttons displays information such as business requirements, existing environment, and problem statements. If the case study has an All Information tab, note that the information displayed is identical to the information displayed on the subsequent tabs. When you are ready to answer a question, click the Question button to return to the question.
+
+
+Overview -
+
+ADatum Corporation is consulting firm that has a main office in Montreal and branch offices in Seattle and New York.
+
+
+Existing Environment -
+
+
+Azure Environment -
+
+ADatum has an Azure subscription that contains three resource groups named RG1, RG2, and RG3.
+
+The subscription contains the storage accounts shown in the following table.
+
+
+
+The subscription contains the virtual machines shown in the following table.
+
+
+
+The subscription has an Azure container registry that contains the images shown in the following table.
+
+
+
+The subscription contains the resources shown in the following table.
+
+
+
+
+Azure Key Vault -
+
+The subscription contains an Azure key vault named Vault1.
+
+Vault1 contains the certificates shown in the following table.
+
+
+
+Vault1 contains the keys shown in the following table.
+
+
+
+
+Microsoft Entra Environment -
+
+ADatum has a Microsoft Entra tenant named adatum.com that is linked to the Azure subscription and contains the users shown in the following table.
+
+
+
+The tenant contains the groups shown in the following table.
+
+
+
+The adatum.com tenant has a custom security attribute named Attribute1.
+
+
+Planned Changes -
+
+ADatum plans to implement the following changes:
+
+• Configure a data collection rule (DCR) named DCR1 to collect only system events that have an event ID of 4648 from VM2 and VM4.
+• In storage1, create a new container named cont2 that has the following access policies: o Three stored access policies named Stored1, Stored2, and Stored3 o A legal hold for immutable blob storage
+• Whenever possible, use directories to organize storage account content.
+• Grant User1 the permissions required to link Zone1 to VNet1.
+• Assign Attribute1 to supported adatum.com resources.
+• In storage2, create an encryption scope named Scope1.
+• Deploy new containers by using Image1 or Image2.
+
+
+Technical Requirements -
+
+ADatum must meet the following technical requirements:
+
+• Use TLS for WebApp1.
+• Follow the principle of least privilege.
+• Grant permissions at the required scope only.
+• Ensure that Scope1 is used to encrypt storage services.
+• Use Azure Backup to back up cont1 and share1 as frequently as possible.
+• Whenever possible, use Azure Disk Encryption and a key encryption key (KEK) to encrypt the virtual machines.
+
+
+
+Question 213
+HOTSPOT
+ Save
+
+Topic 3
+ CASE STUDY SCENARIO
+
+
+
+You implement the planned changes for cont2.
+
+What is the maximum number of additional access policies you can create for cont2? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 214
+SINGLE ANSWER
+ Save
+
+Topic 3
+ CASE STUDY SCENARIO
+
+You need to configure encryption for the virtual machines. The solution must meet the technical requirements.
+
+Which virtual machines can you encrypt?
+A
+VM1 and VM3
+B
+VM4 and VM5
+C
+VM2 and VM3
+D
+VM2 and VM4
+REVEAL ANSWER
+ Discussion 
+Question 215
+SINGLE ANSWER
+ Save
+
+Topic 3
+ CASE STUDY SCENARIO
+
+You need to implement the planned changes for the storage account content.
+
+Which containers and file shares can you use to organize the content?
+A
+share1 only
+B
+cont1 and share1 only
+C
+share1 and share2 only
+D
+cont1, share1, and share2 only
+E
+cont1, cont2, share1, and share2
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You deploy an Azure Kubernetes Service (AKS) cluster named AKS1.
+You need to deploy a YAML file to AKS1.
+
+Question 216
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: From Azure CLI, you run az aks.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 217
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: From Azure CLI, you run the kubectl client.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 218
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: From Azure CLI, you run azcopy.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You have an Azure virtual machine named VM1 that runs Windows Server 2016.
+You need to create an alert in Azure when more than two error events are logged to the System event log on VM1 within an hour.
+
+Question 219
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: You create an Azure storage account and configure shared access signatures (SASs). You install the Microsoft Monitoring Agent on VM1. You create an alert in Azure Monitor and specify the storage account as the source.
+Does that meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 220
+HOTSPOT
+ Save
+
+Topic 4
+
+You have an Azure subscription named Subscription1. Subscription1 contains the resources in the following table.
+
+VNet1 is in RG1. VNet2 is in RG2. There is no connectivity between VNet1 and VNet2.
+An administrator named Admin1 creates an Azure virtual machine named VM1 in RG1. VM1 uses a disk named Disk1 and connects to VNet1. Admin1 then installs a custom application in VM1.
+You need to move the custom application to VNet2. The solution must minimize administrative effort.
+Which two actions should you perform? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+20
+21
+22
+23
+24
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 22 | ExamBase

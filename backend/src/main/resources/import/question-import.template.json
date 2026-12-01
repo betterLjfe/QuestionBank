@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "certificationId": "SELECT_CERTIFICATION",
+  "sourceName": "my-question-set.json",
+  "scenarios": [],
+  "questions": [
+    {
+      "externalId": "QUESTION-001",
+      "type": "single_choice",
+      "difficulty": "medium",
+      "language": "vi",
+      "content": {
+        "stem": { "format": "markdown", "text": "Nội dung câu hỏi?" },
+        "explanation": { "format": "markdown", "text": "Giải thích đáp án." },
+        "interaction": {
+          "options": [
+            { "id": "a", "content": { "text": "Lựa chọn A" } },
+            { "id": "b", "content": { "text": "Lựa chọn B" } }
+          ]
+        },
+        "answer": { "optionIds": ["a"] }
+      },
+      "source": {},
+      "tags": [],
+      "mediaIds": []
+    }
+  ]
+}

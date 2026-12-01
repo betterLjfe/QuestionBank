@@ -1,0 +1,173 @@
+{
+  "page_number": 42,
+  "url": "https://www.az-104.com/practice-questions/42",
+  "final_url": "https://www.az-104.com/practice-questions/42",
+  "title": "AZ-104 Practice Questions – Page 42 | ExamBase",
+  "crawled_at": "2026-11-28T22:49:35.977900",
+  "images": [
+    "https://www.az-104.com/logo.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0046800001.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0046900001.jpg",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047000001.jpg",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047200001.jpg",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047300001.jpg",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047300002.jpg",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047400001.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047400002.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047400003.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047400004.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047500001.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047500002.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/img_image932.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047600001.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047700001.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047700002.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047900001.jpg",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0047900002.png",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/0048000001.jpg",
+    "https://www.az-104.com/media/question_images/imported/AZ-104/img_image933.png"
+  ],
+  "downloaded_images": [
+    {
+      "url": "https://www.az-104.com/logo.png",
+      "local_path": "images/b52b01d7b9200a0f.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0046800001.png",
+      "local_path": "images/720ebe5ceeb209c6.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0046900001.jpg",
+      "local_path": "images/2c76881f9faf9e3c.jpg"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047000001.jpg",
+      "local_path": "images/ccf43cec9758c858.jpg"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047200001.jpg",
+      "local_path": "images/c5d1a42a69189d71.jpg"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047300001.jpg",
+      "local_path": "images/ccc40dcfbede0dcd.jpg"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047300002.jpg",
+      "local_path": "images/8221f9f587d3f27a.jpg"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047400001.png",
+      "local_path": "images/2b273e9746dd2d11.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047400002.png",
+      "local_path": "images/367d379b5b964a20.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047400003.png",
+      "local_path": "images/012a18bd5ae6ffb7.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047400004.png",
+      "local_path": "images/9aec694574f746ad.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047500001.png",
+      "local_path": "images/814b3d566f9edad8.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047500002.png",
+      "local_path": "images/76efb7c34cb9db30.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/img_image932.png",
+      "local_path": "images/99a42d143dd96a97.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047600001.png",
+      "local_path": "images/ed24b61f4ecff8d8.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047700001.png",
+      "local_path": "images/de49e0a7dfc85574.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047700002.png",
+      "local_path": "images/4f284136053cf9fa.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047900001.jpg",
+      "local_path": "images/74917301ee81529d.jpg"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0047900002.png",
+      "local_path": "images/6200cb250f3eee5d.png"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/0048000001.jpg",
+      "local_path": "images/9007171453f79fb7.jpg"
+    },
+    {
+      "url": "https://www.az-104.com/media/question_images/imported/AZ-104/img_image933.png",
+      "local_path": "images/4f2ce7c24fe5c416.png"
+    }
+  ],
+  "failed_images": [],
+  "links": [
+    "https://exambase.com/",
+    "https://www.az-104.com/",
+    "https://www.az-104.com/#about",
+    "https://www.az-104.com/login?redirectTo=%2Fpractice-questions%2F42",
+    "https://www.az-104.com/practice-questions/1",
+    "https://www.az-104.com/practice-questions/1?topic=2321",
+    "https://www.az-104.com/practice-questions/1?topic=2322",
+    "https://www.az-104.com/practice-questions/1?topic=2323",
+    "https://www.az-104.com/practice-questions/1?topic=2324",
+    "https://www.az-104.com/practice-questions/1?topic=2325",
+    "https://www.az-104.com/practice-questions/1?topic=2326",
+    "https://www.az-104.com/practice-questions/1?topic=2327",
+    "https://www.az-104.com/practice-questions/1?topic=2328",
+    "https://www.az-104.com/practice-questions/1?topic=2329",
+    "https://www.az-104.com/practice-questions/1?topic=2330",
+    "https://www.az-104.com/practice-questions/1?topic=2331",
+    "https://www.az-104.com/practice-questions/1?topic=2332",
+    "https://www.az-104.com/practice-questions/1?topic=2333",
+    "https://www.az-104.com/practice-questions/1?topic=2334",
+    "https://www.az-104.com/practice-questions/1?topic=2335",
+    "https://www.az-104.com/practice-questions/1?topic=2336",
+    "https://www.az-104.com/practice-questions/1?topic=1",
+    "https://www.az-104.com/practice-questions/1?topic=2",
+    "https://www.az-104.com/practice-questions/1?topic=3",
+    "https://www.az-104.com/practice-questions/1?topic=4",
+    "https://www.az-104.com/practice-questions/1?topic=5",
+    "https://www.az-104.com/practice-questions/1?topic=6",
+    "https://www.az-104.com/practice-questions/1?topic=56",
+    "https://www.az-104.com/practice-questions/1?topic=57",
+    "https://www.az-104.com/practice-questions/1?topic=58",
+    "https://www.az-104.com/practice-questions/1?topic=59",
+    "https://www.az-104.com/practice-questions/42#series-241",
+    "https://www.az-104.com/practice-questions/42#series-240",
+    "https://www.az-104.com/practice-questions/42#series-237",
+    "https://www.az-104.com/practice-questions/41",
+    "https://www.az-104.com/practice-questions/40",
+    "https://www.az-104.com/practice-questions/43",
+    "https://www.az-104.com/practice-questions/44",
+    "https://www.az-104.com/practice-questions/61",
+    "mailto:contact@exambase.com",
+    "https://ai-901.com/",
+    "https://ai-103-exam.com/",
+    "https://az-104.com/",
+    "https://az-900-exam.com/",
+    "https://www.exambase.com/exams/iapp/aigp",
+    "https://www.exambase.com/exams/pmi/pmp",
+    "https://sy0-701-exam.com/",
+    "https://www.exambase.com/exams/amazon/clf-c02",
+    "https://exambase.com/exams",
+    "https://www.az-104.com/about",
+    "https://www.az-104.com/privacy",
+    "https://www.az-104.com/terms",
+    "https://www.reddit.com/r/ExambaseWebsite/"
+  ],
+  "resources": []
+}

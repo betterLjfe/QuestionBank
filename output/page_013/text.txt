@@ -1,0 +1,228 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 13 of 61
+Browse by topic · All topics (26 topics)
+Question 121
+HOTSPOT
+ Save
+
+Topic 3
+
+You have an Azure Storage account named storage1.
+You have an Azure App Service app named App1 and an app named App2 that runs in an Azure container instance. Each app uses a managed identity.
+You need to ensure that App1 and App2 can read blobs from storage1. The solution must meet the following requirements:
+✑ Minimize the number of secrets used.
+✑ Ensure that App2 can only read from storage1 for the next 30 days.
+What should you configure in storage1 for each app? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 122
+HOTSPOT
+ Save
+
+Topic 3
+
+You need to create an Azure Storage account that meets the following requirements:
+✑ Minimizes costs
+✑ Supports hot, cool, and archive blob tiers
+✑ Provides fault tolerance if a disaster affects the Azure region where the account resides
+How should you complete the command? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 123
+MULTIPLE ANSWERS
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains the resources in the following table.
+
+Store1 contains a file share named data. Data contains 5,000 files.
+You need to synchronize the files in the file share named data to an on-premises server named Server1.
+Which three actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+Create a container instance
+B
+Register Server1
+C
+Install the Azure File Sync agent on Server1
+D
+Download an automation script
+E
+Create a sync group
+REVEAL ANSWER
+ Discussion 
+Question 124
+HOTSPOT
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+The status of VM1 is Running.
+You assign an Azure policy as shown in the exhibit. (Click the Exhibit tab.)
+
+You assign the policy by using the following parameters:
+Microsoft.ClassicNetwork/virtualNetworks
+Microsoft.Network/virtualNetworks
+Microsoft.Compute/virtualMachines
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion (1) 
+Question 125
+DRAG & DROP
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains a storage account.
+You have an on-premises server named Server1 that runs Windows Server 2016. Server1 has 2 TB of data.
+You need to transfer the data to the storage account by using the Azure Import/Export service.
+In which order should you perform the actions? To answer, move all actions from the list of actions to the answer area and arrange them in the correct order.
+NOTE: More than one order of answer choices is correct. You will receive credit for any of the correct orders you select.
+Select and Place:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 126
+HOTSPOT
+ Save
+
+Topic 3
+
+You have Azure subscription that includes following Azure file shares:
+
+You have the following on-premises servers:
+
+You create a Storage Sync Service named Sync1 and an Azure File Sync group named Group1. Group1 uses share1 as a cloud endpoint.
+You register Server1 and Server2 in Sync1. You add D:\Folder1 on Server1 as a server endpoint of Group1.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 127
+DRAG & DROP
+ Save
+
+Topic 3
+
+You have an Azure subscription named Subscription1.
+You create an Azure Storage account named contosostorage, and then you create a file share named data.
+Which UNC path should you include in a script that references files from the data file share? To answer, drag the appropriate values to the correct targets. Each value may be used once, more than once or not at all. You may need to drag the split bar between panes or scroll to view content.
+NOTE: Each correct selection is worth one point.
+Select and Place:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 128
+HOTSPOT
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains an Azure Storage account.
+You plan to copy an on-premises virtual machine image to a container named vmimages.
+You need to create the container for the planned image.
+Which command should you run? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 129
+HOTSPOT
+ Save
+
+Topic 3
+
+You have an Azure File sync group that has the endpoints shown in the following table.
+
+Cloud tiering is enabled for Endpoint3.
+You add a file named File1 to Endpoint1 and a file named File2 to Endpoint2.
+On which endpoints will File1 and File2 be available within 24 hours of adding the files? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 130
+HOTSPOT
+ Save
+
+Topic 3
+
+You have several Azure virtual machines on a virtual network named VNet1.
+You configure an Azure Storage account as shown in the following exhibit.
+
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+11
+12
+13
+14
+15
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

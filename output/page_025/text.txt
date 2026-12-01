@@ -1,0 +1,278 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 25 of 61
+Browse by topic · All topics (26 topics)
+Question 241
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have a deployment template named Template1 that is used to deploy 10 Azure web apps.
+You need to identify what to deploy before you deploy Template1. The solution must minimize Azure costs.
+What should you identify?
+
+A
+five Azure Application Gateways
+B
+one App Service plan
+C
+10 App Service plans
+D
+one Azure Traffic Manager
+E
+one Azure Application Gateway
+REVEAL ANSWER
+ Discussion 
+Question 242
+HOTSPOT
+ Save
+
+Topic 4
+
+You plan to deploy an Azure container instance by using the following Azure Resource Manager template.
+
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the template.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 243
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription that contains a virtual machine named VM1. VM1 hosts a line-of-business application that is available 24 hours a day. VM1 has one network interface and one managed disk. VM1 uses the D4s v3 size.
+You plan to make the following changes to VM1:
+✑ Change the size to D8s v3.
+✑ Add a 500-GB managed disk.
+✑ Add the Puppet Agent extension.
+✑ Enable Desired State Configuration Management.
+Which change will cause downtime for VM1?
+
+A
+Enable Desired State Configuration Management
+B
+Add a 500-GB managed disk
+C
+Change the size to D8s v3
+D
+Add the Puppet Agent extension
+REVEAL ANSWER
+ Discussion 
+Question 244
+MULTIPLE ANSWERS
+ Save
+
+Topic 4
+
+You have an app named App1 that runs on an Azure web app named webapp1.
+The developers at your company upload an update of App1 to a Git repository named Git1.
+Webapp1 has the deployment slots shown in the following table.
+
+You need to ensure that the App1 update is tested before the update is made available to users.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+Swap the slots
+B
+Deploy the App1 update to webapp1-prod, and then test the update
+C
+Stop webapp1-prod
+D
+Deploy the App1 update to webapp1-test, and then test the update
+E
+Stop webapp1-test
+REVEAL ANSWER
+ Discussion 
+Question 245
+MULTIPLE ANSWERS
+ Save
+
+Topic 4
+
+You have an Azure subscription named Subscription1 that has the following providers registered:
+✑ Authorization
+✑ Automation
+✑ Resources
+✑ Compute
+✑ KeyVault
+✑ Network
+✑ Storage
+✑ Billing
+✑ Web
+Subscription1 contains an Azure virtual machine named VM1 that has the following configurations:
+✑ Private IP address: 10.0.0.4 (dynamic)
+✑ Network security group (NSG): NSG1
+✑ Public IP address: None
+✑ Availability set: AVSet
+✑ Subnet: 10.0.0.0/24
+✑ Managed disks: No
+✑ Location: East US
+You need to record all the successful and failed connection attempts to VM1.
+Which three actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+Enable Azure Network Watcher in the East US Azure region.
+B
+Add an Azure Network Watcher connection monitor.
+C
+Register the MicrosoftLogAnalytics provider.
+D
+Create an Azure Storage account.
+E
+Register the Microsoft.Insights resource provider.
+F
+Enable Azure Network Watcher flow logs.
+REVEAL ANSWER
+ Discussion 
+Question 246
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You need to deploy an Azure virtual machine scale set that contains five instances as quickly as possible.
+What should you do?
+
+A
+Deploy five virtual machines. Modify the Availability Zones settings for each virtual machine.
+B
+Deploy five virtual machines. Modify the Size setting for each virtual machine.
+C
+Deploy one virtual machine scale set that is set to VM (virtual machines) orchestration mode.
+D
+Deploy one virtual machine scale set that is set to ScaleSetVM orchestration mode.
+REVEAL ANSWER
+ Discussion 
+Question 247
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You plan to create the Azure web apps shown in the following table.
+
+What is the minimum number of App Service plans you should create for the web apps?
+
+A
+1
+B
+2
+C
+3
+D
+4
+REVEAL ANSWER
+ Discussion 
+Question 248
+HOTSPOT
+ Save
+
+Topic 4
+
+You have a pay-as-you-go Azure subscription that contains the virtual machines shown in the following table.
+
+You create the budget shown in the following exhibit.
+
+The AG1 action group contains a user named admin@contoso.com only.
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You have an Azure subscription named Subscription1. Subscription1 contains a resource group named RG1. RG1 contains resources that were deployed by using templates.
+You need to view the date and time when the resources were created in RG1.
+
+Question 249
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+Solution: From the Subscriptions blade, you select the subscription, and then click Programmatic deployment.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You have an Azure subscription that contains the resources shown in the following table.
+
+Question 250
+SINGLE ANSWER
+ Save
+
+Topic 4
+ SERIES SCENARIO
+
+
+VM1 connects to VNET1.
+You need to connect VM1 to VNET2.
+Solution: You create a new network interface, and then you add the network interface to VM1.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+1
+…
+23
+24
+25
+26
+27
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

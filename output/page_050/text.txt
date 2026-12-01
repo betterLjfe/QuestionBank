@@ -1,0 +1,258 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 50 of 61
+Browse by topic · All topics (26 topics)
+Question 491
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure subscription that contains the identities shown in the following table.
+
+User1, Principal1, and Group1 are assigned the Monitoring Reader role.
+An action group named AG1 has the Email Azure Resource Manager Role notification type and is configured to email the Monitoring Reader role.
+You create an alert rule named Alert1 that uses AG1.
+You need to identity who will receive an email notification when Alert1 is triggered.
+Who should you identify?
+
+A
+User1 and Principal1 only
+B
+User1, User2, Principal1, and Principal2
+C
+User1 only
+D
+User1 and User2 only
+REVEAL ANSWER
+ Discussion 
+Question 492
+HOTSPOT
+ Save
+
+Topic 6
+
+You have an Azure virtual machine named VM1 and a Recovery Services vault named Vault1.
+You create a backup policy named Policy1 as shown in the exhibit. (Click the Exhibit tab.)
+
+You configure the backup of VM1 to use Policy1 on Thursday, January 1 at 1:00 AM.
+You need to identify the number of available recovery points for VM1.
+How many recovery points are available on January 8 and January 15? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 493
+HOTSPOT
+ Save
+
+Topic 6
+
+You have the web apps shown in the following table.
+
+You need to monitor the performance and usage of the apps by using Azure Application Insights. The solution must minimize modifications to the application code.
+What should you do on each app? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 494
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure virtual machine named VM1.
+You use Azure Backup to create a backup of VM1 named Backup1.
+After creating Backup1, you perform the following changes to VM1:
+✑ Modify the size of VM1.
+✑ Copy a file named Budget.xls to a folder named Data.
+✑ Reset the password for the built-in administrator account.
+✑ Add a data disk to VM1.
+An administrator uses the Replace existing option to restore VM1 from Backup1.
+You need to ensure that all the changes to VM1 are restored.
+Which change should you perform again?
+
+A
+Modify the size of VM1.
+B
+Reset the password for the built-in administrator account.
+C
+Add a data disk.
+D
+Copy Budget.xls to Data.
+REVEAL ANSWER
+ Discussion 
+Question 495
+HOTSPOT
+ Save
+
+Topic 6
+
+You have an Azure Active Directory (Azure AD) tenant named contoso.onmicrosoft.com that contains the users shown in the following table.
+
+You enable password reset for contoso.onmicrosoft.com as shown in the Password Reset exhibit. (Click the Password Reset tab.)
+
+You configure the authentication methods for password reset as shown in the Authentication Methods exhibit. (Click the Authentication Methods tab.)
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 496
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+Your company has a main office in London that contains 100 client computers.
+Three years ago, you migrated to Azure Active Directory (Azure AD).
+The company's security policy states that all personal devices and corporate-owned devices must be registered or joined to Azure AD.
+A remote user named User1 is unable to join a personal device to Azure AD from a home network.
+You verify that User1 was able to join devices to Azure AD in the past.
+You need to ensure that User1 can join the device to Azure AD.
+What should you do?
+
+A
+Assign the User administrator role to User1.
+B
+From the Device settings blade, modify the Maximum number of devices per user setting.
+C
+Create a point-to-site VPN from the home network of User1 to Azure.
+D
+From the Device settings blade, modify the Users may join devices to Azure AD setting.
+REVEAL ANSWER
+ Discussion 
+Question 497
+HOTSPOT
+ Save
+
+Topic 6
+
+You have two Azure App Service app named App1 and App2. Each app has a production deployment slot and a test deployment slot.
+The Backup Configuration settings for the production slots are shown in the following table.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 498
+HOTSPOT
+ Save
+
+Topic 6
+
+You have an Azure subscription that contains an Azure Active Directory (Azure AD) tenant named contoso.com. The tenant is synced to the on-premises Active
+Directory domain. The domain contains the users shown in the following table.
+
+You enable self-service password reset (SSPR) for all users and configure SSPR to have the following authentication methods:
+✑ Number of methods required to reset: 2
+✑ Methods available to users: Mobile phone, Security questions
+✑ Number of questions required to register: 3
+✑ Number of questions required to reset: 3
+You select the following security questions:
+✑ What is your favorite food?
+✑ In what city was your first job?
+✑ What was the name of your first pet?
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 499
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You have an Azure subscription that contains the following users in an Azure Active Directory tenant named contoso.onmicrosoft.com:
+
+User1 creates a new Azure Active Directory tenant named external.contoso.onmicrosoft.com.
+You need to create new user accounts in external.contoso.onmicrosoft.com.
+Solution: You instruct User1 to create the user accounts.
+Does that meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 500
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an existing Azure subscription that contains 10 virtual machines.
+You need to monitor the latency between your on-premises network and the virtual machines.
+What should you use?
+
+A
+Service Map
+B
+Connection troubleshoot
+C
+Network Performance Monitor
+D
+Effective routes
+REVEAL ANSWER
+ Discussion 
+1
+…
+48
+49
+50
+51
+52
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 50 | ExamBase

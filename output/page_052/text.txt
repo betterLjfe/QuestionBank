@@ -1,0 +1,232 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 52 of 61
+Browse by topic · All topics (26 topics)
+Question 511
+HOTSPOT
+ Save
+
+Topic 6
+
+You have the role assignment file shown in the following exhibit.
+
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 512
+HOTSPOT
+ Save
+
+Topic 6
+
+You have the following custom role-based access control (RBAC) role.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 513
+HOTSPOT
+ Save
+
+Topic 6
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+NSG1 is configured as shown in the following exhibit.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 514
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure subscription named Subscription1 that contains two Azure virtual networks named VNet1 and VNet2. VNet1 contains a VPN gateway named
+VPNGW1 that uses static routing. There is a site-to-site VPN connection between your on-premises network and VNet1.
+On a computer named Client1 that runs Windows 10, you configure a point-to-site VPN connection to VNet1.
+You configure virtual network peering between VNet1 and VNet2. You verify that you can connect to VNet2 from the on-premises network. Client1 is unable to connect to VNet2.
+You need to ensure that you can connect Client1 to VNet2.
+What should you do?
+
+A
+Select Use the remote virtual network's gateway or Route Server on VNet1 to VNet2 peering.
+B
+Select Use the remote virtual network s gateway or Route Server on VNet2 to VNet1 peering.
+C
+Download and re-install the VPN client configuration package on Client1.
+D
+Enable BGP on VPNGW1.
+REVEAL ANSWER
+ Discussion 
+Question 515
+HOTSPOT
+ Save
+
+Topic 6
+
+You have two Azure subscriptions named Sub1 and Sub2. Sub1 is in a management group named MG1. Sub2 is in a management group named MG2.
+You have the resource groups shown in the following table.
+
+You have the virtual machines shown in the following table.
+
+You assign roles to users as shown in the following table.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 516
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure Active Directory (Azure AD) tenant that is linked to 10 Azure subscriptions.
+You need to centrally monitor user activity across all the subscriptions.
+What should you use?
+
+A
+Azure Application Insights Profiler
+B
+access reviews
+C
+Activity log filters
+D
+a Log Analytics workspace
+REVEAL ANSWER
+ Discussion 
+Question 517
+DRAG & DROP
+ Save
+
+Topic 6
+
+You have an Azure subscription that contains a virtual machine name VM1.
+VM1 has an operating system disk named Disk1 and a data disk named Disk2.
+You need to back up Disk2 by using Azure Backup.
+Which three actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+Select and Place:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 518
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have a subnet named Subnet1 that contains Azure virtual machines. A network security group (NSG) named NSG1 is associated to Subnet1. NSG1 only contains the default rules.
+You need to create a rule in NSG1 to prevent the hosts on Subnet1 form connecting to the Azure portal. The hosts must be able to connect to other internet hosts.
+To what should you set Destination in the rule?
+
+A
+Application security group
+B
+IP Addresses
+C
+Service Tag
+D
+Any
+REVEAL ANSWER
+ Discussion 
+Question 519
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure subscription named Subscription1 that contains an Azure Log Analytics workspace named Workspace1.
+You need to view the error events from a table named Event.
+Which query should you run in Workspace1?
+
+A
+search in (Event) "error"
+B
+Event | where EventType is "error"
+C
+select * from Event where EventType == "error"
+D
+Get-Event Event | where {$_.EventType == "error"}
+REVEAL ANSWER
+ Discussion 
+Question 520
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure App Service web app named App1.
+You need to collect performance traces for App1.
+What should you use?
+
+A
+Azure Application Insights Profiler
+B
+the Activity log
+C
+the Deployment center
+D
+the Diagnose and solve problems settings
+REVEAL ANSWER
+ Discussion 
+1
+…
+50
+51
+52
+53
+54
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

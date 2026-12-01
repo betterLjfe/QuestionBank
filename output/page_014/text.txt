@@ -1,0 +1,242 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 14 of 61
+Browse by topic · All topics (26 topics)
+Question 131
+HOTSPOT
+ Save
+
+Topic 3
+
+You have a sync group named Sync1 that has a cloud endpoint. The cloud endpoint includes a file named File1.txt.
+Your on-premises network contains servers that run Windows Server 2016. The servers are configured as shown in the following table.
+
+You add Share1 as an endpoint for Sync1. One hour later, you add Share2 as an endpoint for Sync1.
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 132
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains the storage accounts shown in the following table.
+
+You need to identify which storage account can be converted to zone-redundant storage (ZRS) replication by requesting a live migration from Azure support.
+What should you identify?
+
+A
+storage1
+B
+storage2
+C
+storage3
+D
+storage4
+REVEAL ANSWER
+ Discussion 
+Question 133
+MULTIPLE ANSWERS
+ Save
+
+Topic 3
+
+You have an Azure subscription that contains a storage account named account1.
+You plan to upload the disk files of a virtual machine to account1 from your on-premises network. The on-premises network uses a public IP address space of
+131.107.1.0/24.
+You plan to use the disk files to provision an Azure virtual machine named VM1. VM1 will be attached to a virtual network named VNet1. VNet1 uses an IP address space of 192.168.0.0/24.
+You need to configure account1 to meet the following requirements:
+✑ Ensure that you can upload the disk files to account1.
+✑ Ensure that you can attach the disks to VM1.
+✑ Prevent all other access to account1.
+Which two actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+From the Networking blade of account1, select Selected networks.
+B
+From the Networking blade of account1, select Allow trusted Microsoft services to access this storage account.
+C
+From the Networking blade of account1, add the 131.107.1.0/24 IP address range.
+D
+From the Networking blade of account1, add VNet1.
+E
+From the Service endpoints blade of VNet1, add a service endpoint.
+REVEAL ANSWER
+ Discussion 
+Question 134
+DRAG & DROP
+ Save
+
+Topic 3
+
+You have an on-premises file server named Server1 that runs Windows Server 2016.
+You have an Azure subscription that contains an Azure file share.
+You deploy an Azure File Sync Storage Sync Service, and you create a sync group.
+You need to synchronize files from Server1 to Azure.
+Which three actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+Select and Place:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 135
+HOTSPOT
+ Save
+
+Topic 3
+
+You plan to create an Azure Storage account in the Azure region of East US 2.
+You need to create a storage account that meets the following requirements:
+✑ Replicates synchronously.
+✑ Remains available if a single data center in the region fails.
+How should you configure the storage account? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 136
+MULTIPLE ANSWERS
+ Save
+
+Topic 3
+
+You plan to use the Azure Import/Export service to copy files to a storage account.
+Which two files should you create before you prepare the drives for the import job? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+an XML manifest file
+B
+a dataset CSV file
+C
+a JSON configuration file
+D
+a PowerShell PS1 file
+E
+a driveset CSV file
+REVEAL ANSWER
+ Discussion 
+Question 137
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have a Recovery Service vault that you use to test backups. The test backups contain two protected virtual machines.
+You need to delete the Recovery Services vault.
+What should you do first?
+
+A
+From the Recovery Service vault, delete the backup data.
+B
+Modify the disaster recovery properties of each virtual machine.
+C
+Modify the locks of each virtual machine.
+D
+From the Recovery Service vault, stop the backup of each backup item.
+REVEAL ANSWER
+ Discussion 
+Question 138
+HOTSPOT
+ Save
+
+Topic 3
+
+You have an Azure subscription named Subscription1 that contains the resources shown in the following table.
+
+In storage1, you create a blob container named blob1 and a file share named share1.
+Which resources can be backed up to Vault1 and Vault2? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion (1) 
+Question 139
+SINGLE ANSWER
+ Save
+
+Topic 3
+
+You have an Azure subscription named Subscription1.
+You have 5 TB of data that you need to transfer to Subscription1.
+You plan to use an Azure Import/Export job.
+What can you use as the destination of the imported data?
+
+A
+a virtual machine
+B
+an Azure Cosmos DB database
+C
+Azure File Storage
+D
+the Azure File Sync Storage Sync Service
+REVEAL ANSWER
+ Discussion 
+Question 140
+HOTSPOT
+ Save
+
+Topic 3
+
+You have an Azure subscription.
+You create the Azure Storage account shown in the following exhibit.
+
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+12
+13
+14
+15
+16
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

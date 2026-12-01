@@ -1,0 +1,263 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 38 of 61
+Browse by topic · All topics (26 topics)
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You have an Azure subscription that contains 10 virtual networks. The virtual networks are hosted in separate resource groups.
+Another administrator plans to create several network security groups (NSGs) in the subscription.
+You need to ensure that when an NSG is created, it automatically blocks TCP port 8080 between the virtual networks.
+
+Question 371
+SINGLE ANSWER
+ Save
+
+Topic 5
+ SERIES SCENARIO
+
+Solution: You create a resource lock, and then you assign the lock to the subscription.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 372
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription named Subscription1. Subscription1 contains a virtual machine named VM1.
+You have a computer named Computer1 that runs Windows 10. Computer1 is connected to the Internet.
+You add a network interface named vm1173 to VM1 as shown in the exhibit. (Click the Exhibit tab.)
+
+From Computer1, you attempt to connect to VM1 by using Remote Desktop, but the connection fails.
+You need to establish a Remote Desktop connection to VM1.
+What should you do first?
+
+A
+Change the priority of the RDP rule
+B
+Attach a network interface
+C
+Delete the DenyAllInBound rule
+D
+Start VM1
+REVEAL ANSWER
+ Discussion 
+Question 373
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have the Azure virtual machines shown in the following table.
+
+A DNS service is installed on VM1.
+You configure the DNS servers settings for each virtual network as shown in the following exhibit.
+
+You need to ensure that all the virtual machines can resolve DNS names by using the DNS service on VM1.
+What should you do?
+
+A
+Configure a conditional forwarder on VM1
+B
+Add service endpoints on VNET1
+C
+Add service endpoints on VNET2 and VNET3
+D
+Configure peering between VNET1, VNET2, and VNET3
+REVEAL ANSWER
+ Discussion 
+Question 374
+HOTSPOT
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the Azure virtual machines shown in the following table.
+
+You add inbound security rules to a network security group (NSG) named NSG1 as shown in the following table.
+
+You run Azure Network Watcher as shown in the following exhibit.
+
+You run Network Watcher again as shown in the following exhibit.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 375
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have the Azure virtual network named VNet1 that contains a subnet named Subnet1. Subnet1 contains three Azure virtual machines. Each virtual machine has a public IP address.
+The virtual machines host several applications that are accessible over port 443 to users on the Internet.
+Your on-premises network has a site-to-site VPN connection to VNet1.
+You discover that the virtual machines can be accessed by using the Remote Desktop Protocol (RDP) from the Internet and from the on-premises network.
+You need to prevent RDP access to the virtual machines from the Internet, unless the RDP connection is established from the on-premises network. The solution must ensure that all the applications can still be accessed by the Internet users.
+What should you do?
+
+A
+Modify the address space of the local network gateway
+B
+Create a deny rule in a network security group (NSG) that is linked to Subnet1
+C
+Remove the public IP addresses from the virtual machines
+D
+Modify the address space of Subnet1
+REVEAL ANSWER
+ Discussion 
+Question 376
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the resources in the following table.
+
+Subnet1 is associated to VNet1. NIC1 attaches VM1 to Subnet1.
+You need to apply ASG1 to VM1.
+What should you do?
+
+A
+Associate NIC1 to ASG1
+B
+Modify the properties of ASG1
+C
+Modify the properties of NSG1
+REVEAL ANSWER
+ Discussion 
+Question 377
+MULTIPLE ANSWERS
+ Save
+
+Topic 5
+
+You have an Azure subscription named Subscription1 that contains an Azure virtual network named VNet1. VNet1 connects to your on-premises network by using
+Azure ExpressRoute.
+You plan to prepare the environment for automatic failover in case of ExpressRoute failure.
+You need to connect VNet1 to the on-premises network by using a site-to-site VPN. The solution must minimize cost.
+Which three actions should you perform? Each correct answer presents part of the solution.
+NOTE: Each correct selection is worth one point.
+
+A
+Create a connection
+B
+Create a local site VPN gateway
+C
+Create a VPN gateway that uses the VpnGw1 SKU
+D
+Create a gateway subnet
+E
+Create a VPN gateway that uses the Basic SKU
+REVEAL ANSWER
+ Discussion 
+Question 378
+HOTSPOT
+ Save
+
+Topic 5
+
+You have peering configured as shown in the following exhibit.
+
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 379
+HOTSPOT
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the resources in the following table.
+
+You install the Web Server server role (IIS) on VM1 and VM2, and then add VM1 and VM2 to LB1.
+LB1 is configured as shown in the LB1 exhibit. (Click the LB1 tab.)
+
+Rule1 is configured as shown in the Rule1 exhibit. (Click the Rule1 tab.)
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 380
+HOTSPOT
+ Save
+
+Topic 5
+
+You have an Azure virtual machine named VM1 that connects to a virtual network named VNet1. VM1 has the following configurations:
+✑ Subnet: 10.0.0.0/24
+✑ Availability set: AVSet
+✑ Network security group (NSG): None
+✑ Private IP address: 10.0.0.4 (dynamic)
+✑ Public IP address: 40.90.219.6 (dynamic)
+You deploy a standard, Internet-facing load balancer named slb1.
+You need to configure slb1 to allow connectivity to VM1.
+Which changes should you apply to VM1 as you configure slb1? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+36
+37
+38
+39
+40
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

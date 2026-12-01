@@ -1,0 +1,288 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 11 of 61
+Browse by topic · All topics (26 topics)
+Question 101
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+Your on-premises network contains a VPN gateway.
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+You need to ensure that all the traffic from VM1 to storage1 travels across the Microsoft backbone network.
+
+What should you configure?
+A
+Azure Application Gateway
+B
+service endpoints
+C
+a network security group (NSG)
+D
+Azure Peering Service
+REVEAL ANSWER
+ Discussion 
+Question 102
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription named Sub1 that contains the resources shown in the following table.
+
+
+
+You create a user named Admin1.
+
+To what can you add Admin1 as a co-administrator?
+A
+RG1
+B
+MG1
+C
+Sub1
+D
+VM1
+REVEAL ANSWER
+ Discussion 
+Question 103
+HOTSPOT
+ Save
+
+Topic 2
+
+
+You have a Microsoft Entra tenant that contains the groups shown in the following table.
+
+
+
+The tenant contains the users shown in the following table.
+
+
+
+Which users and groups can you delete? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 104
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+You need to ensure that data transfers between storage1 and VM1 do NOT traverse the internet
+
+What should you configure for storage1?
+A
+data protection
+B
+a private endpoint
+C
+Public network access in the Firewalls and virtual networks settings
+D
+a shared access signature (SAS)
+REVEAL ANSWER
+ Discussion 
+Question 105
+HOTSPOT
+ Save
+
+Topic 2
+
+HOTSPOT
+-
+
+You have a Microsoft Entra tenant that is linked to the subscriptions shown in the following table.
+
+
+
+You have the resource groups shown in the following table.
+
+
+
+You assign roles to users as shown in the following table.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 106
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+Your on-premises network contains a VPN gateway.
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+You need to ensure that all the traffic from VM1 to storage1 travels across the Microsoft backbone network.
+
+What should you configure?
+A
+a network security group (NSG)
+B
+private endpoints
+C
+Microsoft Entra Application Proxy
+D
+Azure Virtual WAN
+REVEAL ANSWER
+ Discussion 
+Question 107
+MULTIPLE ANSWERS
+ Save
+
+Topic 2
+
+You have a Microsoft Entra tenant.
+
+You plan to perform a bulk import of users.
+
+You need to ensure that imported user objects are added automatically as the members of a specific group based on each user's department. The solution must minimize administrative effort.
+
+Which two actions should you perform? Each correct answer presents part of the solution.
+
+NOTE: Each correct selection is worth one point.
+A
+Create groups that use the Assigned membership type.
+B
+Create an Azure Resource Manager (ARM) template.
+C
+Create groups that use the Dynamic User membership type.
+D
+Write a PowerShell script that parses an import file.
+E
+Create an XML file that contains user information and the appropriate attributes.
+F
+Create a CSV file that contains user information and the appropriate attributes.
+REVEAL ANSWER
+ Discussion 
+Question 108
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription that contains a storage account named storage1.
+
+You need to ensure that the access keys for storage1 rotate automatically.
+
+What should you configure?
+A
+a backup vault
+B
+redundancy for storage1
+C
+lifecycle management for storage1
+D
+an Azure key vault
+E
+a Recovery Services vault
+REVEAL ANSWER
+ Discussion 
+Question 109
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription that contains the Microsoft Entra identities shown in the following table.
+
+
+
+You need to enable self-service password reset (SSPR).
+
+For which identities can you enable SSPR in the Azure portal?
+A
+User1 only
+B
+Group1 only
+C
+User1 and Group1 only
+D
+Group1 and Group2 only
+E
+User1, Group1, and Group2
+REVEAL ANSWER
+ Discussion 
+Question 110
+DRAG & DROP
+ Save
+
+Topic 2
+
+
+You have a Microsoft Entra tenant.
+
+You need to ensure that when a new Microsoft 365 group is created, the group name is automatically formatted as follows:
+
+
+
+Which three actions should you perform in sequence in the Microsoft Entra admin center? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+9
+10
+11
+12
+13
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

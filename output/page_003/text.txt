@@ -1,0 +1,238 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 3 of 61
+Browse by topic · All topics (26 topics)
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You have an Azure Directory (Azure AD) tenant named Adatum and an Azure Subscription named Subscription1. Adatum contains a group named Developers.
+Subscription1 contains a resource group named Dev.
+You need to provide the Developers group with the ability to create Azure logic apps in the Dev resource group.
+
+Question 21
+SINGLE ANSWER
+ Save
+
+Topic 2
+ SERIES SCENARIO
+
+Solution: On Subscription1, you assign the DevTest Labs User role to the Developers group.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 22
+SINGLE ANSWER
+ Save
+
+Topic 2
+ SERIES SCENARIO
+
+Solution: On Subscription1, you assign the Logic App Operator role to the Developers group.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 23
+SINGLE ANSWER
+ Save
+
+Topic 2
+ SERIES SCENARIO
+
+Solution: On Dev, you assign the Contributor role to the Developers group.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 24
+DRAG & DROP
+ Save
+
+Topic 2
+
+You have an Azure subscription that is used by four departments in your company. The subscription contains 10 resource groups. Each department uses resources in several resource groups.
+You need to send a report to the finance department. The report must detail the costs for each department.
+Which three actions should you perform in sequence? To answer, move the appropriate actions from the list of actions to the answer area and arrange them in the correct order.
+Select and Place:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 25
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription named Subscription1 that contains an Azure Log Analytics workspace named Workspace1.
+You need to view the error events from a table named Event.
+Which query should you run in Workspace1?
+
+A
+Get-Event Event | where {$_.EventType == "error"}
+B
+search in (Event) "error"
+C
+select * from Event where EventType == "error"
+D
+search in (Event) * | where EventType -eq "error"
+REVEAL ANSWER
+ Discussion 
+Question 26
+HOTSPOT
+ Save
+
+Topic 2
+
+You have an Azure subscription that contains a virtual network named VNET1 in the East US 2 region. A network interface named VM1-NI is connected to
+VNET1.
+You successfully deploy the following Azure Resource Manager template.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 27
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription named Subscription1. Subscription1 contains the resource groups in the following table.
+
+RG1 has a web app named WebApp1. WebApp1 is located in West Europe.
+You move WebApp1 to RG2.
+What is the effect of the move?
+
+A
+The App Service plan for WebApp1 remains in West Europe. Policy2 applies to WebApp1.
+B
+The App Service plan for WebApp1 moves to North Europe. Policy2 applies to WebApp1.
+C
+The App Service plan for WebApp1 remains in West Europe. Policy1 applies to WebApp1.
+D
+The App Service plan for WebApp1 moves to North Europe. Policy1 applies to WebApp1.
+REVEAL ANSWER
+ Discussion 
+Question 28
+HOTSPOT
+ Save
+
+Topic 2
+
+You have an Azure subscription named Subscription1 that has a subscription ID of c276fc76-9cd4-44c9-99a7-4fd71546436e.
+You need to create a custom RBAC role named CR1 that meets the following requirements:
+✑ Can be assigned only to the resource groups in Subscription1
+✑ Prevents the management of the access permissions for the resource groups
+✑ Allows the viewing, creating, modifying, and deleting of resources within the resource groups
+What should you specify in the assignable scopes and the permission elements of the definition of CR1? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 29
+MULTIPLE ANSWERS
+ Save
+
+Topic 2
+
+You have an Azure subscription.
+Users access the resources in the subscription from either home or from customer sites. From home, users must establish a point-to-site VPN to access the Azure resources. The users on the customer sites access the Azure resources by using site-to-site VPNs.
+You have a line-of-business-app named App1 that runs on several Azure virtual machine. The virtual machines run Windows Server 2016.
+You need to ensure that the connections to App1 are spread across all the virtual machines.
+What are two possible Azure services that you can use? Each correct answer presents a complete solution.
+NOTE: Each correct selection is worth one point.
+
+A
+an internal load balancer
+B
+a public load balancer
+C
+an Azure Content Delivery Network (CDN)
+D
+Traffic Manager
+E
+an Azure Application Gateway
+REVEAL ANSWER
+ Discussion 
+Question 30
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription.
+You have 100 Azure virtual machines.
+You need to quickly identify underutilized virtual machines that can have their service tier changed to a less expensive offering.
+Which blade should you use?
+
+A
+Monitor
+B
+Advisor
+C
+Metrics
+D
+Customer insights
+REVEAL ANSWER
+ Discussion 
+1
+2
+3
+4
+5
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 3 | ExamBase

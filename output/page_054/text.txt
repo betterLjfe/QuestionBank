@@ -1,0 +1,273 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 54 of 61
+Browse by topic · All topics (26 topics)
+Question 531
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure subscription that contains a virtual network named VNet1.
+
+VNet1 uses two ExpressRoute circuits that connect to two separate on-premises datacenters.
+
+You need to create a dashboard to display detailed metrics and a visual representation of the network topology.
+
+What should you use?
+A
+Azure Monitor Network Insights
+B
+a Data Collection Rule (DCR)
+C
+Azure Virtual Network Watcher
+D
+Log Analytics
+REVEAL ANSWER
+ Discussion 
+Question 532
+MULTIPLE ANSWERS
+ Save
+
+Topic 6
+
+You deploy Azure virtual machines to three Azure regions
+
+Each region contains a virtual network. Each virtual network contains multiple subnets peered in a full mesh topology.
+
+Each subnet contains a network security group (NSG) that has defined rules.
+
+A user reports that he cannot use port 33000 to connect from a virtual machine in one region to a virtual machine in another region.
+
+Which two options can you use to diagnose the issue? Each correct answer presents a complete solution.
+
+NOTE: Each correct selection is worth one point.
+A
+Azure Virtual Network Manager
+B
+IP flow verify
+C
+Azure Monitor Network Insights
+D
+Connection troubleshoot
+E
+elective security rules
+REVEAL ANSWER
+ Discussion 
+Question 533
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure subscription.
+
+You need to receive an email alert when a resource lock is removed from any resource in the subscription.
+
+What should you use to create an activity log alert in Azure Monitor?
+A
+a resource, a condition, and an action group
+B
+a resource, a condition, and a Microsoft 365 group
+C
+a Log Analytics workspace, a resource, and an action group
+D
+a data collection endpoint, an application security group, and a resource group
+REVEAL ANSWER
+ Discussion 
+Question 534
+HOTSPOT
+ Save
+
+Topic 6
+
+
+You have an Azure subscription that contains the alerts shown in the following exhibit.
+
+
+
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 535
+HOTSPOT
+ Save
+
+Topic 6
+
+HOTSPOT
+-
+
+You create a Recovery Services vault backup policy named Policy1 as shown in the following exhibit:
+
+
+
+Use the drop-down menus to select the answer choice that completes each statement based on the information presented in the graphic.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 536
+HOTSPOT
+ Save
+
+Topic 6
+
+HOTSPOT
+-
+
+You have an Azure subscription that contains the vaults shown in the following table.
+
+
+
+You deploy the virtual machines shown in the following table.
+
+
+
+You have the backup policies shown in the following table.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 537
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure subscription. The subscription contains virtual machines that connect to a virtual network named VNet1.
+
+You plan to configure Azure Monitor for VM Insights.
+
+You need to ensure that all the virtual machines only communicate with Azure Monitor through VNet1.
+
+What should you create first?
+A
+a data collection rule (DCR)
+B
+a Log Analytics workspace
+C
+an Azure Monitor Private Link Scope (AMPLS)
+D
+a private endpoint
+REVEAL ANSWER
+ Discussion 
+Question 538
+HOTSPOT
+ Save
+
+Topic 6
+
+HOTSPOT
+-
+
+You have an Azure subscription that contains the vaults shown in the following table.
+
+
+
+You create a storage account that contains the resources shown in the following table.
+
+
+
+To which vault can you back up cont1 and share1? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct answer is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 539
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure subscription that contains an Azure Stream Analytics job named Job1.
+
+You need to monitor input events for Job1 to identify the number of events that were NOT processed.
+
+Which metric should you use?
+A
+Out-of-Order Events
+B
+Output Events
+C
+Late Input Events
+D
+Backlogged Input Events
+REVEAL ANSWER
+ Discussion 
+Question 540
+SINGLE ANSWER
+ Save
+
+Topic 6
+
+You have an Azure subscription that contains an Azure SQL database named DB1.
+
+You plan to use Azure Monitor to monitor the performance of DB1. You must be able to run queries to analyze log data.
+
+Which destination should you configure in the Diagnostic settings of DB1?
+A
+Send to a Log Analytics workspace.
+B
+Archive to a storage account.
+C
+Stream to an Azure event hub.
+REVEAL ANSWER
+ Discussion 
+1
+…
+52
+53
+54
+55
+56
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

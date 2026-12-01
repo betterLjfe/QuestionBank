@@ -1,0 +1,300 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 10 of 61
+Browse by topic · All topics (26 topics)
+Question 91
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+You need to assign Workspace1 a role to allow read, write, and delete operations for the data stored in the containers of storage1.
+
+Which role should you assign?
+A
+Storage Account Contributor
+B
+Contributor
+C
+Storage Blob Data Contributor
+D
+Reader and Data Access
+REVEAL ANSWER
+ Discussion 
+Question 92
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription named Subscription1 that contains virtual network named VNet1. VNet1 is in a resource group named RG1.
+
+A user named User1 has the following roles for Subscription1:
+
+• Reader
+• Security Admin
+• Security Reader
+
+You need to ensure that User1 can assign the Reader role for VNet1 to other users.
+
+What should you do?
+A
+Remove User1 from the Security Reader and Reader roles for Subscription1. Assign User1 the Contributor role for Subscription1.
+B
+Assign User1 the Contributor role for VNet1.
+C
+Assign User1 the Owner role for VNet1.
+D
+Assign User1 the Network Contributor role for RG1.
+REVEAL ANSWER
+ Discussion 
+Question 93
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure AD tenant that contains the groups shown in the following table.
+
+
+
+You purchase Azure Active Directory Premium P2 licenses.
+
+To which groups can you assign a license?
+A
+Group1 only
+B
+Group1 and Group3 only
+C
+Group3 and Group4 only
+D
+Group1, Group2, and Group3 only
+E
+Group1, Group2, Group3, and Group4
+REVEAL ANSWER
+ Discussion 
+Question 94
+HOTSPOT
+ Save
+
+Topic 2
+
+HOTSPOT
+-
+
+You have an Azure AD tenant.
+
+You need to create a Microsoft 365 group that contains only members of a marketing department in France.
+
+How should you complete the dynamic membership rule? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct answer is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 95
+HOTSPOT
+ Save
+
+Topic 2
+
+HOTSPOT
+-
+
+You have an Azure AD tenant.
+
+You need to modify the Default user role permissions settings for the tenant. The solution must meet the following requirements:
+
+• Standard users must be prevented from creating new service principals.
+• Standard users must only be able to use PowerShell or Microsoft Graph to manage their own Azure resources.
+
+Which two settings should you modify? To answer, select the appropriate settings in the answer area.
+
+NOTE: Each correct answer is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 96
+HOTSPOT
+ Save
+
+Topic 2
+
+
+You have an Azure subscription named Sub1 that contains the blob containers shown in the following table.
+
+
+
+Sub1 contains two users named User1 and User2. Both users are assigned the Reader role at the Sub1 scope.
+
+You have a condition named Condition1 as shown in the following exhibit.
+
+
+
+You have a condition named Condition2 as shown in the following exhibit.
+
+
+
+You assign roles to User1 and User2 as shown in the following table.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+
+You have an Azure Active Directory (Azure AD) tenant named contoso.com.
+
+You have a CSV file that contains the names and email addresses of 500 external users.
+
+You need to create a guest user account in contoso.com for each of the 500 external users.
+
+
+Question 97
+SINGLE ANSWER
+ Save
+
+Topic 2
+ SERIES SCENARIO
+
+Solution: You create a PowerShell script that runs the New-MgUser cmdlet for each user.
+
+Does this meet the goal?
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 98
+HOTSPOT
+ Save
+
+Topic 2
+
+
+You purchase a new Azure subscription.
+
+You create an Azure Resource Manager (ARM) template named deploy.json as shown in the following exhibit.
+
+
+
+You connect to the subscription and run the following command.
+
+New-AzDeployment –Location westus –TemplateFile “deploy.json”
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 99
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+Your on-premises network contains a VPN gateway.
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+You need to ensure that all the traffic from VM1 to storage1 travels across the Microsoft backbone network.
+
+What should you configure?
+A
+Azure AD Application Proxy
+B
+private endpoints
+C
+a network security group (NSG)
+D
+Azure Peering Service
+REVEAL ANSWER
+ Discussion 
+Question 100
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+Your on-premises network contains a VPN gateway.
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+You need to ensure that all the traffic from VM1 to storage1 travels across the Microsoft backbone network.
+
+What should you configure?
+A
+Azure AD Application Proxy
+B
+service endpoints
+C
+a network security group (NSG)
+D
+Azure Firewall
+REVEAL ANSWER
+ Discussion 
+1
+…
+8
+9
+10
+11
+12
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 10 | ExamBase

@@ -1,0 +1,20 @@
+.app-header-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.import-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 12px
+}
+
+@media(max-width:700px) {
+    .import-pagination {
+        align-items: flex-start;
+        flex-direction: column
+    }
+}

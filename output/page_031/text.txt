@@ -1,0 +1,277 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 31 of 61
+Browse by topic · All topics (26 topics)
+Question 301
+HOTSPOT
+ Save
+
+Topic 4
+
+HOTSPOT
+-
+
+You have an Azure subscription that contains a resource group named RG1.
+
+You plan to use an Azure Resource Manager (ARM) template named template1 to deploy resources. The solution must meet the following requirements:
+
+• Deploy new resources to RG1.
+• Remove all the existing resources from RG1 before deploying the new resources.
+
+How should you complete the command? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 302
+HOTSPOT
+ Save
+
+Topic 4
+
+HOTSPOT
+-
+
+You have an Azure App Service web app named app1.
+
+You configure autoscaling as shown in following exhibit.
+
+
+
+You configure the autoscale rule criteria as shown in the following exhibit.
+
+
+
+Use the drop-down menus to select the answer choice that answers each question based on the information presented in the graphic.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 303
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription.
+
+You plan to deploy the Azure container instances shown in the following table.
+
+
+
+Which instances can you deploy to a container group?
+A
+Instance1 only
+B
+Instance2 only
+C
+Instance1 and Instance2 only
+D
+Instance3 and Instance4 only
+REVEAL ANSWER
+ Discussion 
+Question 304
+HOTSPOT
+ Save
+
+Topic 4
+
+
+You have an Azure container registry named contoso2023 as shown in the following exhibit.
+
+
+
+You need to enable contoso2023 to use a dedicated data endpoint.
+
+Which two settings should you configure for contoso2023? To answer, select the appropriate settings in the answer area.
+
+NOTE: Each correct answer is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 305
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You have an Azure subscription that has the public IP addresses shown in the following table.
+
+
+
+You plan to deploy an Instance of Azure Firewall Premium named FW1.
+
+Which IP addresses can you use?
+A
+IP2 only
+B
+IP1 and IP2 only
+C
+IP1, IP2, and IP5 only
+D
+IP1, IP2, IP4, and IP5 only
+REVEAL ANSWER
+ Discussion 
+Question 306
+HOTSPOT
+ Save
+
+Topic 4
+
+HOTSPOT
+-
+
+You have an Azure subscription.
+
+You need to deploy a virtual machine by using an Azure Resource Manager (ARM) template.
+
+How should you complete the template? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 307
+HOTSPOT
+ Save
+
+Topic 4
+
+HOTSPOT
+-
+
+You need to configure a new Azure App Service app named WebApp1. The solution must meet the following requirements:
+
+• WebApp1 must be able to verify a custom domain name of app.contoso.com.
+• WebApp1 must be able to automatically scale up to eight instances.
+• Costs and administrative effort must be minimized.
+
+Which pricing plan should you choose, and which type of record should you use to verify the domain? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct answer is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 308
+HOTSPOT
+ Save
+
+Topic 4
+
+
+You have an Azure subscription that contains the virtual machines shown in the following table.
+
+
+
+You create an Azure Compute Gallery named ComputeGallery1 as shown in the Azure Compute Gallery exhibit. (Click the Azure Compute Gallery tab.)
+
+
+
+In ComputeGallery1, you create a virtual machine image definition named Image1 as shown in the image definition exhibit. (Click the Image Definition tab.)
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No,
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 309
+SINGLE ANSWER
+ Save
+
+Topic 4
+
+You plan to create the Azure web apps shown in the following table.
+
+
+
+What is the minimum number of App Service plans you should create for the web apps?
+A
+1
+B
+2
+C
+3
+D
+4
+REVEAL ANSWER
+ Discussion 
+Question 310
+HOTSPOT
+ Save
+
+Topic 4
+
+
+You have an Azure subscription that contains the resource groups shown in the following table.
+
+
+
+You create the following Azure Resource Manager (ARM) template named deploy.json.
+
+
+
+You deploy the template by running the following cmdlet.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+29
+30
+31
+32
+33
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP

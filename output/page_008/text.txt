@@ -1,0 +1,307 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 8 of 61
+Browse by topic · All topics (26 topics)
+Question 71
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription that contains 10 virtual machines, a key vault named Vault1, and a network security group (NSG) named NSG1. All the resources are deployed to the East US Azure region.
+
+The virtual machines are protected by using NSG1. NSG1 is configured to block all outbound traffic to the internet.
+
+You need to ensure that the virtual machines can access Vault1. The solution must use the principle of least privilege and minimize administrative effort
+
+What should you configure as the destination of the outbound security rule for NSG1?
+A
+an application security group
+B
+a service tag
+C
+an IP address range
+REVEAL ANSWER
+ Discussion 
+Question 72
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure AD tenant named adatum.com that contains the groups shown in the following table.
+
+
+
+Adatum.com contains the users shown in the following table.
+
+
+
+You assign the Azure Active Directory Premium Plan 2 license to Group1 and User4.
+
+Which users are assigned the Azure Active Directory Premium Plan 2 license?
+A
+User4 only
+B
+User1 and User4 only
+C
+User1, User2, and User4 only
+D
+User1, User2, User3, and User4
+REVEAL ANSWER
+ Discussion 
+Question 73
+HOTSPOT
+ Save
+
+Topic 2
+
+
+You have an Azure AD tenant named contoso.com.
+
+You have two external partner organizations named fabrikam.com and litwareinc.com. Fabrikam.com is configured as a connected organization.
+
+You create an access package as shown in the Access package exhibit. (Click the Access package tab.)
+
+
+
+You configure the external user lifecycle settings as shown in the Lifecycle exhibit. (Click the Lifecycle tab.)
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 74
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription named Subscription1 that contains a virtual network named VNet1. VNet1 is in a resource group named RG1.
+
+Subscription1 has a user named User1. User1 has the following roles:
+
+• Reader
+• Security Admin
+• Security Reader
+
+You need to ensure that User1 can assign the Reader role for VNet1 to other users.
+
+What should you do?
+A
+Assign User1 the Network Contributor role for VNet1.
+B
+Remove User1 from the Security Reader role for Subscription1. Assign User1 the Contributor role for RG1.
+C
+Assign User1 the Owner role for VNet1.
+D
+Assign User1 the Network Contributor role for RG1.
+REVEAL ANSWER
+ Discussion 
+Question 75
+HOTSPOT
+ Save
+
+Topic 2
+
+HOTSPOT
+-
+
+You have an Azure subscription that contains the users shown in the following table.
+
+
+
+The groups are configured as shown in the following table.
+
+
+
+You have a resource group named RG1 as shown in the following exhibit.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 76
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription named Subscription1 that contains a virtual network named VNet1. VNet1 is in a resource group named RG1.
+
+Subscription1 has a user named User1. User1 has the following roles:
+
+• Reader
+• Security Admin
+• Security Reader
+
+You need to ensure that User1 can assign the Reader role for VNet1 to other users.
+
+What should you do?
+A
+Remove User1 from the Security Reader role for Subscript on 1. Assign User1 the Contributor role for RG1.
+B
+Assign User1 the Owner role for VNet1.
+C
+Remove User1 from the Security Reader and Reader roles for Subscription1. Assign User1 the Contributor role for Subscription 1.
+D
+Assign User1 the Contributor role for VNet1.
+REVEAL ANSWER
+ Discussion 
+Question 77
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+Your on-premises network contains a VPN gateway.
+
+You have an Azure subscription that contains the resources shown in the following table.
+
+
+
+You need to ensure that all the traffic from VM1 to storage1 travels across the Microsoft backbone network.
+
+What should you configure?
+A
+Azure Application Gateway
+B
+private endpoints
+C
+a network security group (NSG)
+D
+Azure Virtual WAN
+REVEAL ANSWER
+ Discussion 
+Question 78
+HOTSPOT
+ Save
+
+Topic 2
+
+HOTSPOT
+-
+
+You have an Azure subscription that contains a user named User1 and the resources shown in the following table.
+
+
+
+NSG1 is associated to networkinterface1.
+
+User1 has role assignments for NSG1 as shown in the following table.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion (1) 
+Question 79
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription named Subscription1 that contains a virtual network named VNet1. VNet1 is in a resource group named RG1.
+
+Subscription1 has a user named User1. User1 has the following roles:
+
+• Reader
+• Security Admin
+• Security Reader
+
+You need to ensure that User1 can assign the Reader role for VNet1 to other users.
+
+What should you do?
+A
+Remove User1 from the Security Reader role for Subscription1. Assign User1 the Contributor role for RG1.
+B
+Assign User1 the Access Administrator role for VNet1.
+C
+Remove User1 from the Security Reader and Reader roles for Subscription1. Assign User1 the Contributor role for Subscription1.
+D
+Assign User1 the Network Contributor role for RG1.
+REVEAL ANSWER
+ Discussion 
+Question 80
+HOTSPOT
+ Save
+
+Topic 2
+
+HOTSPOT
+-
+
+You have three Azure subscriptions named Sub1, Sub2, and Sub3 that are linked to an Azure AD tenant.
+
+The tenant contains a user named User1, a security group named Group1, and a management group named MG1. User is a member of Group1.
+
+Sub1 and Sub2 are members of MG1. Sub1 contains a resource group named RG1. RG1 contains five Azure functions.
+
+You create the following role assignments for MG1:
+
+• Group1: Reader
+• User1: User Access Administrator
+
+You assign User the Virtual Machine Contributor role for Sub1 and Sub2.
+
+
+REVEAL ANSWER
+ Discussion 
+1
+…
+6
+7
+8
+9
+10
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 8 | ExamBase

@@ -1,0 +1,230 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 4 of 61
+Browse by topic · All topics (26 topics)
+Question 31
+HOTSPOT
+ Save
+
+Topic 2
+
+You have an Azure Active Directory (Azure AD) tenant.
+You need to create a conditional access policy that requires all users to use multi-factor authentication when they access the Azure portal.
+Which three settings should you configure? To answer, select the appropriate settings in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 32
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure Active Directory (Azure AD) tenant named contoso.onmicrosoft.com.
+The User administrator role is assigned to a user named Admin1.
+An external partner has a Microsoft account that uses the user1@outlook.com sign in.
+Admin1 attempts to invite the external partner to sign in to the Azure AD tenant and receives the following error message: `Unable to invite user user1@outlook.com `" Generic authorization exception.`
+You need to ensure that Admin1 can invite the external partner to sign in to the Azure AD tenant.
+What should you do?
+
+A
+From the Users settings blade, modify the External collaboration settings.
+B
+From the Custom domain names blade, add a custom domain.
+C
+From the Organizational relationships blade, add an identity provider.
+D
+From the Roles and administrators blade, assign the Security administrator role to Admin1.
+REVEAL ANSWER
+ Discussion 
+Question 33
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription linked to an Azure Active Directory tenant. The tenant includes a user account named User1.
+You need to ensure that User1 can assign a policy to the tenant root management group.
+What should you do?
+
+A
+Assign the Owner role for the Azure Subscription to User1, and then modify the default conditional access policies.
+B
+Assign the Owner role for the Azure subscription to User1, and then instruct User1 to configure access management for Azure resources.
+C
+Assign the Global administrator role to User1, and then instruct User1 to configure access management for Azure resources.
+D
+Create a new management group and delegate User1 as the owner of the new management group.
+REVEAL ANSWER
+ Discussion 
+Question 34
+HOTSPOT
+ Save
+
+Topic 2
+
+You have an Azure Active Directory (Azure AD) tenant named adatum.com. Adatum.com contains the groups in the following table.
+
+You create two user accounts that are configured as shown in the following table.
+
+Of which groups are User1 and User2 members? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question 35
+HOTSPOT
+ Save
+
+Topic 2
+
+You have a hybrid deployment of Azure Active Directory (Azure AD) that contains the users shown in the following table.
+
+You need to modify the JobTitle and UsageLocation attributes for the users.
+For which users can you modify the attributes from Azure AD? To answer, select the appropriate options in the answer area.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+Question Series Scenario
+Note: This question is part of a series of questions that present the same scenario. Each question in the series contains a unique solution that might meet the stated goals. Some question sets might have more than one correct solution, while others might not have a correct solution.
+After you answer a question in this section, you will NOT be able to return to it. As a result, these questions will not appear in the review screen.
+You need to ensure that an Azure Active Directory (Azure AD) user named Admin1 is assigned the required role to enable Traffic Analytics for an Azure subscription.
+
+Question 36
+SINGLE ANSWER
+ Save
+
+Topic 2
+ SERIES SCENARIO
+
+Solution: You assign the Network Contributor role at the subscription level to Admin1.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 37
+SINGLE ANSWER
+ Save
+
+Topic 2
+ SERIES SCENARIO
+
+Solution: You assign the Owner role at the subscription level to Admin1.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 38
+SINGLE ANSWER
+ Save
+
+Topic 2
+ SERIES SCENARIO
+
+Solution: You assign the Reader role at the subscription level to Admin1.
+Does this meet the goal?
+
+A
+Yes
+B
+No
+REVEAL ANSWER
+ Discussion 
+Question 39
+SINGLE ANSWER
+ Save
+
+Topic 2
+
+You have an Azure subscription that contains a user named User1.
+You need to ensure that User1 can deploy virtual machines and manage virtual networks. The solution must use the principle of least privilege.
+Which role-based access control (RBAC) role should you assign to User1?
+
+A
+Owner
+B
+Virtual Machine Contributor
+C
+Contributor
+D
+Virtual Machine Administrator Login
+REVEAL ANSWER
+ Discussion 
+Question 40
+HOTSPOT
+ Save
+
+Topic 2
+
+You have an Azure Active Directory (Azure AD) tenant that contains three global administrators named Admin1, Admin2, and Admin3.
+The tenant is associated to an Azure subscription. Access control for the subscription is configured as shown in the Access control exhibit. (Click the Access
+Control tab.)
+
+You sign in to the Azure portal as Admin1 and configure the tenant as shown in the Tenant exhibit. (Click the Tenant tab.)
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+NOTE: Each correct selection is worth one point.
+Hot Area:
+
+
+REVEAL ANSWER
+ Discussion 
+1
+2
+3
+4
+5
+6
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 4 | ExamBase

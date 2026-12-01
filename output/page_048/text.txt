@@ -1,0 +1,318 @@
+EXAMBASE
+/ AZ-104
+ABOUT
+SIGN IN
+Practice Questions
+
+AZ-104 · AZ-104 Free Practice Exam
+
+Showing 10 of 609 · page 48 of 61
+Browse by topic · All topics (26 topics)
+Question 471
+HOTSPOT
+ Save
+
+Topic 5
+
+
+You have an Azure subscription that contains the virtual networks shown in the following table.
+
+
+
+The subnets have the IP address spaces shown in the following table.
+
+
+
+You plan to create a container app named contapp1 in the East US Azure region.
+
+You need to create a container app environment named con-env1 that meets the following requirements:
+
+• Uses its own virtual network.
+• Uses its own subnet.
+• Is connected to the smallest possible subnet.
+
+To which virtual networks can you connect con-env1, and which subnet mask should you use? To answer, select the appropriate options in the answer area.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 472
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the virtual networks shown in the following table.
+
+
+
+All the virtual networks are peered. Each virtual network contains nine virtual machines.
+
+You need to configure secure RDP connections to the virtual machines by using Azure Bastion.
+
+What is the minimum number of Bastion hosts required?
+A
+1
+B
+3
+C
+9
+D
+10
+REVEAL ANSWER
+ Discussion 
+Question 473
+HOTSPOT
+ Save
+
+Topic 5
+
+
+You have an Azure subscription that contains the virtual networks shown in the following table.
+
+
+
+The subscription contains the virtual machines shown in the following table.
+
+
+
+Each virtual machine contains only a private IP address.
+
+You create an Azure bastion for VNet1 as shown in the following exhibit.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 474
+HOTSPOT
+ Save
+
+Topic 5
+
+
+You have an Azure subscription that contains the virtual networks shown in the following table.
+
+
+
+The subscription contains the subnets shown in the following table.
+
+
+
+The subscription contains the storage accounts shown in the following table.
+
+
+
+You create a service endpoint policy named Policy1 in the South Central US Azure region to allow connectivity to all the storage accounts in the subscription.
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 475
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure virtual network named VNet1 that contains the following settings:
+
+• IPv4 address space: 172.16.10.0/24
+• Subnet name: Subnet1
+• Subnet address range: 172.16.10.0/25
+
+What is the maximum number of virtual machines that can connect to Subnet1?
+A
+24
+B
+25
+C
+123
+D
+128
+E
+251
+REVEAL ANSWER
+ Discussion 
+Question 476
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains a resource group named RG1 and a virtual network named VNet1.
+
+You plan to create an Azure container instance named container1.
+
+You need to be able to configure DNS name label scope reuse for container1.
+
+What should you configure for container1?
+A
+the private networking type
+B
+the public networking type
+C
+a new subnet on VNet1
+D
+a confidential SKU
+REVEAL ANSWER
+ Discussion 
+Question 477
+HOTSPOT
+ Save
+
+Topic 5
+
+
+You have the Azure virtual machines shown in the following table.
+
+
+
+VNET1, VNET2, and VNET3 are peered.
+
+VM4 has a DNS server that is authoritative for a zone named contoso.com and contains the records shown in the following table.
+
+
+
+The virtual networks are configured to use the DNS servers shown in the following table.
+
+
+
+For each of the following statements, select Yes if the statement is true. Otherwise, select No.
+
+NOTE: Each correct selection is worth one point.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 478
+DRAG & DROP
+ Save
+
+Topic 5
+
+DRAG DROP
+-
+
+You have an Azure subscription that contains a resource group named RG1.
+
+You plan to create an Azure Resource Manager (ARM) template to deploy a new virtual machine named VM1. VM1 must support the capture of performance data.
+
+You need to specify resource dependencies for the ARM template.
+
+In which order should you deploy the resources? To answer, move all resources from the list of resources to the answer area and arrange them in the correct order.
+
+
+REVEAL ANSWER
+ Discussion 
+Question 479
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription.
+
+You are creating a new Azure container instance that will have the following settings:
+
+• Container name: cont1
+• SKU: Standard
+• OS type: Windows
+• Networking type: Public
+• Memory (GiB): 2.5
+• Number of CPU cores: 2
+
+You discover that the Private setting for Networking type is unavailable.
+
+You need to ensure that cont1 can be configured to use private networking.
+
+Which setting should you change?
+A
+Memory (GiB)
+B
+Networking type
+C
+Number of CPU cores
+D
+OS type
+E
+SKU
+REVEAL ANSWER
+ Discussion 
+Question 480
+SINGLE ANSWER
+ Save
+
+Topic 5
+
+You have an Azure subscription that contains the virtual networks shown in the following table.
+
+
+
+The subscription contains the virtual machines shown in the following table.
+
+
+
+All the virtual machines have only private IP addresses.
+
+You deploy an Azure Bastion host named Bastion1 to VNet1.
+
+To which virtual machines can you connect through Bastion1?
+A
+VM1 only
+B
+VM1 and VM2 only
+C
+VM1 and VM3 only
+D
+VM1, VM2, and VM3
+REVEAL ANSWER
+ Discussion 
+1
+…
+46
+47
+48
+49
+50
+…
+61
+EXAMBASE
+
+FREE IT CERTIFICATION PRACTICE EXAMS. REAL QUESTIONS, EVERY ANSWER EXPLAINED. NO PAYWALL, NO SIGNUP.
+
+Say hi → contact@exambase.com
+EXAMS
+AI-901
+AI-103
+AZ-104
+AZ-900
+AIGP
+PMP
+SY0-701
+CLF-C02
+ALL EXAMS →
+ABOUT
+ABOUT
+PRIVACY
+TERMS
+START
+PRACTICE NOW →
+COMMUNITY
+Join us on Reddit
+Flag an answer you think is wrong, ask for an exam, or ask about the site.
+r/ExambaseWebsite
+↗
+© 2026 EXAMBASE
+FREE · OPEN · NO SIGNUP
+AZ-104 Practice Questions – Page 48 | ExamBase
