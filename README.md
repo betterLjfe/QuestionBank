@@ -1,0 +1,57 @@
+﻿# Question Bank Management Platform
+
+Trạng thái: MVP local. Ngày cập nhật: 2026-11-28.
+
+## Chạy ứng dụng
+
+Yêu cầu Java 21+ và Node.js 20+.
+
+```powershell
+cd backend; mvn spring-boot:run
+cd frontend; npm install; npm run dev
+```
+
+Mở http://127.0.0.1:5173. Backend dùng H2 tại `backend/data/questionbank`; chỉ phù hợp dữ liệu local trong giai đoạn MVP.
+
+MVP hiện hỗ trợ quản lý chứng chỉ, câu hỏi, scenarios và media; Import Center hỗ trợ JSON version 1 với preview, validation, phát hiện trùng, import theo batch, lịch sử và báo cáo lỗi CSV. ZIP/media package, Markdown, CSV, publish và purge chưa được triển khai.
+
+JSON Import tải schema, template và sample tại màn hình Import Center. Các `mediaIds` trong JSON phải trỏ tới media đã upload; bản ghi import luôn ở trạng thái Draft. Xem [`question-import.schema.json`](backend/src/main/resources/import/question-import.schema.json) để biết định dạng.
+
+## Phạm vi hiện tại
+
+- Backend Spring Boot dùng H2 local, schema gồm 7 bảng nghiệp vụ và audit log. Java migration tạo và nâng version database; không dùng SQL init file.
+- Frontend React/Vite dùng để tạo chứng chỉ và câu hỏi lựa chọn đơn, rồi gửi duyệt hoặc duyệt.
+- Chưa xác nhận tương thích với hệ thống luyện thi bên ngoài; chưa có kết nối production. Import JSON chỉ ghi vào database local.
+
+## Rủi ro và điều kiện trước triển khai
+
+| Vấn đề | Ảnh hưởng | Cách xử lý |
+|---|---|---|
+| Thiếu source của hệ thống hiện tại | Không xác nhận được tương thích | Cung cấp đường dẫn repository và mẫu dữ liệu đã loại bỏ bí mật |
+| Chưa có Publish API | Chưa thể đồng bộ hoặc rollback production | Thống nhất contract, quyền truy cập, version và idempotency trước tích hợp |
+| Các dạng câu hỏi chưa có dữ liệu mẫu | Có thể mất ngữ nghĩa đáp án khi normalize | Thu thập fixture cho từng dạng; giữ nguyên raw source; adapter có version |
+| Sửa scenario/media ảnh hưởng câu hỏi đã duyệt | Approval không còn đúng nội dung | Vô hiệu approval và kiểm tra lại dependency hash |
+| Import file và nội dung không tin cậy | XSS, ZIP Slip, file quá lớn | Validation, sandbox đường dẫn, giới hạn tài nguyên, sanitize khi render |
+| Publish lỗi giữa chừng | Production có dữ liệu không nhất quán | Manifest, checkpoint, idempotency và release activation phía server |
+
+## Hồ sơ thiết kế
+
+Database hiện còn **7 bảng nghiệp vụ**: Certifications, Topics, Questions, QuestionTopics, Scenarios, MediaAssets và AuditLogs. Nội dung lưu trực tiếp; tạm hoãn revision history, Import Center và publish production. Audit không thay thế lịch sử nội dung. Chi tiết trong DATABASE_SCHEMA.md.
+
+- [Kiến trúc](ARCHITECTURE.md)
+- [Database đề xuất](DATABASE_SCHEMA.md)
+- [Canonical Question Schema](QUESTION_SCHEMA.md)
+- [API đề xuất](API_SPECIFICATION.md)
+- [Định dạng import](IMPORT_FORMAT.md)
+- [Quản lý media](MEDIA_MANAGEMENT.md)
+- [Luồng publish](PUBLISH_FLOW.md)
+- [Phase, task và acceptance criteria](DEVELOPMENT_PLAN.md)
+- [Lịch sử thay đổi](CHANGELOG.md)
+
+Các tài liệu là bản thiết kế để duyệt, không phải mô tả tính năng đã hoạt động. Chưa có lệnh chạy hoặc kết quả test ứng dụng.
+
+## Quyết định cần xác nhận
+
+1. Đây là dự án mới hay workspace thiếu source? Nếu có hệ thống luyện thi, cần vị trí source, schema/export mẫu và API contract trước khi chốt tương thích.
+2. Duyệt phạm vi phase 0–1 trong DEVELOPMENT_PLAN trước khi thêm framework, dependency hoặc tạo database. Stack chỉ được chốt sau khảo sát bổ sung; chưa mặc định thay thế database hiện có.
+
