@@ -1,4 +1,4 @@
-import { getSession } from '../auth/auth';
+import { getSession, redirectToLogin } from '../auth/auth';
 import { language, t } from './i18n';
 
 export const api = async (path: string, options: RequestInit = {}) => {
@@ -8,6 +8,10 @@ export const api = async (path: string, options: RequestInit = {}) => {
     ...options,
     headers: { 'Accept-Language': language, ...(isForm ? {} : { 'Content-Type': 'application/json' }), ...(token ? { Authorization: `Bearer ${token}` } : {}), ...options.headers },
   });
+  if (response.status === 401) {
+    redirectToLogin();
+    throw new Error('Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.');
+  }
   const data = await response.json();
   if (!response.ok) throw new Error(data.message ?? t('requestFailed'));
   return { data, etag: response.headers.get('ETag') };

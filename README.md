@@ -1,6 +1,8 @@
 ﻿# Question Bank Management Platform
 
-Trạng thái: MVP local. Ngày cập nhật: 2026-11-28.
+`/learn` hiện hỗ trợ tài khoản người học, tiến trình lưu server, lịch sử trả lời, ôn câu sai và phiên luyện tập/thi thử. Xem [phân tích source, schema, API và kiểm thử](LEARNING_PROGRESS.md). Migration 3 tự chạy khi backend khởi động; ngưỡng thành thạo cấu hình bằng `LEARNING_MASTERY_STREAK` (mặc định 3).
+
+Các mô tả MVP bên dưới là tài liệu cũ, cập nhật ngày 2026-11-28.
 
 ## Chạy ứng dụng
 

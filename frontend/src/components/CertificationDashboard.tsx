@@ -46,7 +46,7 @@ export default function CertificationDashboard({
   };
   const removeCertification = async (item: Certification) => {
     const confirmed = window.confirm(
-      `Delete ${item.name}? It can only be deleted after its questions, scenarios, and topics are removed.`,
+      `Xóa ${item.name}? Chỉ có thể xóa khi không còn câu hỏi. Scenario, topic, lịch sử học và tiến trình thuộc chứng chỉ này cũng sẽ bị xóa.`,
     );
     if (confirmed) await onDeleteCertification(item.id);
   };

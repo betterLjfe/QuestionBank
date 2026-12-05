@@ -91,20 +91,24 @@ public class ApiController {
         long questions = store.count(
                 "SELECT COUNT(*) FROM questions WHERE certification_id=? AND deleted_at IS NULL",
                 id);
-        long scenarios = store.count(
-                "SELECT COUNT(*) FROM scenarios WHERE certification_id=? AND archived=FALSE",
-                id);
-        long topics = store.count("SELECT COUNT(*) FROM topics WHERE certification_id=?", id);
-        if (questions > 0 || scenarios > 0 || topics > 0) {
-            throw new ApiError(409, "Không thể xóa Certificate khi còn dữ liệu liên quan: "
-                    + questions + " câu hỏi, " + scenarios + " scenario, " + topics + " topic.");
+        if (questions > 0) {
+            throw new ApiError(409, "Không thể xóa chứng chỉ khi còn " + questions + " câu hỏi.");
         }
 
+        store.executeUpdate(
+                "DELETE FROM answer_history WHERE session_id IN (SELECT id FROM practice_sessions WHERE certification_id=?) OR question_id IN (SELECT id FROM questions WHERE certification_id=?)",
+                id, id);
+        store.executeUpdate(
+                "DELETE FROM question_progress WHERE question_id IN (SELECT id FROM questions WHERE certification_id=?)",
+                id);
+        store.executeUpdate("DELETE FROM practice_sessions WHERE certification_id=?", id);
         store.executeUpdate(
                 "DELETE FROM question_topics WHERE question_id IN (SELECT id FROM questions WHERE certification_id=?)",
                 id);
         store.executeUpdate("DELETE FROM questions WHERE certification_id=?", id);
         store.executeUpdate("DELETE FROM scenarios WHERE certification_id=?", id);
+        store.executeUpdate("UPDATE topics SET parent_id=NULL WHERE certification_id=?", id);
+        store.executeUpdate("DELETE FROM topics WHERE certification_id=?", id);
         store.executeUpdate(
                 "DELETE FROM import_batch_items WHERE batch_id IN (SELECT id FROM import_batches WHERE certification_id=?)",
                 id);

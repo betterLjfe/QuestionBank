@@ -29,6 +29,7 @@ public class DatabaseMigrator implements ApplicationRunner {
                 "CREATE TABLE IF NOT EXISTS schema_migrations (version INTEGER PRIMARY KEY, applied_at VARCHAR(40) NOT NULL)");
         apply(1, V1);
         apply(2, V2);
+        apply(3, V3);
     }
 
     private void apply(int version, List<String> statements) {
@@ -71,6 +72,17 @@ public class DatabaseMigrator implements ApplicationRunner {
             "CREATE INDEX idx_topic_question ON question_topics(topic_id,question_id)",
             "CREATE INDEX idx_media_hash ON media_assets(sha256)",
             "CREATE INDEX idx_audit_entity ON audit_logs(entity_type,entity_id,created_at)");
+    private static final List<String> V3 = List.of(
+            "CREATE TABLE learner_users (id VARCHAR(36) PRIMARY KEY, username VARCHAR(80) NOT NULL UNIQUE, password_hash VARCHAR(256) NOT NULL, created_at VARCHAR(40) NOT NULL)",
+            "CREATE TABLE learner_tokens (id VARCHAR(64) PRIMARY KEY, user_id VARCHAR(36) NOT NULL REFERENCES learner_users(id), expires_at VARCHAR(40) NOT NULL)",
+            "CREATE INDEX idx_learner_tokens_user ON learner_tokens(user_id)",
+            "CREATE TABLE practice_sessions (id VARCHAR(36) PRIMARY KEY, user_id VARCHAR(36) NOT NULL REFERENCES learner_users(id), certification_id VARCHAR(36) NOT NULL REFERENCES certifications(id), topic_id VARCHAR(36) REFERENCES topics(id), mode VARCHAR(16) NOT NULL CHECK(mode IN ('PRACTICE','REVIEW','MOCK')), status VARCHAR(16) NOT NULL CHECK(status IN ('ACTIVE','PAUSED','COMPLETED')), question_ids_json CLOB NOT NULL, current_index INTEGER NOT NULL DEFAULT 0, draft_json CLOB NOT NULL, lock_version BIGINT NOT NULL DEFAULT 0, request_key VARCHAR(80) NOT NULL, request_hash VARCHAR(64) NOT NULL, created_at VARCHAR(40) NOT NULL, updated_at VARCHAR(40) NOT NULL, completed_at VARCHAR(40), UNIQUE(user_id,request_key))",
+            "CREATE INDEX idx_sessions_user_updated ON practice_sessions(user_id,updated_at)",
+            "CREATE TABLE question_progress (user_id VARCHAR(36) NOT NULL REFERENCES learner_users(id), question_id VARCHAR(36) NOT NULL REFERENCES questions(id), status VARCHAR(16) NOT NULL CHECK(status IN ('CORRECT','WRONG','REVIEWING','MASTERED')), correct_count INTEGER NOT NULL, wrong_count INTEGER NOT NULL, correct_streak INTEGER NOT NULL, last_answered_at VARCHAR(40) NOT NULL, PRIMARY KEY(user_id,question_id))",
+            "CREATE INDEX idx_progress_review ON question_progress(user_id,status,question_id)",
+            "CREATE TABLE answer_history (id VARCHAR(36) PRIMARY KEY, user_id VARCHAR(36) NOT NULL REFERENCES learner_users(id), question_id VARCHAR(36) NOT NULL REFERENCES questions(id), session_id VARCHAR(36) NOT NULL REFERENCES practice_sessions(id), answer_json CLOB NOT NULL, correct BOOLEAN NOT NULL, duration_ms BIGINT NOT NULL, answered_at VARCHAR(40) NOT NULL, request_key VARCHAR(80) NOT NULL, request_hash VARCHAR(64) NOT NULL, question_hash VARCHAR(64) NOT NULL, feedback_json CLOB NOT NULL, UNIQUE(user_id,request_key), UNIQUE(session_id,question_id))",
+            "CREATE INDEX idx_history_user_time ON answer_history(user_id,answered_at)",
+            "CREATE INDEX idx_history_question ON answer_history(user_id,question_id,answered_at)");
     private static final List<String> V2 = List.of(
             "CREATE TABLE import_batches (id VARCHAR(36) PRIMARY KEY, certification_id VARCHAR(36) NOT NULL REFERENCES certifications(id), source_name VARCHAR(240) NOT NULL, source_hash VARCHAR(64) NOT NULL, status VARCHAR(24) NOT NULL, total_count INTEGER NOT NULL DEFAULT 0, valid_count INTEGER NOT NULL DEFAULT 0, invalid_count INTEGER NOT NULL DEFAULT 0, duplicate_count INTEGER NOT NULL DEFAULT 0, imported_count INTEGER NOT NULL DEFAULT 0, created_at VARCHAR(40) NOT NULL, completed_at VARCHAR(40))",
             "ALTER TABLE questions ADD COLUMN import_batch_id VARCHAR(36) REFERENCES import_batches(id)",
