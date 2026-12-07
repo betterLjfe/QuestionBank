@@ -20,7 +20,8 @@ public class AuthService {
     }
 
     public String login(String candidateUsername, String candidatePassword) {
-        if (!username.equals(candidateUsername) || !password.equals(candidatePassword)) return null;
+        if (!username.equals(candidateUsername) || !password.equals(candidatePassword))
+            return null;
         String token = UUID.randomUUID().toString();
         sessions.add(token);
         return token;
@@ -31,6 +32,7 @@ public class AuthService {
     }
 
     public void logout(String token) {
-        if (token != null) sessions.remove(token);
+        if (token != null)
+            sessions.remove(token);
     }
 }

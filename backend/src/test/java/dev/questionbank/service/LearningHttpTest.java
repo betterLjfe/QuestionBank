@@ -74,6 +74,16 @@ class LearningHttpTest {
                     q.get("contentHash"), "answer", map("optionIds", List.of("b")), "durationMs", 1200);
             assertEquals(200, call("POST", "/learning/sessions/" + id + "/answers", token, body).statusCode());
             assertEquals(200, call("POST", "/learning/sessions/" + id + "/answers", token, body).statusCode());
+            String notePath = "/learning/sessions/" + id + "/questions/" + qid + "/note";
+            assertEquals(200, call("GET", notePath, token, null).statusCode());
+            String boundary = "note-test-boundary";
+            String multipart = "--" + boundary + "\r\nContent-Disposition: form-data; name=\"text\"\r\n\r\nHTTP note\r\n--" + boundary
+                    + "\r\nContent-Disposition: form-data; name=\"version\"\r\n\r\n0\r\n--" + boundary + "--\r\n";
+            var noteResponse = client.send(HttpRequest.newBuilder(URI.create(base + notePath))
+                    .header("Authorization","Bearer " + token).header("Content-Type","multipart/form-data; boundary=" + boundary)
+                    .PUT(HttpRequest.BodyPublishers.ofString(multipart)).build(),HttpResponse.BodyHandlers.ofString());
+            assertEquals(200,noteResponse.statusCode(),noteResponse.body());
+            assertEquals("HTTP note",obj(read(noteResponse.body())).get("noteText"));
             assertEquals(200, call("PATCH", "/learning/sessions/" + id, token, map("version", 1, "status", "PAUSED"))
                     .statusCode());
             String device2 = str(obj(read(

@@ -15,6 +15,7 @@ function module(fetch = async () => ({ ok: true, json: async () => ({}) }), reac
     if (name === '../lib/markdown') return { markdownText: x => typeof x === 'string' ? x : x?.text ?? '' };
     if (name === '../components/MarkdownPreview') return { default: 'markdown' };
     if (name === '../lib/api') return { mediaUrl: id => '/media/' + id };
+    if (name === './QuestionNoteEditor') return { default: 'question-note' };
     if (name.endsWith('.css')) return {};
     return require(name);
   } });
@@ -255,4 +256,14 @@ test('learning API sends learner token and preserves retry payload', async () =>
   assert.equal(calls[0][1].headers.Authorization, 'Bearer learner-secret');
   assert.equal(calls[0][1].body, calls[1][1].body);
   await assert.rejects(module(async () => ({ ok: false, json: async () => ({ message: 'Session changed' }) })).learningApi('/sessions/id'), /Session changed/);
+});
+
+test('notes unlock only after a recorded practice answer, never in mock', () => {
+  const question = { id: 'q1', type: 'single_choice', gradable: true, content: { stem: 'Question', interaction: { options: [item('a')] } } };
+  const session = { id: 'session', certificationId: 'cert', status: 'ACTIVE', mode: 'PRACTICE', currentIndex: 0, total: 1, questionIds: ['q1'], history: [] };
+  assert.doesNotMatch(screen({12: session, 13: question, 14: {optionIds: ['a']}}), /<question-note/);
+  session.history = [{questionId: 'q1', correct: true, durationMs: 1}];
+  assert.match(screen({12: session, 13: question}), /<question-note/);
+  session.mode = 'MOCK';
+  assert.doesNotMatch(screen({12: session, 13: question}), /<question-note/);
 });

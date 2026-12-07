@@ -1,9 +1,9 @@
 package dev.questionbank.service;
 
 import java.time.Instant;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
-import java.util.HashSet;
 import java.util.Set;
 import java.util.UUID;
 import java.util.regex.Matcher;
@@ -125,13 +125,15 @@ public class QuestionService {
         String type = required(body, "type");
         List<Map<String, Object>> issues = validator
                 .validate(map("type", type, "content", content, "source", obj(body.get("source"))));
-        if (batchId != null && !rejectErrors) issues = validateForImport(body, certificationId);
+        if (batchId != null && !rejectErrors)
+            issues = validateForImport(body, certificationId);
         if (rejectErrors && issues.stream().anyMatch(issue -> "error".equals(issue.get("severity"))))
             throw new ApiError(422, "Câu hỏi không hợp lệ: " + issues.stream()
                     .filter(issue -> "error".equals(issue.get("severity")))
                     .map(issue -> str(issue.get("message"))).findFirst().orElse("Kiểm tra lại dữ liệu."));
         List<String> mediaIds = batchId != null && !rejectErrors
-                ? list(body.get("mediaIds")).stream().map(Json::str).distinct().toList() : mediaIds(body);
+                ? list(body.get("mediaIds")).stream().map(Json::str).distinct().toList()
+                : mediaIds(body);
         store.insert("questions", map("id", id, "certification_id", certificationId, "type", type,
                 "difficulty", value(body, "difficulty", "medium"), "language", value(body, "language", "vi"), "status",
                 "Draft", "scenario_id", scenarioId.isBlank() ? null : scenarioId, "position", position,

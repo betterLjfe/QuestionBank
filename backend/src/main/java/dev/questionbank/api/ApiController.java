@@ -38,12 +38,14 @@ public class ApiController {
     private final Store store;
     private final CertificationCatalog catalog;
     private final QuestionService questionService;
+    private final dev.questionbank.service.NoteImageStorage noteImages;
     private final QuestionValidator validator = new QuestionValidator();
 
-    public ApiController(Store store, CertificationCatalog catalog, QuestionService questionService) {
+    public ApiController(Store store, CertificationCatalog catalog, QuestionService questionService, dev.questionbank.service.NoteImageStorage noteImages) {
         this.store = store;
         this.catalog = catalog;
         this.questionService = questionService;
+        this.noteImages = noteImages;
     }
 
     @GetMapping("/health")
@@ -105,7 +107,9 @@ public class ApiController {
         store.executeUpdate(
                 "DELETE FROM question_topics WHERE question_id IN (SELECT id FROM questions WHERE certification_id=?)",
                 id);
+        var removedImages = store.rows("SELECT i.file_path FROM question_note_images i JOIN question_notes n ON n.id=i.note_id JOIN questions q ON q.id=n.question_id WHERE q.certification_id=?", id);
         store.executeUpdate("DELETE FROM questions WHERE certification_id=?", id);
+        removedImages.forEach(image -> noteImages.deleteAfterCommit(str(image.get("filePath"))));
         store.executeUpdate("DELETE FROM scenarios WHERE certification_id=?", id);
         store.executeUpdate("UPDATE topics SET parent_id=NULL WHERE certification_id=?", id);
         store.executeUpdate("DELETE FROM topics WHERE certification_id=?", id);

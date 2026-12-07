@@ -3,6 +3,8 @@ import type { Media } from '../types';
 
 type Props = {
   label: string;
+  imageUrl?: (id: string) => string;
+  accept?: string;
   images: Media[];
   uploading: boolean;
   onUpload: (file: File) => Promise<Media | null>;
@@ -11,6 +13,8 @@ type Props = {
 
 export default function ImageAttachments({
   label,
+  imageUrl = mediaUrl,
+  accept = "image/png,image/jpeg,image/gif,image/webp",
   images,
   uploading,
   onUpload,
@@ -28,7 +32,7 @@ export default function ImageAttachments({
         {label}
         <input
           type="file"
-          accept="image/png,image/jpeg,image/gif,image/webp"
+          accept={accept}
           disabled={uploading}
           onChange={event => {
             void addImage(event.target.files?.[0]);
@@ -39,8 +43,8 @@ export default function ImageAttachments({
       <div className="image-strip">
         {images.map(image => (
           <figure key={image.id}>
-            <img src={mediaUrl(image.id)} alt={image.displayName} />
-            <button type="button" onClick={() => onChange(images.filter(item => item.id !== image.id))}>
+            <img src={imageUrl(image.id)} alt={image.displayName} />
+            <button type="button" disabled={uploading} onClick={() => onChange(images.filter(item => item.id !== image.id))}>
               Remove
             </button>
           </figure>

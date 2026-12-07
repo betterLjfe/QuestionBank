@@ -78,3 +78,9 @@
 .result-review-detail h3 { margin: 24px 0 12px; font-size: 14px; }
 .result-review-detail > img { max-width: 100%; height: auto; }
 .result-review-detail .answer-input { margin-top: 12px; }
+
+.question-note { margin-top: 24px; padding-top: 20px; border-top: 1px solid #dce3ec; }
+.question-note textarea { display: block; width: 100%; min-height: 140px; margin: 12px 0; }
+.note-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.note-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.question-note img { max-width: 100%; max-height: 320px; object-fit: contain; }

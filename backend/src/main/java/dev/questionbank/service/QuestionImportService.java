@@ -230,7 +230,8 @@ public class QuestionImportService {
         Set<String> draftItems = new HashSet<>();
         if (includeInvalid) {
             for (var item : items) {
-                if (!"question".equals(item.get("recordType")) || !"invalid".equals(item.get("status"))) continue;
+                if (!"question".equals(item.get("recordType")) || !"invalid".equals(item.get("status")))
+                    continue;
                 // Content/answer/media errors may be retained in a Draft. Invalid relational
                 // references and malformed import records still cannot be persisted safely.
                 Set<String> draftErrors = Set.of("MISSING_CONTENT", "MISSING_OPTIONS", "INVALID_ANSWER",
@@ -346,7 +347,9 @@ public class QuestionImportService {
 
     public Map<String, Object> details(String batchId, int page, int pageSize) {
         var batch = store.get("import_batches", batchId);
-        batch.put("validCount", (int) store.count("SELECT COUNT(*) FROM import_batch_items WHERE batch_id=? AND record_type='question' AND status='valid'", batchId));
+        batch.put("validCount", (int) store.count(
+                "SELECT COUNT(*) FROM import_batch_items WHERE batch_id=? AND record_type='question' AND status='valid'",
+                batchId));
         page = Math.max(1, page);
         pageSize = Math.min(200, Math.max(1, pageSize));
         long total = store.count("SELECT COUNT(*) FROM import_batch_items WHERE batch_id=?", batchId);
@@ -384,21 +387,29 @@ public class QuestionImportService {
         if (str(row.get("externalId")).length() > 240)
             addIssue(issues, "EXTERNAL_ID_TOO_LONG", "externalId", "externalId tối đa 240 ký tự.");
         if (!key.isBlank()) {
-            var matches = store.rows("SELECT * FROM import_batch_items WHERE batch_id=? AND record_type='scenario' AND external_key=?", batchId, key);
+            var matches = store.rows(
+                    "SELECT * FROM import_batch_items WHERE batch_id=? AND record_type='scenario' AND external_key=?",
+                    batchId, key);
             if (matches.isEmpty() || "invalid".equals(matches.getFirst().get("status")))
-                addIssue(issues, "INVALID_SCENARIO_REFERENCE", "scenarioKey", "Scenario không tồn tại hoặc chưa hợp lệ.");
+                addIssue(issues, "INVALID_SCENARIO_REFERENCE", "scenarioKey",
+                        "Scenario không tồn tại hoặc chưa hợp lệ.");
             else if ("imported".equals(matches.getFirst().get("status")))
                 scenarioId = str(matches.getFirst().get("createdEntityId"));
             if (integer(row.get("position")) == null || integer(row.get("position")) < 0)
                 addIssue(issues, "INVALID_POSITION", "position", "Câu hỏi trong scenario cần thứ tự không âm.");
         }
         var body = questionBody(row, certificationId, scenarioId);
-        if (!key.isBlank() && scenarioId.isBlank()) body.put("position", null);
+        if (!key.isBlank() && scenarioId.isBlank())
+            body.put("position", null);
         issues.addAll(questions.validateForImport(body, certificationId));
         if (!scenarioId.isBlank() && integer(row.get("position")) != null
-                && store.count("SELECT COUNT(*) FROM questions WHERE scenario_id=? AND position=? AND deleted_at IS NULL", scenarioId, integer(row.get("position"))) > 0)
+                && store.count(
+                        "SELECT COUNT(*) FROM questions WHERE scenario_id=? AND position=? AND deleted_at IS NULL",
+                        scenarioId, integer(row.get("position"))) > 0)
             addIssue(issues, "DUPLICATE_POSITION", "position", "Thứ tự đã được sử dụng trong scenario.");
-        for (var other : store.rows("SELECT * FROM import_batch_items WHERE batch_id=? AND record_type='question' AND id<>? AND status='valid'", batchId, itemId)) {
+        for (var other : store.rows(
+                "SELECT * FROM import_batch_items WHERE batch_id=? AND record_type='question' AND id<>? AND status='valid'",
+                batchId, itemId)) {
             var data = obj(other.get("data"));
             if ((!key.isBlank() && key.equals(str(data.get("scenarioKey")))
                     || !scenarioId.isBlank() && scenarioId.equals(str(data.get("scenarioId"))))
@@ -406,11 +417,15 @@ public class QuestionImportService {
                 addIssue(issues, "DUPLICATE_POSITION", "position", "Thứ tự đã được sử dụng trong batch.");
         }
         store.update("import_batch_items", itemId, map("data_json", write(row),
-                "external_key", str(row.get("externalId")).substring(0, Math.min(240, str(row.get("externalId")).length())),
+                "external_key",
+                str(row.get("externalId")).substring(0, Math.min(240, str(row.get("externalId")).length())),
                 "fingerprint", Json.hash(map("type", row.get("type"), "content", row.get("content"))),
                 "status", hasErrors(issues) ? "invalid" : "valid", "issues_json", write(issues)));
-        markCommitDuplicates(store.rows("SELECT * FROM import_batch_items WHERE batch_id=? ORDER BY row_index", batchId), certificationId);
-        refreshCounts(batchId, str(batch.get("status")), str(batch.get("completedAt")).isBlank() ? null : str(batch.get("completedAt")));
+        markCommitDuplicates(
+                store.rows("SELECT * FROM import_batch_items WHERE batch_id=? ORDER BY row_index", batchId),
+                certificationId);
+        refreshCounts(batchId, str(batch.get("status")),
+                str(batch.get("completedAt")).isBlank() ? null : str(batch.get("completedAt")));
         store.audit("REPAIR", "import_batch_item", itemId, map("batchId", batchId));
         return item(batchId, itemId);
     }
@@ -468,7 +483,8 @@ public class QuestionImportService {
         Matcher references = MEDIA_REFERENCE.matcher(Json.write(scenario.get("content")));
         while (references.find()) {
             String mediaId = references.group(1);
-            if (!mediaIds.contains(mediaId) || store.count("SELECT COUNT(*) FROM media_assets WHERE id=?", mediaId) == 0)
+            if (!mediaIds.contains(mediaId)
+                    || store.count("SELECT COUNT(*) FROM media_assets WHERE id=?", mediaId) == 0)
                 addIssue(issues, "MISSING_MEDIA_REFERENCE", "content",
                         "Media reference chưa được khai báo hoặc không tồn tại: " + mediaId);
         }

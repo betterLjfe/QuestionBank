@@ -1,19 +1,38 @@
 package dev.questionbank.service;
 
-import static dev.questionbank.support.Json.*;
-import static org.junit.jupiter.api.Assertions.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
+import java.util.concurrent.Callable;
+import java.util.concurrent.Executors;
+
+import org.junit.jupiter.api.AfterEach;
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import org.springframework.context.annotation.Bean;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.jdbc.datasource.DataSourceTransactionManager;
+import org.springframework.jdbc.datasource.DriverManagerDataSource;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.annotation.EnableTransactionManagement;
+
 import dev.questionbank.api.ApiError;
 import dev.questionbank.auth.LearnerAuthService;
 import dev.questionbank.migration.DatabaseMigrator;
 import dev.questionbank.persistence.Store;
-import java.util.*;
-import java.util.concurrent.*;
-import org.junit.jupiter.api.*;
-import org.springframework.context.annotation.*;
-import org.springframework.jdbc.core.JdbcTemplate;
-import org.springframework.jdbc.datasource.*;
-import org.springframework.transaction.PlatformTransactionManager;
-import org.springframework.transaction.annotation.EnableTransactionManagement;
+import static dev.questionbank.support.Json.list;
+import static dev.questionbank.support.Json.map;
+import static dev.questionbank.support.Json.obj;
+import static dev.questionbank.support.Json.str;
+import static dev.questionbank.support.Json.write;
 
 class LearningServiceTest {
     @EnableTransactionManagement
@@ -37,6 +56,11 @@ class LearningServiceTest {
         @Bean
         PlatformTransactionManager transactionManager(DriverManagerDataSource ds) {
             return new DataSourceTransactionManager(ds);
+        }
+
+        @Bean
+        dev.questionbank.api.QuestionNoteController notes(Store store, LearnerAuthService auth, JdbcTemplate jdbc) throws java.io.IOException {
+            return new dev.questionbank.api.QuestionNoteController(store, auth, jdbc, new dev.questionbank.service.NoteImageStorage(java.nio.file.Files.createTempDirectory("note-images-test-").toString()));
         }
 
         @Bean
@@ -77,6 +101,105 @@ class LearningServiceTest {
                         map("options", List.of(map("id", "a", "content", "A"), map("id", "b", "content", "B"))),
                         "answer", map("optionIds", List.of("a")), "explanation", "Explanation")))
                 .get("id"));
+    }
+
+    static org.springframework.web.multipart.MultipartFile upload(byte[] bytes) {
+        return new org.springframework.web.multipart.MultipartFile() {
+            public String getName() {
+                return "files";
+            }
+
+            public String getOriginalFilename() {
+                return "image.png";
+            }
+
+            public String getContentType() {
+                return "image/png";
+            }
+
+            public boolean isEmpty() {
+                return bytes.length == 0;
+            }
+
+            public long getSize() {
+                return bytes.length;
+            }
+
+            public byte[] getBytes() {
+                return bytes;
+            }
+
+            public java.io.InputStream getInputStream() {
+                return new java.io.ByteArrayInputStream(bytes);
+            }
+
+            public void transferTo(java.io.File dest) throws java.io.IOException {
+                java.nio.file.Files.write(dest.toPath(), bytes);
+            }
+        };
+    }
+
+    @Test
+    void privateNotesRequireAnsweredPracticeAndPersistImagesAtomically() throws Exception {
+        var notes = context.getBean(dev.questionbank.api.QuestionNoteController.class);
+        String token = "Bearer "
+                + auth.authenticate(map("username", "alice", "password", "long-test-password"), false).get("token");
+        String otherToken = "Bearer "
+                + auth.authenticate(map("username", "bob", "password", "long-test-password"), false).get("token");
+        var session = service.start(user, map("requestKey", UUID.randomUUID().toString(), "certificationId", cert));
+        String sid = str(session.get("id"));
+        assertThrows(ApiError.class, () -> notes.save(token, sid, qid, "early", 0, null, null));
+        assertThrows(ApiError.class, () -> notes.get(token, sid, qid));
+        var question = service.question(user, sid, qid);
+        service.answer(user, sid, map("requestKey", UUID.randomUUID().toString(), "questionId", qid, "contentHash",
+                question.get("contentHash"), "answer", map("optionIds", List.of("a")), "durationMs", 1));
+        var buffer = new java.io.ByteArrayOutputStream();
+        javax.imageio.ImageIO.write(new java.awt.image.BufferedImage(2, 2, java.awt.image.BufferedImage.TYPE_INT_RGB),
+                "png", buffer);
+        var file = upload(buffer.toByteArray());
+        var saved = obj(notes.save(token, sid, qid, "my note", 0, null, List.of(file)));
+        String image = str(obj(list(saved.get("images")).getFirst()).get("id"));
+        assertArrayEquals(buffer.toByteArray(), notes.image(token, image).getBody().getContentAsByteArray());
+        var imagePath = notes.image(token, image).getBody().getFile().toPath();
+        assertTrue(java.nio.file.Files.exists(imagePath));
+        assertTrue(store.get("question_note_images", image).containsKey("filePath"));
+        assertFalse(store.get("question_note_images", image).containsKey("content"));
+        assertThrows(ApiError.class, () -> notes.image(otherToken, image));
+        assertThrows(ApiError.class, () -> notes.image(null, image));
+        assertThrows(ApiError.class, () -> notes.save(otherToken, sid, qid, "attack", 1, List.of(image), null));
+        assertThrows(ApiError.class, () -> notes.save(token, sid, qid, "stale", 0, null, null));
+        var invalid = upload(new byte[] { 1, 2, 3 });
+        assertThrows(ApiError.class, () -> notes.save(token, sid, qid, "lost", 1, null, List.of(file, invalid)));
+        assertEquals("my note", obj(notes.get(token, sid, qid)).get("noteText"));
+        assertNotNull(notes.image(token, image).getBody().getContentAsByteArray());
+        var mock = service.start(user,
+                map("requestKey", UUID.randomUUID().toString(), "certificationId", cert, "mode", "MOCK"));
+        assertThrows(ApiError.class, () -> notes.get(token, str(mock.get("id")), qid));
+        try (var paths = java.nio.file.Files.list(imagePath.getParent())) { assertEquals(1, paths.count()); }
+        notes.save(token, sid, qid, "", 1, null, null);
+        assertFalse(java.nio.file.Files.exists(imagePath));
+        assertThrows(ApiError.class, () -> notes.image(token, image));
+    }
+
+    @Test
+    void legacyNoteImagesMigrateToFilesAndCanRestart() throws Exception {
+        var directory = java.nio.file.Files.createTempDirectory("note-migration-test-");
+        var storage = new NoteImageStorage(directory.toString());
+        store.jdbc.execute("DELETE FROM schema_migrations WHERE version=5");
+        store.jdbc.execute("ALTER TABLE question_note_images DROP COLUMN file_path");
+        store.jdbc.execute("ALTER TABLE question_note_images ADD COLUMN content BLOB NOT NULL");
+        store.insert("question_notes", map("id", "note", "user_id", user, "question_id", qid, "note_text", "old note"));
+        byte[] original = new byte[] {1, 2, 3, 4};
+        store.insert("question_note_images", map("id", "legacy", "note_id", "note", "content", original));
+        var migrator = new DatabaseMigrator(store.jdbc, storage);
+        migrator.run(null);
+        migrator.run(null);
+        assertArrayEquals(original, java.nio.file.Files.readAllBytes(directory.resolve("legacy.png")));
+        assertEquals("legacy.png", store.get("question_note_images", "legacy").get("filePath"));
+        assertFalse(store.get("question_note_images", "legacy").containsKey("content"));
+        assertThrows(IllegalArgumentException.class, () -> storage.resolve("../outside.png"));
+        java.nio.file.Files.delete(directory.resolve("legacy.png"));
+        java.nio.file.Files.delete(directory);
     }
 
     @AfterEach

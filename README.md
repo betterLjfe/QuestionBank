@@ -57,3 +57,11 @@ Các tài liệu là bản thiết kế để duyệt, không phải mô tả t�
 1. Đây là dự án mới hay workspace thiếu source? Nếu có hệ thống luyện thi, cần vị trí source, schema/export mẫu và API contract trước khi chốt tương thích.
 2. Duyệt phạm vi phase 0–1 trong DEVELOPMENT_PLAN trước khi thêm framework, dependency hoặc tạo database. Stack chỉ được chốt sau khảo sát bổ sung; chưa mặc định thay thế database hiện có.
 
+
+## Ghi chú cá nhân trong luyện tập
+
+Sau khi câu trả lời đã được server ghi nhận, người học có thể bấm Edit dưới đáp án/lời giải để sửa ghi chú, thêm ảnh, Lưu hoặc Hủy. Áp dụng cho PRACTICE và REVIEW, không hiện trong MOCK. Ghi chú gắn với tài khoản và câu hỏi, dùng lại ở lần luyện sau. Xóa nội dung rồi Lưu để làm trống ghi chú.
+
+Migration 4 tự tạo bảng `question_notes` và `question_note_images`. Ảnh được chuẩn hóa PNG và lưu dạng BLOB trong database trên server; backup database bao gồm cả ảnh ghi chú. API ảnh yêu cầu token của chủ sở hữu và không cho cache. Giới hạn 20.000 ký tự, 5 ảnh/note, 5 MB/ảnh, 16 triệu pixel/ảnh và tổng ảnh mới tối đa 10 MB mỗi lần lưu. Hỗ trợ PNG/JPEG/GIF (GIF lưu khung đầu). Khi xóa cứng câu hỏi, dữ liệu ghi chú và ảnh được xóa theo bằng khóa ngoại.
+
+Migration 5 t? chuy?n ?nh BLOB c? sang file khi backend kh?i ??ng, gi? nguy?n ID v? endpoint `/api/v1/learning/note-images/{id}/content`. Ch? b? c?t BLOB sau khi copy h?t ?nh th?nh c?ng; n?u l?i, backend d?ng kh?i ??ng v? c? th? ch?y l?i migration. Tr??c khi c?p nh?t, d?ng backend v? backup database. T? phi?n b?n n?y c?n backup/restore ??ng b? **database v? th? m?c ?nh**, c?p quy?n ??c/ghi cho backend v? d?ng persistent volume khi ch?y container. ??i `NOTE_IMAGES_DIR` sau migration c?n di chuy?n c? file ?ang c?.
