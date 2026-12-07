@@ -104,10 +104,15 @@ public class QuestionNoteController {
         for (var file : uploads) {
             if (file.isEmpty() || file.getSize() > 5 * 1024 * 1024)
                 throw new ApiError(422, "Mỗi ảnh phải nhỏ hơn hoặc bằng 5 MB.");
+            if ("image/svg+xml".equalsIgnoreCase(file.getContentType())) {
+                store.insert("question_note_images",
+                        map("id", UUID.randomUUID().toString(), "note_id", id, "file_path", images.uploadSvg(file.getBytes())));
+                continue;
+            }
             try (var input = ImageIO.createImageInputStream(new ByteArrayInputStream(file.getBytes()))) {
                 var readers = ImageIO.getImageReaders(input);
                 if (!readers.hasNext())
-                    throw new ApiError(422, "Chỉ nhận ảnh PNG, JPEG hoặc GIF hợp lệ.");
+                    throw new ApiError(422, "Chỉ nhận ảnh PNG, JPEG, GIF hoặc SVG hợp lệ.");
                 var reader = readers.next();
                 try {
                     reader.setInput(input);
@@ -137,7 +142,9 @@ public class QuestionNoteController {
             throw new ApiError(404, "Không tìm thấy ảnh.");
         var resource = new org.springframework.core.io.FileSystemResource(images.resolve(bytes.getFirst()));
         if (!resource.isReadable()) throw new ApiError(404, "Image file not found.");
-        return ResponseEntity.ok().contentType(MediaType.IMAGE_PNG).cacheControl(CacheControl.noStore())
+        var mime = bytes.getFirst().endsWith(".svg") ? MediaType.parseMediaType("image/svg+xml") : MediaType.IMAGE_PNG;
+        return ResponseEntity.ok().contentType(mime).cacheControl(CacheControl.noStore())
+                .header("Content-Security-Policy", "sandbox; default-src 'none'; style-src 'unsafe-inline'")
                 .header("X-Content-Type-Options", "nosniff").body(resource);
     }
 }

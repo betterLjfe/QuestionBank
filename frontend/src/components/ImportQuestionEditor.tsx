@@ -29,13 +29,15 @@ export default function ImportQuestionEditor({ item, onClose, onSave }: {
   const interaction = row.content.interaction ?? {};
   const answer = row.content.answer ?? {};
   const localImages = [...new Set([...(row.mediaIds ?? []),
-    ...Array.from((markdownText(row.content.stem) + '\n' + markdownText(row.content.explanation)).matchAll(/media:\/\/([0-9a-f-]{36})/gi), match => match[1]),
+  ...Array.from((markdownText(row.content.stem) + '\n' + markdownText(row.content.explanation)).matchAll(/media:\/\/([0-9a-f-]{36})/gi), match => match[1]),
   ])];
   const chooseHotspotImage = (id: string) => {
     if (id === interaction.mediaVersionId) return;
     if ((answer.regions?.length ?? 0) > 0 && !window.confirm('Đổi ảnh sẽ xóa các vùng đáp án đã khoanh. Tiếp tục?')) return;
-    update({ ...row, mediaIds: [...new Set([...(row.mediaIds ?? []), ...(id ? [id] : [])])],
-      content: { ...row.content, interaction: { ...interaction, mediaVersionId: id }, answer: { ...answer, regions: [] } } });
+    update({
+      ...row, mediaIds: [...new Set([...(row.mediaIds ?? []), ...(id ? [id] : [])])],
+      content: { ...row.content, interaction: { ...interaction, mediaVersionId: id }, answer: { ...answer, regions: [] } }
+    });
   };
   const update = (next: ImportRow) => { setRow(next); setDirty(true); setMessage(''); };
   const setInteraction = (next: typeof interaction) => update({ ...row, content: { ...row.content, interaction: next } });
@@ -139,7 +141,7 @@ export default function ImportQuestionEditor({ item, onClose, onSave }: {
           try {
             const next = JSON.parse(advancedDraft ?? '');
             if (!next || typeof next.type !== 'string' || !next.content || typeof next.content !== 'object'
-                || Array.isArray(next.content)) throw new Error('Cần type và content hợp lệ.');
+              || Array.isArray(next.content)) throw new Error('Cần type và content hợp lệ.');
             for (const field of ['options', 'items', 'targets']) {
               const values = next.content.interaction?.[field];
               if (values != null && (!Array.isArray(values) || values.some((v: Entry) => !v || typeof v.id !== 'string'))) throw new Error(`${field} cần là danh sách có id.`);

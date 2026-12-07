@@ -27,8 +27,8 @@ export default function NoteImagePicker({ images, uploading, imageUrl, onUpload,
     if (images.length + files.length > 5) {
       setError('Mỗi ghi chú có tối đa 5 ảnh. Hãy chọn ít ảnh hơn.'); return;
     }
-    if (files.some(file => !['image/png', 'image/jpeg', 'image/gif'].includes(file.type))) {
-      setError('Chỉ nhận ảnh PNG, JPG hoặc GIF.'); return;
+    if (files.some(file => !['image/png', 'image/jpeg', 'image/gif', 'image/svg+xml'].includes(file.type))) {
+      setError('Chỉ nhận ảnh PNG, JPG, GIF hoặc SVG.'); return;
     }
     if (files.some(file => !file.size || file.size > 5 * 1024 * 1024)) {
       setError('Mỗi ảnh phải có dữ liệu và không vượt quá 5 MB.'); return;
@@ -66,14 +66,14 @@ export default function NoteImagePicker({ images, uploading, imageUrl, onUpload,
       <span className="note-upload-icon"><UploadCloud size={26} aria-hidden="true" /></span>
       <div className="note-upload-copy">
         <strong>{dragging ? 'Thả ảnh vào đây' : 'Kéo thả ảnh vào đây'}</strong>
-        <span>PNG, JPG, GIF · Tối đa 5 MB/ảnh · {images.length}/5 ảnh</span>
+        <span>PNG, JPG, GIF, SVG · Tối đa 5 MB/ảnh · {images.length}/5 ảnh</span>
         <small>Ảnh sẽ được tải lên khi bạn bấm Lưu.</small>
       </div>
       <button type="button" className="secondary note-select-files" disabled={disabled || images.length >= 5}
         onClick={() => input.current?.click()}>
         <ImagePlus size={18} aria-hidden="true" />{adding ? 'Đang thêm…' : 'Chọn ảnh từ máy'}
       </button>
-      <input ref={input} type="file" hidden multiple accept="image/png,image/jpeg,image/gif" disabled={disabled}
+      <input ref={input} type="file" hidden multiple accept="image/png,image/jpeg,image/gif,image/svg+xml" disabled={disabled}
         aria-label="Chọn ảnh ghi chú" onChange={event => {
           const files = Array.from(event.target.files ?? []); event.target.value = ''; void addFiles(files);
         }} />

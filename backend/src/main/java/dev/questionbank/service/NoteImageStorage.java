@@ -19,14 +19,18 @@ public class NoteImageStorage {
     }
 
     public Path resolve(String key) {
-        if (key == null || !key.matches("[a-zA-Z0-9-]+\\.png"))
+        if (key == null || !key.matches("[a-zA-Z0-9-]+\\.(png|svg)"))
             throw new IllegalArgumentException("Invalid note image path");
         return root.resolve(key);
     }
 
     // A complete file is moved into place before its path is stored in the database.
     public String write(String id, byte[] bytes) throws IOException {
-        String key = id + ".png";
+        return write(id, bytes, ".png");
+    }
+
+    private String write(String id, byte[] bytes, String extension) throws IOException {
+        String key = id + extension;
         Path destination = resolve(key);
         Files.createDirectories(root);
         Path temporary = Files.createTempFile(root, "upload-", ".tmp");
@@ -40,7 +44,27 @@ public class NoteImageStorage {
     }
 
     public String upload(byte[] bytes) throws IOException {
-        String key = write(UUID.randomUUID().toString(), bytes);
+        return upload(bytes, ".png");
+    }
+
+    public String uploadSvg(byte[] bytes) throws IOException {
+        try {
+            var factory = javax.xml.parsers.DocumentBuilderFactory.newInstance();
+            factory.setNamespaceAware(true);
+            factory.setFeature("http://apache.org/xml/features/disallow-doctype-decl", true);
+            factory.setAttribute(javax.xml.XMLConstants.ACCESS_EXTERNAL_DTD, "");
+            factory.setAttribute(javax.xml.XMLConstants.ACCESS_EXTERNAL_SCHEMA, "");
+            var root = factory.newDocumentBuilder().parse(new java.io.ByteArrayInputStream(bytes)).getDocumentElement();
+            if (!"svg".equals(root.getLocalName()) || !"http://www.w3.org/2000/svg".equals(root.getNamespaceURI()))
+                throw new IllegalArgumentException("Invalid SVG root");
+        } catch (Exception ex) {
+            throw new dev.questionbank.api.ApiError(422, "Tệp SVG không hợp lệ.");
+        }
+        return upload(bytes, ".svg");
+    }
+
+    private String upload(byte[] bytes, String extension) throws IOException {
+        String key = write(UUID.randomUUID().toString(), bytes, extension);
         if (TransactionSynchronizationManager.isSynchronizationActive()) {
             TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronization() {
                 @Override public void afterCompletion(int status) {
