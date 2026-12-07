@@ -83,7 +83,7 @@ export function AnswerInput({ question, value, onChange, disabled }: { question:
   return <fieldset disabled={disabled} className="answer-input">{controls}</fieldset>;
 }
 
-export function WrongAnswerDetails({ question, history }: { question: Data; history: Data }) {
+export function WrongAnswerDetails({ question, history, sessionId }: { question: Data; history: Data; sessionId?: string }) {
   const explanation = history.feedback?.explanation || question.selfAssessmentSolution;
   return <div className="result-review-detail">
     {question.scenario && <section className="scenario-context"><h3>Tình huống</h3>{md(question.scenario.stem)}</section>}
@@ -93,6 +93,7 @@ export function WrongAnswerDetails({ question, history }: { question: Data; hist
     {!question.selfAssessment && history.feedback?.answer && <><h3>Đáp án đúng</h3><AnswerSolution question={question} answer={history.feedback.answer} /></>}
     {question.answerImageUrl && !markdownText(explanation).includes(question.answerImageUrl) && <img alt="Đáp án" src={question.answerImageUrl} />}
     {explanation && <><h3>Giải thích</h3>{md(explanation)}</>}
+    {sessionId && <QuestionNoteEditor key={`${sessionId}:${question.id}`} sessionId={sessionId} questionId={question.id} />}
   </div>;
 }
 
@@ -120,7 +121,7 @@ function WrongAnswerReview({ session }: { session: Data }) {
       </button>)}</div>
       {loadingId && <p role="status">Đang tải nội dung xem lại…</p>}
       {error && <p role="alert">{error} <button className="secondary" onClick={() => void inspect(selectedId)}>Thử lại</button></p>}
-      {!loadingId && !error && details[selectedId] && <WrongAnswerDetails question={details[selectedId]} history={wrong.find((h: Data) => h.questionId === selectedId)} />}
+      {!loadingId && !error && details[selectedId] && <WrongAnswerDetails sessionId={session.id} question={details[selectedId]} history={wrong.find((h: Data) => h.questionId === selectedId)} />}
     </>}
   </section>;
 }

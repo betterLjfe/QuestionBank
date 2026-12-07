@@ -150,13 +150,15 @@ test('results list only wrong answers for practice and mock, with read-only deta
   const { renderToStaticMarkup } = require('react-dom/server');
   const { WrongAnswerDetails } = module();
   const html = renderToStaticMarkup(React.createElement(WrongAnswerDetails, {
-    question: { type: 'single_choice', content: { stem: 'Review this question', interaction: { options: [item('a'), item('b')] } } },
+    sessionId: 'done',
+    question: { id: 'q2', type: 'single_choice', content: { stem: 'Review this question', interaction: { options: [item('a'), item('b')] } } },
     history: { answer: { optionIds: ['b'] }, feedback: { answer: { optionIds: ['a'] }, explanation: 'Explanation from submission' } },
   }));
   assert.match(html, /fieldset disabled=""/);
   assert.match(html, /Đáp án của bạn/);
   assert.match(html, /Đáp án đúng/);
   assert.match(html, /Explanation from submission/);
+  assert.match(html, /<question-note sessionId="done" questionId="q2"/);
   assert.doesNotMatch(html, /<button|Nộp đáp án/);
 });
 

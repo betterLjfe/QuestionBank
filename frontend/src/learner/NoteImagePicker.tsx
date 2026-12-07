@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { ImagePlus, UploadCloud, X } from 'lucide-react';
 import type { Media } from '../types';
+import ZoomableImage from '../components/ZoomableImage';
 import './note-image-picker.css';
 
 type Props = {
@@ -80,7 +81,7 @@ export default function NoteImagePicker({ images, uploading, imageUrl, onUpload,
     {error && <p className="note-upload-error" role="alert">{error}</p>}
     {!!images.length && <div className="note-image-previews">
       {images.map(image => <figure key={image.id}>
-        <img src={imageUrl(image.id)} alt={image.displayName} />
+        <ZoomableImage src={imageUrl(image.id)} alt={image.displayName} />
         <figcaption title={image.displayName}>{image.displayName}</figcaption>
         <button type="button" disabled={disabled} aria-label={`Xóa ảnh ${image.displayName}`}
           onClick={() => onChange(images.filter(item => item.id !== image.id))}><X size={16} aria-hidden="true" /></button>

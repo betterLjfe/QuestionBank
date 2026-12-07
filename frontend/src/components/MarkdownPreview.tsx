@@ -1,8 +1,9 @@
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { markdownUrl } from '../lib/markdownUrl';
+import type { ReactNode } from 'react';
 
-export default function MarkdownPreview({ value }: { value: string }) {
+export default function MarkdownPreview({ value, renderImage }: { value: string; renderImage?: (src: string | undefined, alt: string) => ReactNode }) {
   return (
     <div className="preview">
       <ReactMarkdown
@@ -10,7 +11,7 @@ export default function MarkdownPreview({ value }: { value: string }) {
         urlTransform={markdownUrl}
         components={{
           img: ({ src, alt }) => (
-            <img src={src} alt={alt ?? ''} />
+            renderImage ? renderImage(src, alt ?? '') : <img src={src} alt={alt ?? ''} />
           ),
         }}
       >

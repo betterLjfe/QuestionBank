@@ -50,9 +50,9 @@ public class QuestionNoteController {
     private String allowed(String token, String session, String question) {
         String user = auth.user(token);
         if (store.count(
-                "SELECT COUNT(*) FROM practice_sessions s JOIN answer_history h ON h.session_id=s.id AND h.user_id=s.user_id WHERE s.id=? AND s.user_id=? AND s.mode IN ('PRACTICE','REVIEW') AND h.question_id=?",
+                "SELECT COUNT(*) FROM practice_sessions s JOIN answer_history h ON h.session_id=s.id AND h.user_id=s.user_id WHERE s.id=? AND s.user_id=? AND (s.mode IN ('PRACTICE','REVIEW') OR s.status='COMPLETED') AND h.question_id=?",
                 session, user, question) == 0)
-            throw new ApiError(403, "Chỉ sửa ghi chú sau khi đã trả lời câu hỏi trong chế độ luyện tập.");
+            throw new ApiError(403, "Chỉ xem và sửa ghi chú sau khi trả lời câu hỏi luyện tập hoặc đã nộp bài thi thử.");
         return user;
     }
 

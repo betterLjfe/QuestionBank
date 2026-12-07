@@ -81,6 +81,13 @@
 
 .question-note { margin-top: 24px; padding-top: 20px; border-top: 1px solid #dce3ec; }
 .question-note textarea { display: block; width: 100%; min-height: 140px; margin: 12px 0; }
-.note-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.note-preview { margin: 16px 0; padding: 18px; border: 1px solid var(--learn-line); border-radius: 10px; background: #f8fafc; min-width: 0; }
+.note-preview h4 { margin: 0 0 12px; }
+.note-preview .preview p { white-space: pre-wrap; }
+.note-preview .preview th, .note-preview .preview td { border: 1px solid #dce3ec; padding: 8px 12px; }
+.note-preview .preview table { border-collapse: collapse; max-width: 100%; }
+.note-preview .preview pre { padding: 16px; border-radius: 8px; background: #edf1f7; white-space: pre; }
+.note-preview .preview blockquote { margin-left: 0; padding-left: 16px; border-left: 3px solid #94a3b8; }
+.note-help { color: #52627a; font-size: 13px; line-height: 1.6; }
 .note-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .question-note img { max-width: 100%; max-height: 320px; object-fit: contain; }

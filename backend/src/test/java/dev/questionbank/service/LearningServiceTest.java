@@ -175,6 +175,12 @@ class LearningServiceTest {
         var mock = service.start(user,
                 map("requestKey", UUID.randomUUID().toString(), "certificationId", cert, "mode", "MOCK"));
         assertThrows(ApiError.class, () -> notes.get(token, str(mock.get("id")), qid));
+        String mockId = str(mock.get("id"));
+        service.answer(user, mockId, request(false));
+        assertThrows(ApiError.class, () -> notes.get(token, mockId, qid));
+        service.update(user, mockId, map("version", 1, "status", "COMPLETED"));
+        assertEquals("my note", obj(notes.get(token, mockId, qid)).get("noteText"));
+        assertThrows(ApiError.class, () -> notes.get(otherToken, mockId, qid));
         try (var paths = java.nio.file.Files.list(imagePath.getParent())) { assertEquals(1, paths.count()); }
         notes.save(token, sid, qid, "", 1, null, null);
         assertFalse(java.nio.file.Files.exists(imagePath));

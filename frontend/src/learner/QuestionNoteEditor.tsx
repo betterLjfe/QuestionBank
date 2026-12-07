@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
+import ZoomableImage from '../components/ZoomableImage';
 import NoteImagePicker from './NoteImagePicker';
+import MarkdownPreview from '../components/MarkdownPreview';
 import type { Media } from '../types';
 
 type Note = { noteText: string; lockVersion: number; images: { id: string }[] };
@@ -44,7 +46,7 @@ export default function QuestionNoteEditor({ sessionId, questionId }: { sessionI
     const unload = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ''; };
     const navigate = (event: MouseEvent) => {
       const target = event.target as HTMLElement;
-      if (target.closest('.question-note')) return;
+      if (target.closest('.question-note, .note-image-dialog')) return;
       if (busy && target.closest('button, a')) { event.preventDefault(); event.stopPropagation(); return; }
       if (target.closest('button, a') && !window.confirm('Ghi chú chưa lưu. Rời đi và bỏ thay đổi?')) { event.preventDefault(); event.stopPropagation(); }
     };
@@ -73,13 +75,15 @@ export default function QuestionNoteEditor({ sessionId, questionId }: { sessionI
     {!note && !error && <p role="status">Đang tải ghi chú…</p>}
     {!note && error && <button onClick={() => { setError(''); void load().catch(e => setError(e.message)); }}>Thử lại</button>}
     {note && (editing ? <>
+      <p className="note-help">Dán nội dung Markdown để giữ tiêu đề, chữ đậm, danh sách, bảng và khối code. Nếu nội dung sao chép bị mất định dạng, hãy yêu cầu ChatGPT trả về Markdown trong một khối code rồi sao chép nội dung khối đó.</p>
       <label>Nội dung ghi chú<textarea value={text} maxLength={20000} disabled={busy} onChange={e => setText(e.target.value)} /></label>
+      <section className="note-preview" aria-label="Xem trước ghi chú"><h4>Xem trước</h4>{text ? <MarkdownPreview value={text} renderImage={(src, alt) => <ZoomableImage src={src} alt={alt} />} /> : <p>Chưa có nội dung.</p>}</section>
       <NoteImagePicker images={images} uploading={busy} imageUrl={id => urls[id] ?? ''} onChange={setImages} onUpload={async file => {
         if (images.length >= 5 || file.size > 5 * 1024 * 1024) { setError('Tối đa 5 ảnh, mỗi ảnh không quá 5 MB.'); return null; }
         const id = crypto.randomUUID(), url = URL.createObjectURL(file); resources.current.add(url); files.current.set(id, file); setUrls(old => ({ ...old, [id]: url }));
         return { id, displayName: file.name };
       }} />
       <div className="note-actions"><button disabled={busy} onClick={() => void save()}>{busy ? 'Đang lưu…' : 'Lưu'}</button><button className="secondary" disabled={busy} onClick={cancel}>Hủy</button><button className="secondary" disabled={busy} onClick={() => { setText(''); setImages([]); }}>Xóa nội dung</button></div>
-    </> : <><p className="note-text">{note.noteText || (!note.images.length ? 'Chưa có ghi chú. Bấm Edit để thêm chữ hoặc ảnh.' : '')}</p><div className="image-strip">{note.images.map(i => <img key={i.id} src={urls[i.id]} alt="Ảnh ghi chú cá nhân" />)}</div></>)}
+    </> : <><div className="note-preview">{note.noteText ? <MarkdownPreview value={note.noteText} renderImage={(src, alt) => <ZoomableImage src={src} alt={alt} />} /> : !note.images.length && <p>Chưa có ghi chú. Bấm Edit để thêm chữ hoặc ảnh.</p>}</div><div className="image-strip">{note.images.map(i => <ZoomableImage key={i.id} src={urls[i.id]} alt="Ảnh ghi chú cá nhân" />)}</div></>)}
   </section>;
 }

@@ -1,0 +1,9 @@
+.image-zoom-trigger { display: inline-block; max-width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.image-zoom-trigger:focus-visible { outline: 3px solid #4169d8; outline-offset: 3px; }
+.image-zoom-trigger img { display: block; }
+.note-image-dialog { width: min(1200px, 94vw); max-width: 94vw; max-height: 94dvh; padding: 16px; border: 0; border-radius: 12px; background: #fff; color: #172033; }
+.note-image-dialog::backdrop { background: #0f172acc; }
+.image-zoom-toolbar { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 10px; margin-bottom: 12px; }
+.image-zoom-toolbar button { cursor: pointer; padding: 8px 12px; }
+.image-zoom-viewport { overflow: auto; max-height: 75dvh; }
+.image-zoom-viewport img { display: block; max-width: none; height: auto; object-fit: contain; }
